@@ -1,0 +1,422 @@
+{
+  "kind": "sql_demo",
+  "started_unix": 1798089384.4969678,
+  "nodes": [
+    "a",
+    "b"
+  ],
+  "sql": {
+    "tx-1": "BEGIN; UPDATE accounts SET balance = balance - 500 WHERE node = 'a' AND id = 1; UPDATE accounts SET balance = balance + 500 WHERE node = 'b' AND id = 2; COMMIT;",
+    "tx-2": "BEGIN; UPDATE accounts SET balance = balance - 300 WHERE node = 'a' AND id = 1; UPDATE accounts SET balance = balance + 300 WHERE node = 'b' AND id = 3; COMMIT;",
+    "tx-3": "BEGIN; UPDATE accounts SET balance = balance - 700 WHERE node = 'a' AND id = 4; UPDATE accounts SET balance = balance + 700 WHERE node = 'b' AND id = 5; COMMIT;"
+  },
+  "state": {
+    "cells_per_node": 512,
+    "cell_bytes": 4096,
+    "oracle_digests": {
+      "v0": {
+        "a": "780ba073e6ef88a80af3384ad0f152687a34408d50edd0488ba8be98f4fb8af9",
+        "b": "780ba073e6ef88a80af3384ad0f152687a34408d50edd0488ba8be98f4fb8af9"
+      },
+      "v1": {
+        "a": "1f938dc55dd8b0cdf8c9663e8c678ce4725ad6597a5b6f841571e6d633171a8d",
+        "b": "b8e08904e8d2f51b03bb1be2919610951cd5e59d26a9bd410d0601fd8d245f1b"
+      },
+      "v2": {
+        "a": "413c96bb2c2dff512fb0e36112f1930824eb26cbb80d563b70986ad34006f55f",
+        "b": "5dae561f5c0567dd8234ca962ef00f1309585817b9d4f5e7ecfa36187929f6db"
+      }
+    },
+    "oracle_totals": {
+      "v0": {
+        "a": 51459192,
+        "b": 51459192
+      },
+      "v1": {
+        "a": 51457992,
+        "b": 51460392
+      },
+      "v2": {
+        "a": 51457692,
+        "b": 51460692
+      }
+    }
+  },
+  "queries": {
+    "final_a1": {
+      "columns": [
+        "balance"
+      ],
+      "rows": [
+        [
+          99237
+        ]
+      ],
+      "node": "a",
+      "id": 1,
+      "hash_ok": true
+    },
+    "final_b2": {
+      "columns": [
+        "balance"
+      ],
+      "rows": [
+        [
+          100574
+        ]
+      ],
+      "node": "b",
+      "id": 2,
+      "hash_ok": true
+    },
+    "final_sum": {
+      "columns": [
+        "total"
+      ],
+      "rows": [
+        [
+          102918384
+        ]
+      ],
+      "scanned": 1024,
+      "nodes": [
+        "a",
+        "b"
+      ]
+    },
+    "v1_a1_time_travel": {
+      "columns": [
+        "balance"
+      ],
+      "rows": [
+        [
+          99537
+        ]
+      ],
+      "node": "a",
+      "id": 1,
+      "hash_ok": true
+    }
+  },
+  "versions": [
+    {
+      "version": 1,
+      "nodes": {
+        "a": {
+          "point_id": "pnt_69ae64d507b647f76692",
+          "digest": "1f938dc55dd8b0cdf8c9663e8c678ce4725ad6597a5b6f841571e6d633171a8d"
+        },
+        "b": {
+          "point_id": "pnt_fece519aa517c07436c9",
+          "digest": "b8e08904e8d2f51b03bb1be2919610951cd5e59d26a9bd410d0601fd8d245f1b"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "nodes": {
+        "a": {
+          "point_id": "pnt_969ba8f931842f3dc7d8",
+          "digest": "413c96bb2c2dff512fb0e36112f1930824eb26cbb80d563b70986ad34006f55f"
+        },
+        "b": {
+          "point_id": "pnt_67952ee3e4dad0f11248",
+          "digest": "5dae561f5c0567dd8234ca962ef00f1309585817b9d4f5e7ecfa36187929f6db"
+        }
+      }
+    }
+  ],
+  "warm": {
+    "a": {
+      "machine_id": "mch_60ed1c95d280a8ffedf6",
+      "marker": "6b4a51f65d6fe74b",
+      "boot_nonce": "404dfdf06c1e8f2d"
+    },
+    "b": {
+      "machine_id": "mch_67020484ba4c954eb14c",
+      "marker": "fad06e7b23227183",
+      "boot_nonce": "9cfde7def97a6e84"
+    }
+  },
+  "parallel_sql_wall_ms": 10146.27,
+  "apply": {
+    "tx-1": {
+      "wall_ms": 10143.74,
+      "nodes": {
+        "a": {
+          "changed_cells": [
+            1
+          ],
+          "adds_result": [
+            {
+              "cell": 1,
+              "before": 100037,
+              "delta": -500,
+              "after": 99537
+            }
+          ],
+          "reads": [
+            {
+              "cell": 1,
+              "offset": 4096,
+              "hash": "5a3156d1ed050685fca37b4079f2974e"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5917.13,
+          "apply_ms": 3223.62
+        },
+        "b": {
+          "changed_cells": [
+            2
+          ],
+          "adds_result": [
+            {
+              "cell": 2,
+              "before": 100074,
+              "delta": 500,
+              "after": 100574
+            }
+          ],
+          "reads": [
+            {
+              "cell": 2,
+              "offset": 8192,
+              "hash": "1aeeabb24c91f0c549369f3a08378c54"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5967.57,
+          "apply_ms": 3161.97
+        }
+      }
+    },
+    "tx-2": {
+      "wall_ms": 10033.36,
+      "nodes": {
+        "a": {
+          "changed_cells": [
+            1
+          ],
+          "adds_result": [
+            {
+              "cell": 1,
+              "before": 100037,
+              "delta": -300,
+              "after": 99737
+            }
+          ],
+          "reads": [
+            {
+              "cell": 1,
+              "offset": 4096,
+              "hash": "5a3156d1ed050685fca37b4079f2974e"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5980.31,
+          "apply_ms": 3246.14
+        },
+        "b": {
+          "changed_cells": [
+            3
+          ],
+          "adds_result": [
+            {
+              "cell": 3,
+              "before": 100111,
+              "delta": 300,
+              "after": 100411
+            }
+          ],
+          "reads": [
+            {
+              "cell": 3,
+              "offset": 12288,
+              "hash": "0e785ff5fab0b4868b8e433b97c778ef"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5821.01,
+          "apply_ms": 3244.47
+        }
+      }
+    },
+    "tx-3": {
+      "wall_ms": 9949.0,
+      "nodes": {
+        "a": {
+          "changed_cells": [
+            4
+          ],
+          "adds_result": [
+            {
+              "cell": 4,
+              "before": 100148,
+              "delta": -700,
+              "after": 99448
+            }
+          ],
+          "reads": [
+            {
+              "cell": 4,
+              "offset": 16384,
+              "hash": "b9720d877a1c91be771e4d375701f1c7"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5116.27,
+          "apply_ms": 3142.75
+        },
+        "b": {
+          "changed_cells": [
+            5
+          ],
+          "adds_result": [
+            {
+              "cell": 5,
+              "before": 100185,
+              "delta": 700,
+              "after": 100885
+            }
+          ],
+          "reads": [
+            {
+              "cell": 5,
+              "offset": 20480,
+              "hash": "970831987094934e58bdc973f3d09cb6"
+            }
+          ],
+          "bytes_sent": 5464,
+          "ready_ms": 5754.92,
+          "apply_ms": 3206.9
+        }
+      }
+    }
+  },
+  "v1": {
+    "committed": [
+      "tx-1",
+      "tx-3"
+    ],
+    "outcome": "committed",
+    "points": {
+      "a": "pnt_69ae64d507b647f76692",
+      "b": "pnt_fece519aa517c07436c9"
+    }
+  },
+  "conflicts": [
+    {
+      "txn": "tx-2",
+      "reasons": [
+        {
+          "node": "a",
+          "cells": [
+            1
+          ],
+          "kind": "write-write"
+        },
+        {
+          "node": "a",
+          "cells": [
+            1
+          ],
+          "kind": "read-write"
+        }
+      ]
+    }
+  ],
+  "retries": [
+    {
+      "txn": "tx-2",
+      "conflict": {
+        "txn": "tx-2",
+        "reasons": [
+          {
+            "node": "a",
+            "cells": [
+              1
+            ],
+            "kind": "write-write"
+          },
+          {
+            "node": "a",
+            "cells": [
+              1
+            ],
+            "kind": "read-write"
+          }
+        ]
+      },
+      "apply": {
+        "a": {
+          "changed_cells": [
+            1
+          ],
+          "adds_result": [
+            {
+              "cell": 1,
+              "before": 99537,
+              "delta": -300,
+              "after": 99237
+            }
+          ],
+          "bytes_sent": 5464
+        },
+        "b": {
+          "changed_cells": [
+            3
+          ],
+          "adds_result": [
+            {
+              "cell": 3,
+              "before": 100111,
+              "delta": 300,
+              "after": 100411
+            }
+          ],
+          "bytes_sent": 5464
+        }
+      },
+      "outcome": "committed"
+    }
+  ],
+  "expected": {
+    "a1": 99237,
+    "b2": 100574,
+    "total": 102918384,
+    "v1_a1": 99537
+  },
+  "probe": {
+    "a": {
+      "digest": "413c96bb2c2dff512fb0e36112f1930824eb26cbb80d563b70986ad34006f55f",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    },
+    "b": {
+      "digest": "5dae561f5c0567dd8234ca962ef00f1309585817b9d4f5e7ecfa36187929f6db",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 53092.08,
+  "inventory_before_teardown": {
+    "machines": 2,
+    "points": 6,
+    "networks": 2,
+    "disks": 2
+  },
+  "teardown": {
+    "machines": 2,
+    "points": 6,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

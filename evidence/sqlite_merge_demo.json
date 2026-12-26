@@ -1,0 +1,463 @@
+{
+  "kind": "sqlite_merge_demo",
+  "started_unix": 1798122754.4645905,
+  "state": {
+    "engine": "Python stdlib sqlite3 (in-memory ACID database)",
+    "accounts": 1024,
+    "initial_total": 102909712,
+    "oracle_digests": {
+      "v0": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af",
+      "v1": "a038e4dbb1a8bf83173f7578c7290d6e4da539f31500f19bcbffa14f6598aba1",
+      "v2": "37439ad30dacc2b6a5466f7718c351832c4f69f044755829442673dcce31544e"
+    },
+    "oracle_totals": {
+      "v0": 102909712,
+      "v1": 102909712,
+      "v2": 102909712
+    },
+    "sqlite_version": "3.46.1"
+  },
+  "txns_a": [
+    {
+      "id": "A1",
+      "transfers": [
+        [
+          1,
+          2,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "A2",
+      "transfers": [
+        [
+          3,
+          4,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "A3",
+      "transfers": [
+        [
+          5,
+          6,
+          700
+        ]
+      ]
+    },
+    {
+      "id": "A4",
+      "transfers": [
+        [
+          7,
+          8,
+          200
+        ]
+      ]
+    }
+  ],
+  "txns_b": [
+    {
+      "id": "B1",
+      "transfers": [
+        [
+          5,
+          9,
+          400
+        ]
+      ]
+    },
+    {
+      "id": "B2",
+      "transfers": [
+        [
+          12,
+          13,
+          250
+        ]
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "account": 5,
+      "left": {
+        "txn": "A3",
+        "before": 100185,
+        "after": 99485
+      },
+      "right": {
+        "txn": "B1",
+        "before": 100185,
+        "after": 99785
+      },
+      "resolution": "prefer-left; rebase right txn on merged V1"
+    }
+  ],
+  "policy": "prefer-left; non-conflicting right txns merged into V1; conflicting right txn rebased on V1 into V2",
+  "warm": {
+    "machine_id": "mch_bfc16db9d5b1b14afdfb",
+    "address": "10.64.0.3",
+    "boot_ms": 3903.43,
+    "total_ms": 13085.36,
+    "health": {
+      "ok": true,
+      "service": "mitosis-agent",
+      "pid": 1,
+      "hostname": "sqlite-merge-warm",
+      "warm_seconds": 0.043,
+      "uptime_seconds": 0.254,
+      "now": 1798122767.325,
+      "boot_nonce": "088811c0810c115f",
+      "memory_marker": "22fb61559ea6b71e",
+      "sqlite_version": "3.46.1",
+      "accounts": 1024,
+      "total_balance": 102909712,
+      "db_pages": 5,
+      "gen_ms": 42.9,
+      "boot_epoch": 1798122767.165,
+      "warm_key_on_disk": false
+    }
+  },
+  "branches": {
+    "a": {
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "A1",
+            "touched": [
+              1,
+              2
+            ],
+            "changes": {
+              "1": [
+                100037,
+                99537
+              ],
+              "2": [
+                100074,
+                100574
+              ]
+            }
+          },
+          {
+            "id": "A2",
+            "touched": [
+              3,
+              4
+            ],
+            "changes": {
+              "3": [
+                100111,
+                99811
+              ],
+              "4": [
+                100148,
+                100448
+              ]
+            }
+          },
+          {
+            "id": "A3",
+            "touched": [
+              5,
+              6
+            ],
+            "changes": {
+              "5": [
+                100185,
+                99485
+              ],
+              "6": [
+                100222,
+                100922
+              ]
+            }
+          },
+          {
+            "id": "A4",
+            "touched": [
+              7,
+              8
+            ],
+            "changes": {
+              "7": [
+                100259,
+                100059
+              ],
+              "8": [
+                100296,
+                100496
+              ]
+            }
+          }
+        ],
+        "digest": "abd3418ad91ccd114d093a2a643651943a0a8962646991bfd9f2016cda3a45e1",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "run_ms": 154.88,
+      "response_ms": 58.324,
+      "marker": "22fb61559ea6b71e",
+      "boot_nonce": "088811c0810c115f",
+      "pid": 1,
+      "hostname": "sqlite-merge-a",
+      "branch": "a",
+      "ready_ms": 3112.98,
+      "point": "pnt_f9036f9203cbeaaad7be",
+      "point_capture_ms": 168.83,
+      "fork_marker": "22fb61559ea6b71e",
+      "fork_boot_nonce": "088811c0810c115f",
+      "fork": {
+        "ready_ms": 3112.98,
+        "health_marker": "22fb61559ea6b71e",
+        "health_boot_nonce": "088811c0810c115f"
+      }
+    },
+    "b": {
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "B1",
+            "touched": [
+              5,
+              9
+            ],
+            "changes": {
+              "5": [
+                100185,
+                99785
+              ],
+              "9": [
+                100333,
+                100733
+              ]
+            }
+          },
+          {
+            "id": "B2",
+            "touched": [
+              12,
+              13
+            ],
+            "changes": {
+              "12": [
+                100444,
+                100194
+              ],
+              "13": [
+                100481,
+                100731
+              ]
+            }
+          }
+        ],
+        "digest": "0675f9b932800fa1856f8d37f0a8531b569493fe7a8cc0b43f4aeb6aa8714661",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "run_ms": 102.16,
+      "response_ms": 40.16,
+      "marker": "22fb61559ea6b71e",
+      "boot_nonce": "088811c0810c115f",
+      "pid": 1,
+      "hostname": "sqlite-merge-b",
+      "branch": "b",
+      "ready_ms": 2737.58,
+      "point": "pnt_eb763e52254ba3008c74",
+      "point_capture_ms": 233.21,
+      "fork_marker": "22fb61559ea6b71e",
+      "fork_boot_nonce": "088811c0810c115f",
+      "fork": {
+        "ready_ms": 2737.58,
+        "health_marker": "22fb61559ea6b71e",
+        "health_boot_nonce": "088811c0810c115f"
+      }
+    },
+    "wall_ms": 3621.24
+  },
+  "merge_v1": {
+    "from_point": "pnt_c2ab74bfd8740509096d",
+    "applied_accounts": 10,
+    "nonconflicting_b_txns": [
+      "B2"
+    ],
+    "ready_ms": 1920.64,
+    "run": {
+      "value": {
+        "op": "patch",
+        "applied": 10,
+        "digest": "a038e4dbb1a8bf83173f7578c7290d6e4da539f31500f19bcbffa14f6598aba1",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "run_ms": 106.41,
+      "response_ms": 32.074,
+      "marker": "22fb61559ea6b71e",
+      "boot_nonce": "088811c0810c115f",
+      "pid": 1,
+      "hostname": "sqlite-merge-v1"
+    },
+    "point": "pnt_95507fe1d93fd907f238",
+    "point_capture_ms": 195.13,
+    "marker_ok": true
+  },
+  "rebase_v2": {
+    "from_point": "pnt_95507fe1d93fd907f238",
+    "rebased_txns": [
+      "B1"
+    ],
+    "ready_ms": 1506.53,
+    "run": {
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "B1",
+            "touched": [
+              5,
+              9
+            ],
+            "changes": {
+              "5": [
+                99485,
+                99085
+              ],
+              "9": [
+                100333,
+                100733
+              ]
+            }
+          }
+        ],
+        "digest": "37439ad30dacc2b6a5466f7718c351832c4f69f044755829442673dcce31544e",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "run_ms": 214.62,
+      "response_ms": 115.217,
+      "marker": "22fb61559ea6b71e",
+      "boot_nonce": "088811c0810c115f",
+      "pid": 1,
+      "hostname": "sqlite-merge-v2"
+    },
+    "point": "pnt_b2d7701721a6786f08fc",
+    "point_capture_ms": 321.88,
+    "marker_ok": true
+  },
+  "probes": {
+    "v1": {
+      "version": "v1",
+      "point": "pnt_95507fe1d93fd907f238",
+      "ready_ms": 1490.07,
+      "state": {
+        "op": "state",
+        "digest": "a038e4dbb1a8bf83173f7578c7290d6e4da539f31500f19bcbffa14f6598aba1",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true
+    },
+    "v2": {
+      "version": "v2",
+      "point": "pnt_b2d7701721a6786f08fc",
+      "ready_ms": 1971.02,
+      "state": {
+        "op": "state",
+        "digest": "37439ad30dacc2b6a5466f7718c351832c4f69f044755829442673dcce31544e",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1"
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true
+    }
+  },
+  "ledger": {
+    "head": 2,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "node": {
+          "sqlite": {
+            "point_id": "pnt_c2ab74bfd8740509096d",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          }
+        },
+        "total": 102909712,
+        "protocol": "sqlite-merge"
+      },
+      "1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "node": {
+          "sqlite": {
+            "point_id": "pnt_95507fe1d93fd907f238",
+            "digest": "a038e4dbb1a8bf83173f7578c7290d6e4da539f31500f19bcbffa14f6598aba1"
+          }
+        },
+        "total": 102909712,
+        "protocol": "sqlite-merge",
+        "merged_from": {
+          "a": "pnt_f9036f9203cbeaaad7be",
+          "b": "pnt_eb763e52254ba3008c74"
+        },
+        "merged_b_txns": [
+          "B2"
+        ]
+      },
+      "2": {
+        "version": 2,
+        "parents": [
+          1
+        ],
+        "node": {
+          "sqlite": {
+            "point_id": "pnt_b2d7701721a6786f08fc",
+            "digest": "37439ad30dacc2b6a5466f7718c351832c4f69f044755829442673dcce31544e"
+          }
+        },
+        "total": 102909712,
+        "protocol": "sqlite-merge",
+        "rebased_txns": [
+          "B1"
+        ]
+      }
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 27152.2,
+  "teardown": {
+    "machines": 2,
+    "ports": 0,
+    "points": 5,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  }
+}

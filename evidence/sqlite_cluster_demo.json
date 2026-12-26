@@ -1,0 +1,406 @@
+{
+  "kind": "sqlite_cluster_demo",
+  "started_unix": 1798125226.6395905,
+  "state": {
+    "engine": "two replicated in-memory SQLite nodes",
+    "accounts": 1024,
+    "initial_total": 102909712,
+    "oracle_digests": {
+      "v0": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af",
+      "v1": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b"
+    },
+    "oracle_totals": {
+      "v0": 102909712,
+      "v1": 102909712
+    },
+    "txn": {
+      "id": "T1",
+      "transfers": [
+        [
+          1,
+          2,
+          500
+        ],
+        [
+          3,
+          4,
+          300
+        ]
+      ]
+    },
+    "expected_changes": {
+      "1": [
+        100037,
+        99537
+      ],
+      "2": [
+        100074,
+        100574
+      ],
+      "3": [
+        100111,
+        99811
+      ],
+      "4": [
+        100148,
+        100448
+      ]
+    },
+    "sqlite_version": "3.46.1"
+  },
+  "nodes": {
+    "a": {
+      "machine_id": "mch_46c87a15150605751fbc",
+      "address": "10.64.0.3",
+      "boot_ms": 3156.2,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "sqlite-cluster-a",
+        "warm_seconds": 0.039,
+        "uptime_seconds": 0.24,
+        "now": 1798125238.978,
+        "boot_nonce": "c7d23d627bcfbfab",
+        "memory_marker": "f4c690c578a11d0e",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 5,
+        "pending": null,
+        "gen_ms": 0.0,
+        "boot_epoch": 1798125238.832,
+        "warm_key_on_disk": false
+      }
+    },
+    "b": {
+      "machine_id": "mch_24380769888be1ef74d3",
+      "address": "10.64.0.4",
+      "boot_ms": 1723.93,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "sqlite-cluster-b",
+        "warm_seconds": 0.04,
+        "uptime_seconds": 0.213,
+        "now": 1798125248.944,
+        "boot_nonce": "a2bd65e711a63a05",
+        "memory_marker": "ad31266e05a837d8",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 5,
+        "pending": null,
+        "gen_ms": 0.0,
+        "boot_epoch": 1798125248.814,
+        "warm_key_on_disk": false
+      }
+    }
+  },
+  "v0_points": {
+    "a": "pnt_0544bb0702fc0e7a72ee",
+    "b": "pnt_25e7661d76b9c7e2d352"
+  },
+  "crash": {
+    "prepared_a": {
+      "op": "prepare",
+      "txn": "T1",
+      "txns": [
+        {
+          "id": "T1",
+          "touched": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "changes": {
+            "1": [
+              100037,
+              99537
+            ],
+            "2": [
+              100074,
+              100574
+            ],
+            "3": [
+              100111,
+              99811
+            ],
+            "4": [
+              100148,
+              100448
+            ]
+          }
+        }
+      ],
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": true
+    },
+    "prepared_b": {
+      "op": "prepare",
+      "txn": "T1",
+      "txns": [
+        {
+          "id": "T1",
+          "touched": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "changes": {
+            "1": [
+              100037,
+              99537
+            ],
+            "2": [
+              100074,
+              100574
+            ],
+            "3": [
+              100111,
+              99811
+            ],
+            "4": [
+              100148,
+              100448
+            ]
+          }
+        }
+      ],
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": true
+    },
+    "kill_a": {
+      "signal": "SIGKILL (force stop + remove)",
+      "kill_ms": 147.64,
+      "errors": []
+    },
+    "abort_b": {
+      "value": {
+        "op": "abort",
+        "txn": "T1",
+        "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1",
+        "pending": false
+      },
+      "run_ms": 12.66,
+      "response_ms": 3.513,
+      "marker": "ad31266e05a837d8",
+      "boot_nonce": "a2bd65e711a63a05"
+    },
+    "b_state_after_abort": {
+      "op": "state",
+      "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": false
+    },
+    "b_aborted_digest_ok": true,
+    "b_total_ok": true,
+    "pending_cleared": true
+  },
+  "commit": {
+    "prepare_a": {
+      "op": "prepare",
+      "txn": "T1",
+      "txns": [
+        {
+          "id": "T1",
+          "touched": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "changes": {
+            "1": [
+              100037,
+              99537
+            ],
+            "2": [
+              100074,
+              100574
+            ],
+            "3": [
+              100111,
+              99811
+            ],
+            "4": [
+              100148,
+              100448
+            ]
+          }
+        }
+      ],
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": true
+    },
+    "prepare_b": {
+      "op": "prepare",
+      "txn": "T1",
+      "txns": [
+        {
+          "id": "T1",
+          "touched": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "changes": {
+            "1": [
+              100037,
+              99537
+            ],
+            "2": [
+              100074,
+              100574
+            ],
+            "3": [
+              100111,
+              99811
+            ],
+            "4": [
+              100148,
+              100448
+            ]
+          }
+        }
+      ],
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": true
+    },
+    "commit_a": {
+      "op": "commit",
+      "txn": "T1",
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": false
+    },
+    "commit_b": {
+      "op": "commit",
+      "txn": "T1",
+      "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+      "total": 102909712,
+      "accounts": 1024,
+      "sqlite_version": "3.46.1",
+      "pending": false
+    },
+    "v1_points": {
+      "a": "pnt_f9705fcdfd2653a5c124",
+      "b": "pnt_ba93662d6487644269df"
+    },
+    "a_digest_ok": true,
+    "b_digest_ok": true,
+    "markers_ok": true
+  },
+  "probes": {
+    "a": {
+      "point": "pnt_f9705fcdfd2653a5c124",
+      "ready_ms": 1374.67,
+      "state": {
+        "op": "state",
+        "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1",
+        "pending": false
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "marker_ok": true
+    },
+    "b": {
+      "point": "pnt_ba93662d6487644269df",
+      "ready_ms": 1583.03,
+      "state": {
+        "op": "state",
+        "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+        "total": 102909712,
+        "accounts": 1024,
+        "sqlite_version": "3.46.1",
+        "pending": false
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "marker_ok": true
+    }
+  },
+  "ledger": {
+    "head": 1,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_0544bb0702fc0e7a72ee",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          },
+          "b": {
+            "point_id": "pnt_25e7661d76b9c7e2d352",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          }
+        },
+        "total": 102909712,
+        "protocol": "sqlite-cluster-2pc"
+      },
+      "1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_f9705fcdfd2653a5c124",
+            "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b"
+          },
+          "b": {
+            "point_id": "pnt_ba93662d6487644269df",
+            "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b"
+          }
+        },
+        "total": 102909712,
+        "protocol": "sqlite-cluster-2pc",
+        "txn": "T1"
+      }
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "teardown": {
+    "machines": 3,
+    "ports": 0,
+    "points": 4,
+    "networks": 3,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "elapsed_ms": 36698.76
+}

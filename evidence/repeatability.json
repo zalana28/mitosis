@@ -1,0 +1,116 @@
+{
+  "kind": "repeatability",
+  "forkmap": [
+    {
+      "run_id": "93685c59",
+      "workers": 4,
+      "items": 24,
+      "wall_ms": 8487.44,
+      "ready_p50_ms": 3262.0,
+      "compute_p50_ms": 4084.97,
+      "verified": true
+    },
+    {
+      "run_id": "219bc2b1",
+      "workers": 4,
+      "items": 24,
+      "wall_ms": 7807.46,
+      "ready_p50_ms": 3071.15,
+      "compute_p50_ms": 3682.27,
+      "verified": true
+    },
+    {
+      "run_id": "fb2aefb1",
+      "workers": 4,
+      "items": 24,
+      "wall_ms": 10075.52,
+      "ready_p50_ms": 3560.27,
+      "compute_p50_ms": 4467.0,
+      "verified": true
+    }
+  ],
+  "ledger": [
+    {
+      "ok": true,
+      "elapsed_ms": 49855.49,
+      "bytes_ratio": 0.01303,
+      "invariant_conserved": true,
+      "conflicts": 2
+    },
+    {
+      "ok": true,
+      "elapsed_ms": 58709.47,
+      "bytes_ratio": 0.01303,
+      "invariant_conserved": true,
+      "conflicts": 2
+    },
+    {
+      "ok": true,
+      "elapsed_ms": 60320.42,
+      "bytes_ratio": 0.01303,
+      "invariant_conserved": true,
+      "conflicts": 2
+    }
+  ],
+  "sigkill": [
+    {
+      "ok": true,
+      "elapsed_ms": 57524.74,
+      "outcomes": [
+        "rolled-back",
+        "rolled-forward",
+        "already-committed"
+      ],
+      "child_signals": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ok": true,
+      "elapsed_ms": 63036.92,
+      "outcomes": [
+        "rolled-back",
+        "rolled-forward",
+        "already-committed"
+      ],
+      "child_signals": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "ok": true,
+      "elapsed_ms": 61102.02,
+      "outcomes": [
+        "rolled-back",
+        "rolled-forward",
+        "already-committed"
+      ],
+      "child_signals": [
+        9,
+        9,
+        9
+      ]
+    }
+  ],
+  "summary": {
+    "forkmap_wall_ms": {
+      "min": 7807.46,
+      "median": 8487.44,
+      "max": 10075.52
+    },
+    "ledger_elapsed_ms": {
+      "min": 49855.49,
+      "median": 58709.47,
+      "max": 60320.42
+    },
+    "sigkill_elapsed_ms": {
+      "min": 57524.74,
+      "median": 61102.02,
+      "max": 63036.92
+    }
+  }
+}

@@ -1,0 +1,2397 @@
+{
+  "kind": "sqlite_meiosis_demo",
+  "started_unix": 1798226203.3696473,
+  "state": {
+    "engine": "two-node replicated in-memory SQLite",
+    "accounts": 1024,
+    "initial_total": 102909712,
+    "columns": {
+      "balance": "additive",
+      "tier": "opaque"
+    },
+    "policy": "theirs",
+    "txns": {
+      "A1": {
+        "id": "A1",
+        "transfers": [
+          [
+            1,
+            2,
+            500
+          ]
+        ]
+      },
+      "A2": {
+        "id": "A2",
+        "transfers": [
+          [
+            5,
+            6,
+            700
+          ]
+        ],
+        "tiers": [
+          [
+            5,
+            "gold"
+          ]
+        ]
+      },
+      "B1": {
+        "id": "B1",
+        "transfers": [
+          [
+            5,
+            9,
+            400
+          ]
+        ],
+        "tiers": [
+          [
+            5,
+            "frozen"
+          ]
+        ]
+      },
+      "B2": {
+        "id": "B2",
+        "transfers": [
+          [
+            7,
+            8,
+            200
+          ]
+        ]
+      },
+      "C1": {
+        "id": "C1",
+        "transfers": [
+          [
+            20,
+            30,
+            60444
+          ]
+        ]
+      },
+      "D1": {
+        "id": "D1",
+        "transfers": [
+          [
+            20,
+            40,
+            50370
+          ]
+        ]
+      }
+    },
+    "branches": {
+      "A": [
+        "A1",
+        "A2"
+      ],
+      "B": [
+        "B1",
+        "B2"
+      ],
+      "C": [
+        "C1"
+      ],
+      "D": [
+        "D1"
+      ]
+    },
+    "oracle_digests": {
+      "v0": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c",
+      "A": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+      "B": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+      "C": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+      "D": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987",
+      "child": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+    },
+    "oracle_totals": {
+      "v0": 102909712,
+      "A": 102909712,
+      "B": 102909712,
+      "C": 102909712,
+      "D": 102909712,
+      "child": 102909712
+    },
+    "withdraw": {
+      "C": 60444,
+      "D": 50370
+    },
+    "sqlite_version": "3.46.1"
+  },
+  "branches": {
+    "A": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "txns": [
+        "A1",
+        "A2"
+      ],
+      "outcome": "committed",
+      "term": 1005,
+      "points": {
+        "a": "pnt_69bfa59b5dceda93997c",
+        "b": "pnt_6a46e34c85a78abd2c5f"
+      },
+      "digests": {
+        "a": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+        "b": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+      },
+      "honest_heads": {
+        "honest1": 1,
+        "honest2": 1,
+        "honest3": 1
+      },
+      "stages": {
+        "a": {
+          "point_id": "pnt_69bfa59b5dceda93997c",
+          "digest_after": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+          "digest_ok": true,
+          "ready_ms": 1603.14,
+          "apply_ms": 99.37,
+          "capture_ms": 103.2,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        },
+        "b": {
+          "point_id": "pnt_6a46e34c85a78abd2c5f",
+          "digest_after": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+          "digest_ok": true,
+          "ready_ms": 1611.51,
+          "apply_ms": 95.88,
+          "capture_ms": 84.31,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        }
+      },
+      "crash": null
+    },
+    "B": {
+      "version": 2,
+      "parents": [
+        0
+      ],
+      "txns": [
+        "B1",
+        "B2"
+      ],
+      "outcome": "committed",
+      "term": 1010,
+      "points": {
+        "a": "pnt_2443f6461aec3bfaf837",
+        "b": "pnt_de309cd7697ea7b1b116"
+      },
+      "digests": {
+        "a": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+        "b": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+      },
+      "honest_heads": {
+        "honest1": 2,
+        "honest2": 2,
+        "honest3": 2
+      },
+      "stages": {
+        "a": {
+          "point_id": "pnt_2443f6461aec3bfaf837",
+          "digest_after": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+          "digest_ok": true,
+          "ready_ms": 1576.67,
+          "apply_ms": 95.97,
+          "capture_ms": 96.01,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        },
+        "b": {
+          "point_id": "pnt_de309cd7697ea7b1b116",
+          "digest_after": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+          "digest_ok": true,
+          "ready_ms": 1608.49,
+          "apply_ms": 96.96,
+          "capture_ms": 80.28,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        }
+      },
+      "crash": null
+    },
+    "C": {
+      "version": 4,
+      "parents": [
+        0
+      ],
+      "txns": [
+        "C1"
+      ],
+      "outcome": "committed",
+      "term": 1022,
+      "points": {
+        "a": "pnt_efc60eb7509aa7c0de54",
+        "b": "pnt_260a7985b02cef703ac1"
+      },
+      "digests": {
+        "a": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+        "b": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+      },
+      "honest_heads": {
+        "honest1": 4,
+        "honest2": 4,
+        "honest3": 4
+      },
+      "stages": {
+        "a": {
+          "point_id": "pnt_efc60eb7509aa7c0de54",
+          "digest_after": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+          "digest_ok": true,
+          "ready_ms": 1590.05,
+          "apply_ms": 95.51,
+          "capture_ms": 100.35,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        },
+        "b": {
+          "point_id": "pnt_260a7985b02cef703ac1",
+          "digest_after": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+          "digest_ok": true,
+          "ready_ms": 1515.37,
+          "apply_ms": 88.44,
+          "capture_ms": 101.73,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": null
+        }
+      },
+      "crash": null
+    },
+    "D": {
+      "version": 5,
+      "parents": [
+        0
+      ],
+      "txns": [
+        "D1"
+      ],
+      "outcome": "committed",
+      "term": 1022,
+      "points": {
+        "a": "pnt_2821f66d63be6880b511",
+        "b": "pnt_858384fdf7473f70237d"
+      },
+      "digests": {
+        "a": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987",
+        "b": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+      },
+      "honest_heads": {
+        "honest1": 5,
+        "honest2": 5,
+        "honest3": 5
+      },
+      "stages": {
+        "a": {
+          "point_id": null,
+          "digest_after": null,
+          "digest_ok": null,
+          "ready_ms": null,
+          "apply_ms": null,
+          "capture_ms": null,
+          "marker_ok": null,
+          "boot_nonce_ok": null,
+          "error": null
+        },
+        "b": {
+          "point_id": null,
+          "digest_after": null,
+          "digest_ok": null,
+          "ready_ms": null,
+          "apply_ms": null,
+          "capture_ms": null,
+          "marker_ok": null,
+          "boot_nonce_ok": null,
+          "error": null
+        }
+      },
+      "crash": {
+        "failpoint": "after_publish",
+        "commit_child": {
+          "action": "commit",
+          "returncode": -9,
+          "terminated_by_signal": true,
+          "signal": 9,
+          "stderr": "",
+          "parsed": null
+        },
+        "intent_before_recovery": {
+          "version": 5,
+          "base_version": 0,
+          "parents": [
+            0
+          ],
+          "protocol": "karyogamy-2pc",
+          "expect": {
+            "a": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987",
+            "b": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+          },
+          "plan": {
+            "a": {
+              "kind": "txn",
+              "txns": [
+                "D1"
+              ]
+            },
+            "b": {
+              "kind": "txn",
+              "txns": [
+                "D1"
+              ]
+            }
+          },
+          "staged": {
+            "a": {
+              "point_id": "pnt_2821f66d63be6880b511",
+              "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+            },
+            "b": {
+              "point_id": "pnt_858384fdf7473f70237d",
+              "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+            }
+          },
+          "status": "prepared",
+          "failpoint": "after_publish",
+          "started_unix": 1798226262.673612
+        },
+        "head_before": 5,
+        "recovery_process": {
+          "action": "recover",
+          "returncode": 0,
+          "terminated_by_signal": false,
+          "signal": null,
+          "stderr": "",
+          "parsed": {
+            "action": "recover",
+            "result": {
+              "outcome": "already-committed",
+              "version": 5,
+              "head": 5,
+              "cleared_intent": true
+            }
+          }
+        },
+        "recovery_result": {
+          "outcome": "already-committed",
+          "version": 5,
+          "head": 5,
+          "cleared_intent": true
+        },
+        "head_after": 5
+      }
+    }
+  },
+  "merge": {
+    "inputs": {
+      "base": {
+        "sha256": "4a3c8e5d7403d5070f064bd44a0d78aada683946d9ea5b40a854243069c22ee3",
+        "ready_ms": {
+          "a": 1924.68,
+          "b": 1863.04
+        }
+      },
+      "left": {
+        "sha256": "cf95c7f5f8787b3e727b3c61a78cb55aa82086a44124bf44b437550e27bcaeac",
+        "ready_ms": {
+          "a": 1822.07,
+          "b": 1968.7
+        }
+      },
+      "right": {
+        "sha256": "93d230018464ae4ab5d804c9528467729e8acbc5e290a03a30623565a3601180",
+        "ready_ms": {
+          "a": 1492.99,
+          "b": 1917.55
+        }
+      }
+    },
+    "touched": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "images": {
+      "base": {
+        "1": {
+          "balance": 100037,
+          "tier": "standard"
+        },
+        "2": {
+          "balance": 100074,
+          "tier": "standard"
+        },
+        "5": {
+          "balance": 100185,
+          "tier": "standard"
+        },
+        "6": {
+          "balance": 100222,
+          "tier": "standard"
+        },
+        "7": {
+          "balance": 100259,
+          "tier": "gold"
+        },
+        "8": {
+          "balance": 100296,
+          "tier": "standard"
+        },
+        "9": {
+          "balance": 100333,
+          "tier": "standard"
+        }
+      },
+      "left": {
+        "1": {
+          "balance": 99537,
+          "tier": "standard"
+        },
+        "2": {
+          "balance": 100574,
+          "tier": "standard"
+        },
+        "5": {
+          "balance": 99485,
+          "tier": "gold"
+        },
+        "6": {
+          "balance": 100922,
+          "tier": "standard"
+        },
+        "7": {
+          "balance": 100259,
+          "tier": "gold"
+        },
+        "8": {
+          "balance": 100296,
+          "tier": "standard"
+        },
+        "9": {
+          "balance": 100333,
+          "tier": "standard"
+        }
+      },
+      "right": {
+        "1": {
+          "balance": 100037,
+          "tier": "standard"
+        },
+        "2": {
+          "balance": 100074,
+          "tier": "standard"
+        },
+        "5": {
+          "balance": 99785,
+          "tier": "frozen"
+        },
+        "6": {
+          "balance": 100222,
+          "tier": "standard"
+        },
+        "7": {
+          "balance": 100059,
+          "tier": "gold"
+        },
+        "8": {
+          "balance": 100496,
+          "tier": "standard"
+        },
+        "9": {
+          "balance": 100733,
+          "tier": "standard"
+        }
+      }
+    },
+    "decisions": [
+      {
+        "key": "1",
+        "column": "balance",
+        "base": 100037,
+        "left": 99537,
+        "right": 100037,
+        "kind": "left",
+        "merged": 99537
+      },
+      {
+        "key": "2",
+        "column": "balance",
+        "base": 100074,
+        "left": 100574,
+        "right": 100074,
+        "kind": "left",
+        "merged": 100574
+      },
+      {
+        "key": "5",
+        "column": "balance",
+        "base": 100185,
+        "left": 99485,
+        "right": 99785,
+        "kind": "delta-compose",
+        "merged": 99085
+      },
+      {
+        "key": "5",
+        "column": "tier",
+        "base": "standard",
+        "left": "gold",
+        "right": "frozen",
+        "kind": "conflict-theirs",
+        "merged": "frozen"
+      },
+      {
+        "key": "6",
+        "column": "balance",
+        "base": 100222,
+        "left": 100922,
+        "right": 100222,
+        "kind": "left",
+        "merged": 100922
+      },
+      {
+        "key": "7",
+        "column": "balance",
+        "base": 100259,
+        "left": 100259,
+        "right": 100059,
+        "kind": "right",
+        "merged": 100059
+      },
+      {
+        "key": "8",
+        "column": "balance",
+        "base": 100296,
+        "left": 100296,
+        "right": 100496,
+        "kind": "right",
+        "merged": 100496
+      },
+      {
+        "key": "9",
+        "column": "balance",
+        "base": 100333,
+        "left": 100333,
+        "right": 100733,
+        "kind": "right",
+        "merged": 100733
+      }
+    ],
+    "conflicts": [
+      {
+        "key": "5",
+        "column": "balance",
+        "base": 100185,
+        "left": 99485,
+        "right": 99785,
+        "kind": "delta-compose",
+        "merged": 99085
+      },
+      {
+        "key": "5",
+        "column": "tier",
+        "base": "standard",
+        "left": "gold",
+        "right": "frozen",
+        "kind": "conflict-theirs",
+        "merged": "frozen"
+      }
+    ],
+    "summary": {
+      "unchanged": 2040,
+      "left": 3,
+      "delta-compose": 1,
+      "conflict-theirs": 1,
+      "right": 3
+    },
+    "merged_digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+    "oracle_digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+    "patch": {
+      "updates": {
+        "1": {
+          "balance": 99537
+        },
+        "2": {
+          "balance": 100574
+        },
+        "5": {
+          "balance": 99085,
+          "tier": "frozen"
+        },
+        "6": {
+          "balance": 100922
+        },
+        "7": {
+          "balance": 100059
+        },
+        "8": {
+          "balance": 100496
+        },
+        "9": {
+          "balance": 100733
+        }
+      },
+      "expect": {
+        "1": {
+          "balance": 100037
+        },
+        "2": {
+          "balance": 100074
+        },
+        "5": {
+          "balance": 100185,
+          "tier": "standard"
+        },
+        "6": {
+          "balance": 100222
+        },
+        "7": {
+          "balance": 100259
+        },
+        "8": {
+          "balance": 100296
+        },
+        "9": {
+          "balance": 100333
+        }
+      }
+    },
+    "ok": true
+  },
+  "crash": [
+    {
+      "name": "A-sigkill-after-first-stage",
+      "failpoint": "after_stage_a",
+      "commit_child": {
+        "action": "commit",
+        "returncode": -9,
+        "terminated_by_signal": true,
+        "signal": 9,
+        "stderr": "",
+        "parsed": null
+      },
+      "intent_before_recovery": {
+        "version": 3,
+        "base_version": 0,
+        "parents": [
+          1,
+          2
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+          "b": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+        },
+        "plan": {
+          "a": {
+            "kind": "patch",
+            "rows": 7,
+            "sha256": "ca56024de861bcb8816256e4b203f32a0333c01cab081e0ccf0f192b6d148de7"
+          },
+          "b": {
+            "kind": "patch",
+            "rows": 7,
+            "sha256": "ca56024de861bcb8816256e4b203f32a0333c01cab081e0ccf0f192b6d148de7"
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_5d593af5ad8f14f3e0d2",
+            "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+          }
+        },
+        "status": "preparing",
+        "failpoint": "after_stage_a",
+        "started_unix": 1798226246.3497758
+      },
+      "head_before": 2,
+      "recovery_process": {
+        "action": "recover",
+        "returncode": 0,
+        "terminated_by_signal": false,
+        "signal": null,
+        "stderr": "",
+        "parsed": {
+          "action": "recover",
+          "result": {
+            "outcome": "rolled-back",
+            "version": 3,
+            "base_version": 0,
+            "staged_nodes": [
+              "a"
+            ],
+            "missing_nodes": [
+              "b"
+            ],
+            "removed_points": [
+              {
+                "node": "a",
+                "point_id": "pnt_5d593af5ad8f14f3e0d2"
+              }
+            ],
+            "errors": []
+          }
+        }
+      },
+      "recovery_result": {
+        "outcome": "rolled-back",
+        "version": 3,
+        "base_version": 0,
+        "staged_nodes": [
+          "a"
+        ],
+        "missing_nodes": [
+          "b"
+        ],
+        "removed_points": [
+          {
+            "node": "a",
+            "point_id": "pnt_5d593af5ad8f14f3e0d2"
+          }
+        ],
+        "errors": []
+      },
+      "head_after": {
+        "head": 2,
+        "versions": [
+          0,
+          1,
+          2
+        ]
+      },
+      "staged_point_check": [
+        {
+          "node": "a",
+          "point_id": "pnt_5d593af5ad8f14f3e0d2",
+          "exists": false,
+          "error": "Missing"
+        }
+      ]
+    },
+    {
+      "name": "B-sigkill-after-prepared",
+      "failpoint": "after_prepared",
+      "commit_child": {
+        "action": "commit",
+        "returncode": -9,
+        "terminated_by_signal": true,
+        "signal": 9,
+        "stderr": "",
+        "parsed": null
+      },
+      "intent_before_recovery": {
+        "version": 3,
+        "base_version": 0,
+        "parents": [
+          1,
+          2
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+          "b": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+        },
+        "plan": {
+          "a": {
+            "kind": "patch",
+            "rows": 7,
+            "sha256": "ca56024de861bcb8816256e4b203f32a0333c01cab081e0ccf0f192b6d148de7"
+          },
+          "b": {
+            "kind": "patch",
+            "rows": 7,
+            "sha256": "ca56024de861bcb8816256e4b203f32a0333c01cab081e0ccf0f192b6d148de7"
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_0b3f3a0057c05c967742",
+            "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+          },
+          "b": {
+            "point_id": "pnt_c6b40561ae70a9b42cd7",
+            "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+          }
+        },
+        "status": "prepared",
+        "failpoint": "after_prepared",
+        "started_unix": 1798226249.83067
+      },
+      "head_before": 2,
+      "recovery_process": {
+        "action": "recover",
+        "returncode": 0,
+        "terminated_by_signal": false,
+        "signal": null,
+        "stderr": "",
+        "parsed": {
+          "action": "recover",
+          "result": {
+            "outcome": "rolled-forward",
+            "version": 3,
+            "head": 3,
+            "points": {
+              "a": {
+                "point_id": "pnt_0b3f3a0057c05c967742",
+                "ready": true,
+                "failed": null
+              },
+              "b": {
+                "point_id": "pnt_c6b40561ae70a9b42cd7",
+                "ready": true,
+                "failed": null
+              }
+            },
+            "version_record": {
+              "version": 3,
+              "parents": [
+                1,
+                2
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_0b3f3a0057c05c967742",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                },
+                "b": {
+                  "point_id": "pnt_c6b40561ae70a9b42cd7",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "recovery",
+              "committed_unix": 1798226254.6774328
+            }
+          }
+        }
+      },
+      "recovery_result": {
+        "outcome": "rolled-forward",
+        "version": 3,
+        "head": 3,
+        "points": {
+          "a": {
+            "point_id": "pnt_0b3f3a0057c05c967742",
+            "ready": true,
+            "failed": null
+          },
+          "b": {
+            "point_id": "pnt_c6b40561ae70a9b42cd7",
+            "ready": true,
+            "failed": null
+          }
+        },
+        "version_record": {
+          "version": 3,
+          "parents": [
+            1,
+            2
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_0b3f3a0057c05c967742",
+              "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+            },
+            "b": {
+              "point_id": "pnt_c6b40561ae70a9b42cd7",
+              "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "recovery",
+          "committed_unix": 1798226254.6774328
+        }
+      },
+      "head_after": {
+        "head": 3,
+        "versions": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "staged_point_check": []
+    }
+  ],
+  "probes": {
+    "a": {
+      "point": "pnt_0b3f3a0057c05c967742",
+      "ready_ms": 1601.68,
+      "state": {
+        "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+        "total": 102909712,
+        "integrity": "ok",
+        "accounts": 1024
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "integrity_ok": true,
+      "marker_ok": true
+    },
+    "b": {
+      "point": "pnt_c6b40561ae70a9b42cd7",
+      "ready_ms": 1899.11,
+      "state": {
+        "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+        "total": 102909712,
+        "integrity": "ok",
+        "accounts": 1024
+      },
+      "digest_ok": true,
+      "total_ok": true,
+      "integrity_ok": true,
+      "marker_ok": true
+    }
+  },
+  "forged_write": {
+    "no_signature_status": 403,
+    "garbage_signature_status": 403
+  },
+  "registry": {
+    "kind": "signed quorum registry over KARYOGAMY 2PC",
+    "majority": 3,
+    "replicas": [
+      {
+        "id": "honest1",
+        "url": "http://127.0.0.1:51029",
+        "role": "honest"
+      },
+      {
+        "id": "honest2",
+        "url": "http://127.0.0.1:57513",
+        "role": "honest"
+      },
+      {
+        "id": "honest3",
+        "url": "http://127.0.0.1:41949",
+        "role": "honest"
+      },
+      {
+        "id": "byzantine",
+        "url": "http://127.0.0.1:59009",
+        "role": "byzantine"
+      }
+    ],
+    "record_signing": "RSA-SHA256 controller signatures; replicas verify with the public key",
+    "response_signing": "per-replica HMAC-SHA256 over (term, value)",
+    "byzantine": {
+      "fake_term": 999,
+      "fake_head": 666,
+      "behavior": "signs lies with its own valid replica secret, returns fake 200 acks"
+    },
+    "byzantine_calls": {
+      "get": 77,
+      "put": 24,
+      "delete": 7
+    },
+    "stored_records": [
+      {
+        "replica": "honest1",
+        "secret": "s1",
+        "key": "versions",
+        "term": 1026,
+        "value": {
+          "head": 5,
+          "versions": {
+            "0": {
+              "version": 0,
+              "parents": [],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_e4b62fbc5743a259a0c0",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                },
+                "b": {
+                  "point_id": "pnt_26b9b394a90064d862ba",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "bootstrap",
+              "committed_unix": 1798226228.5842166
+            },
+            "1": {
+              "version": 1,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_69bfa59b5dceda93997c",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                },
+                "b": {
+                  "point_id": "pnt_6a46e34c85a78abd2c5f",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226233.4076102
+            },
+            "2": {
+              "version": 2,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2443f6461aec3bfaf837",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                },
+                "b": {
+                  "point_id": "pnt_de309cd7697ea7b1b116",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226238.095763
+            },
+            "3": {
+              "version": 3,
+              "parents": [
+                1,
+                2
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_0b3f3a0057c05c967742",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                },
+                "b": {
+                  "point_id": "pnt_c6b40561ae70a9b42cd7",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "recovery",
+              "committed_unix": 1798226254.6774328
+            },
+            "4": {
+              "version": 4,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_efc60eb7509aa7c0de54",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                },
+                "b": {
+                  "point_id": "pnt_260a7985b02cef703ac1",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226262.3344164
+            },
+            "5": {
+              "version": 5,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2821f66d63be6880b511",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                },
+                "b": {
+                  "point_id": "pnt_858384fdf7473f70237d",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226267.1727033
+            }
+          }
+        },
+        "sig": "4867baefd9e73b443e4ad6bf4691537e93796f9c9b85d9e9c5eb23727c89638f",
+        "write_sig": "18cc344001ac7a207b42fa05ae6e757b0be5c40fc037d6b25559a4626b9266b488db903cc0fc43863a19c90463960a68bf3bd8ce59ed52802d58acbfb11c7cb3ea3dfd6e8b63bc09bfb4ef400df99b6019930073fb70c8fd8449fccad4bc159cdde6e749fc0aa15ae0d201dc2d3799677131f81cbbd7398de067cebed556ab1a674beae0bde3f875ae0f75808a934a63ff859b7c7393d62b1760f2d13068f46d145b432cc6f5266436aea6b9f53274292e81a2e477e9385856f39aea73c0b36347d91a6998fb85e6bdd97805d91bb56bdbfc3ee7e429515c754c8b8bc6c46e4c9f8ce8d7f92b154f35e601e4040067b73645ffffd917ea9c42233e22bce09fa3"
+      },
+      {
+        "replica": "honest1",
+        "secret": "s1",
+        "key": "intent",
+        "term": 1028,
+        "value": null,
+        "sig": "0259720d0e66452bebcd2bd9ba52665adb7f39d61eb630e6cd95870ee962d884",
+        "write_sig": "071e448a8c5593310b0968d356c5206761c75e06480a15134c88af45bdba7e2f808ffcfb33490206b77e8db965aba1072f0fac3b3c164800b40a99234e12476d88f8dda1d6d065621271c3afc809d89d5f83ff6ecb97b19c3e00ee641680f1fa1525317054924c5f7460dc8faf2ae7bc2c5777a107e2fda95586a2a3416ec133cf90e068bde88f7cf77ee2cd5de4e5baf4cff3e19670d8a6d0e2d3f74d95ad6a7647602bc6a1769db347560b2c30c134d44762b717bae748648bd83ccf37e0c91d1714d7757ee1cb8dca89f24e1ec1c13851f2747bd0b45e305deb72b2863dbde36e6b42f84e65247a180ab5547fad65067c4cd81401fb87d61cefcd79aaef0c"
+      },
+      {
+        "replica": "honest2",
+        "secret": "s2",
+        "key": "versions",
+        "term": 1026,
+        "value": {
+          "head": 5,
+          "versions": {
+            "0": {
+              "version": 0,
+              "parents": [],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_e4b62fbc5743a259a0c0",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                },
+                "b": {
+                  "point_id": "pnt_26b9b394a90064d862ba",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "bootstrap",
+              "committed_unix": 1798226228.5842166
+            },
+            "1": {
+              "version": 1,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_69bfa59b5dceda93997c",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                },
+                "b": {
+                  "point_id": "pnt_6a46e34c85a78abd2c5f",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226233.4076102
+            },
+            "2": {
+              "version": 2,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2443f6461aec3bfaf837",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                },
+                "b": {
+                  "point_id": "pnt_de309cd7697ea7b1b116",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226238.095763
+            },
+            "3": {
+              "version": 3,
+              "parents": [
+                1,
+                2
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_0b3f3a0057c05c967742",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                },
+                "b": {
+                  "point_id": "pnt_c6b40561ae70a9b42cd7",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "recovery",
+              "committed_unix": 1798226254.6774328
+            },
+            "4": {
+              "version": 4,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_efc60eb7509aa7c0de54",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                },
+                "b": {
+                  "point_id": "pnt_260a7985b02cef703ac1",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226262.3344164
+            },
+            "5": {
+              "version": 5,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2821f66d63be6880b511",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                },
+                "b": {
+                  "point_id": "pnt_858384fdf7473f70237d",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226267.1727033
+            }
+          }
+        },
+        "sig": "e785360cab24740391846dd9045648df6f621dc03a0d3c22b57f1a6d6910f0ad",
+        "write_sig": "18cc344001ac7a207b42fa05ae6e757b0be5c40fc037d6b25559a4626b9266b488db903cc0fc43863a19c90463960a68bf3bd8ce59ed52802d58acbfb11c7cb3ea3dfd6e8b63bc09bfb4ef400df99b6019930073fb70c8fd8449fccad4bc159cdde6e749fc0aa15ae0d201dc2d3799677131f81cbbd7398de067cebed556ab1a674beae0bde3f875ae0f75808a934a63ff859b7c7393d62b1760f2d13068f46d145b432cc6f5266436aea6b9f53274292e81a2e477e9385856f39aea73c0b36347d91a6998fb85e6bdd97805d91bb56bdbfc3ee7e429515c754c8b8bc6c46e4c9f8ce8d7f92b154f35e601e4040067b73645ffffd917ea9c42233e22bce09fa3"
+      },
+      {
+        "replica": "honest2",
+        "secret": "s2",
+        "key": "intent",
+        "term": 1028,
+        "value": null,
+        "sig": "11da04e261ceeca54492c2b67c8c7864763cb1676ee75f5a615a0950fed0bf26",
+        "write_sig": "071e448a8c5593310b0968d356c5206761c75e06480a15134c88af45bdba7e2f808ffcfb33490206b77e8db965aba1072f0fac3b3c164800b40a99234e12476d88f8dda1d6d065621271c3afc809d89d5f83ff6ecb97b19c3e00ee641680f1fa1525317054924c5f7460dc8faf2ae7bc2c5777a107e2fda95586a2a3416ec133cf90e068bde88f7cf77ee2cd5de4e5baf4cff3e19670d8a6d0e2d3f74d95ad6a7647602bc6a1769db347560b2c30c134d44762b717bae748648bd83ccf37e0c91d1714d7757ee1cb8dca89f24e1ec1c13851f2747bd0b45e305deb72b2863dbde36e6b42f84e65247a180ab5547fad65067c4cd81401fb87d61cefcd79aaef0c"
+      },
+      {
+        "replica": "honest3",
+        "secret": "s3",
+        "key": "versions",
+        "term": 1026,
+        "value": {
+          "head": 5,
+          "versions": {
+            "0": {
+              "version": 0,
+              "parents": [],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_e4b62fbc5743a259a0c0",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                },
+                "b": {
+                  "point_id": "pnt_26b9b394a90064d862ba",
+                  "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "bootstrap",
+              "committed_unix": 1798226228.5842166
+            },
+            "1": {
+              "version": 1,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_69bfa59b5dceda93997c",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                },
+                "b": {
+                  "point_id": "pnt_6a46e34c85a78abd2c5f",
+                  "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226233.4076102
+            },
+            "2": {
+              "version": 2,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2443f6461aec3bfaf837",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                },
+                "b": {
+                  "point_id": "pnt_de309cd7697ea7b1b116",
+                  "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226238.095763
+            },
+            "3": {
+              "version": 3,
+              "parents": [
+                1,
+                2
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_0b3f3a0057c05c967742",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                },
+                "b": {
+                  "point_id": "pnt_c6b40561ae70a9b42cd7",
+                  "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "recovery",
+              "committed_unix": 1798226254.6774328
+            },
+            "4": {
+              "version": 4,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_efc60eb7509aa7c0de54",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                },
+                "b": {
+                  "point_id": "pnt_260a7985b02cef703ac1",
+                  "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226262.3344164
+            },
+            "5": {
+              "version": 5,
+              "parents": [
+                0
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_2821f66d63be6880b511",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                },
+                "b": {
+                  "point_id": "pnt_858384fdf7473f70237d",
+                  "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "commit",
+              "committed_unix": 1798226267.1727033
+            }
+          }
+        },
+        "sig": "a2967ae09052b70ec93c5af8ad5dca2aeaa5dceb8512a726d8ba0b6d22eb2742",
+        "write_sig": "18cc344001ac7a207b42fa05ae6e757b0be5c40fc037d6b25559a4626b9266b488db903cc0fc43863a19c90463960a68bf3bd8ce59ed52802d58acbfb11c7cb3ea3dfd6e8b63bc09bfb4ef400df99b6019930073fb70c8fd8449fccad4bc159cdde6e749fc0aa15ae0d201dc2d3799677131f81cbbd7398de067cebed556ab1a674beae0bde3f875ae0f75808a934a63ff859b7c7393d62b1760f2d13068f46d145b432cc6f5266436aea6b9f53274292e81a2e477e9385856f39aea73c0b36347d91a6998fb85e6bdd97805d91bb56bdbfc3ee7e429515c754c8b8bc6c46e4c9f8ce8d7f92b154f35e601e4040067b73645ffffd917ea9c42233e22bce09fa3"
+      },
+      {
+        "replica": "honest3",
+        "secret": "s3",
+        "key": "intent",
+        "term": 1028,
+        "value": null,
+        "sig": "5ba681daa5ff66a34a11595a5e39da708aa63d01d4d131f3a2117d1135e4764e",
+        "write_sig": "071e448a8c5593310b0968d356c5206761c75e06480a15134c88af45bdba7e2f808ffcfb33490206b77e8db965aba1072f0fac3b3c164800b40a99234e12476d88f8dda1d6d065621271c3afc809d89d5f83ff6ecb97b19c3e00ee641680f1fa1525317054924c5f7460dc8faf2ae7bc2c5777a107e2fda95586a2a3416ec133cf90e068bde88f7cf77ee2cd5de4e5baf4cff3e19670d8a6d0e2d3f74d95ad6a7647602bc6a1769db347560b2c30c134d44762b717bae748648bd83ccf37e0c91d1714d7757ee1cb8dca89f24e1ec1c13851f2747bd0b45e305deb72b2863dbde36e6b42f84e65247a180ab5547fad65067c4cd81401fb87d61cefcd79aaef0c"
+      }
+    ],
+    "final_versions": {
+      "head": 5,
+      "versions": {
+        "0": {
+          "version": 0,
+          "parents": [],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_e4b62fbc5743a259a0c0",
+              "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+            },
+            "b": {
+              "point_id": "pnt_26b9b394a90064d862ba",
+              "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "bootstrap",
+          "committed_unix": 1798226228.5842166
+        },
+        "1": {
+          "version": 1,
+          "parents": [
+            0
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_69bfa59b5dceda93997c",
+              "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+            },
+            "b": {
+              "point_id": "pnt_6a46e34c85a78abd2c5f",
+              "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "commit",
+          "committed_unix": 1798226233.4076102
+        },
+        "2": {
+          "version": 2,
+          "parents": [
+            0
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_2443f6461aec3bfaf837",
+              "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+            },
+            "b": {
+              "point_id": "pnt_de309cd7697ea7b1b116",
+              "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "commit",
+          "committed_unix": 1798226238.095763
+        },
+        "3": {
+          "version": 3,
+          "parents": [
+            1,
+            2
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_0b3f3a0057c05c967742",
+              "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+            },
+            "b": {
+              "point_id": "pnt_c6b40561ae70a9b42cd7",
+              "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "recovery",
+          "committed_unix": 1798226254.6774328
+        },
+        "4": {
+          "version": 4,
+          "parents": [
+            0
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_efc60eb7509aa7c0de54",
+              "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+            },
+            "b": {
+              "point_id": "pnt_260a7985b02cef703ac1",
+              "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "commit",
+          "committed_unix": 1798226262.3344164
+        },
+        "5": {
+          "version": 5,
+          "parents": [
+            0
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_2821f66d63be6880b511",
+              "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+            },
+            "b": {
+              "point_id": "pnt_858384fdf7473f70237d",
+              "digest": "02a66e396fb178594f064bad95b352697b62fe115d2d165a6fa84e5e078c1987"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "commit",
+          "committed_unix": 1798226267.1727033
+        }
+      }
+    }
+  },
+  "nodes": {
+    "a": {
+      "machine_id": "mch_ba36b9c87f3632b55278",
+      "address": "10.64.0.2",
+      "boot_ms": 4303.63,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "rmeiosis-a",
+        "warm_seconds": 0.042,
+        "uptime_seconds": 0.234,
+        "now": 1798226227.749,
+        "boot_nonce": "f6753d8153d38066",
+        "memory_marker": "b0669673eaf85556",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 7,
+        "pending": null,
+        "gen_ms": 42.4,
+        "boot_epoch": 1798226227.61,
+        "warm_key_on_disk": false
+      }
+    },
+    "b": {
+      "machine_id": "mch_46b80feeff5965b15c09",
+      "address": "10.64.0.3",
+      "boot_ms": 4315.92,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "rmeiosis-b",
+        "warm_seconds": 0.038,
+        "uptime_seconds": 0.28,
+        "now": 1798226227.613,
+        "boot_nonce": "f50bb8988603d19f",
+        "memory_marker": "1bc877fbf79e87ef",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 7,
+        "pending": null,
+        "gen_ms": 38.1,
+        "boot_epoch": 1798226227.422,
+        "warm_key_on_disk": false
+      }
+    }
+  },
+  "v0_points": {
+    "a": "pnt_e4b62fbc5743a259a0c0",
+    "b": "pnt_26b9b394a90064d862ba"
+  },
+  "bootstrap": {
+    "head": 0,
+    "term": 1000
+  },
+  "child": {
+    "version": 3,
+    "parents": [
+      1,
+      2
+    ],
+    "committed_by": "recovery",
+    "points": {
+      "a": "pnt_0b3f3a0057c05c967742",
+      "b": "pnt_c6b40561ae70a9b42cd7"
+    },
+    "digests": {
+      "a": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2",
+      "b": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+    },
+    "head_after": 3,
+    "honest_heads": {
+      "honest1": 3,
+      "honest2": 3,
+      "honest3": 3
+    }
+  },
+  "semantic_conflict": {
+    "branches": [
+      "C",
+      "D"
+    ],
+    "head_before": 5,
+    "head_after": 5,
+    "merged_balance_20": -10074,
+    "balances_20": {
+      "base": 100740,
+      "valid_alone": {
+        "C": 40296,
+        "D": 50370
+      },
+      "composed": -10074
+    },
+    "decisions": [
+      {
+        "key": "20",
+        "column": "balance",
+        "base": 100740,
+        "left": 40296,
+        "right": 50370,
+        "kind": "delta-compose",
+        "merged": -10074
+      },
+      {
+        "key": "30",
+        "column": "balance",
+        "base": 100110,
+        "left": 160554,
+        "right": 100110,
+        "kind": "left",
+        "merged": 160554
+      },
+      {
+        "key": "40",
+        "column": "balance",
+        "base": 100480,
+        "left": 100480,
+        "right": 150850,
+        "kind": "right",
+        "merged": 150850
+      }
+    ],
+    "commit": {
+      "outcome": "db-rejected",
+      "version": 6,
+      "rejected": {
+        "node": "a",
+        "error": "IntegrityError: CHECK constraint failed: balance >= 0",
+        "digest_after": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c",
+        "total": 102909712,
+        "integrity": "ok",
+        "rejected": true
+      },
+      "rollback": {
+        "removed_points": [],
+        "errors": []
+      },
+      "stages": {
+        "a": {
+          "point_id": null,
+          "digest_after": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c",
+          "digest_ok": false,
+          "ready_ms": 1593.47,
+          "apply_ms": 93.2,
+          "capture_ms": null,
+          "marker_ok": true,
+          "boot_nonce_ok": true,
+          "error": "IntegrityError: CHECK constraint failed: balance >= 0"
+        },
+        "b": {
+          "point_id": null,
+          "digest_after": null,
+          "digest_ok": null,
+          "ready_ms": null,
+          "apply_ms": null,
+          "capture_ms": null,
+          "marker_ok": null,
+          "boot_nonce_ok": null,
+          "error": null
+        }
+      }
+    },
+    "intent_after": null
+  },
+  "gc": {
+    "removed": [],
+    "kept": 12,
+    "errors": []
+  },
+  "controller_public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs0rIvqvnHF0FRlc1WYZf\nBnFryCMQH45SwgUr6jm6EpcmlU8mud+ievXFHe+2ErMB1gSbUzwJiU3XvLtFWfOE\n2eME8kA1KSQckNWFMk6sLNXQ8dtAYsS8vxhSGWsg3DvhhsQHT9gPUXUxAh2WyJQo\n32SFcN5IqcRgZsDzmHbcUnsEOLqS7c6jd9ZoVYarczc4XISMtkjWg4/lcfUhjxfy\nky/vgrer+8KRVqboQ5T8WUW33TMHSUNssYtNJaAIFsEL4RnakCwvp5hVjhtJD74C\nxDmr+Gmma+kvS8kma0qh1Ca65W5Per+ojuRGFCkVh/uZLdrGtODodjTXh4xgvO6L\nFwIDAQAB\n-----END PUBLIC KEY-----\n",
+  "signed_records": [
+    {
+      "key": "versions",
+      "term": 1000,
+      "value": {
+        "head": 0,
+        "versions": {
+          "0": {
+            "version": 0,
+            "parents": [],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_e4b62fbc5743a259a0c0",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              },
+              "b": {
+                "point_id": "pnt_26b9b394a90064d862ba",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "bootstrap",
+            "committed_unix": 1798226228.5842166
+          }
+        }
+      },
+      "sig": "0a610b8cdba599ffd4165e6c85b6c23ad01114a52eb37f5de99451b40d1b274e8d21280e337f98e1a1fc24b63edd72dd01fec167e2ca77a6d3c55fb0460740a969b4cd564b7118e2754c8c1f739e2a018253d188a709710f0ecc04f87d92a42e49a91387bf2efdf8ea59a37f949d51091eadb2a327f5568c8776f6994ff968d3a73a56f5a38cacae4b5082d60c61da311d82cddd6502210582edd165cc73c9aefa4ff9d2461de0709742d5a52064e0edd4e6721e3bdad894352a12c1408d0973c53e09883fe9ef2d5f8b2ec953afaf27b031afcd4c489bf7ea4d4360495630c1e238b66949e1303d14820379b9cdc7fbb4d02dffc45f8979af1be63740a26351"
+    },
+    {
+      "key": "intent",
+      "term": 1001,
+      "value": {
+        "version": 1,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+          "b": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          }
+        },
+        "staged": {},
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226228.6376405
+      },
+      "sig": "28719052c7a7dc1390cee6912b19897995769d8bda301159b9d0ad8a54b26efddfe7c3a69d83ab29f077148ad554fbfe93bb63ce5d0c4c8b59add5982f6466fedee31ffc7d7ff83263b8eb390768e657a54f18111555c66b77191fe2661aed9aab379c7277aae5d0339aa7c061acd159cd3d0f24919e44a07fb2092d84945a18fca2619471aabf945991cd9b53ea4f7fab0a6d2eadcaabaaea7cc06315661bd0d39cd6a67941b160cc103f8dfc5300074281e53c7699d4f48fdbdf97de3957084e7f25882d0a3c71a5fa5d257da2a5f1810e6c971bab47a15cb59322db9ccb9940113e849cdf2aa8f62f691206e0acce7b02f160ad06c1ede7a3f8c9c85dc6e2"
+    },
+    {
+      "key": "intent",
+      "term": 1002,
+      "value": {
+        "version": 1,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+          "b": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_69bfa59b5dceda93997c",
+            "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+          }
+        },
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226228.6376405
+      },
+      "sig": "6565e0bb952a725d25b0d68ffc613553ecbfac70f5af44306fd4464e1a7c80a7ccaed30ea264aa3305a5b3789b5d51f7cc2b39b989f724b74504073d544c218fa98c8eceba9b8b2003b94e12c5801cb33172f1f41d0db07a4b579d8f81f0e00d6ff503294965fc6ed9af6bad269763549c3d142ab8fa23177f62ecaf63e3b8a7ed830001ee9be4b347c83450a2bb0f95357de368d177cd32865f83e367db1b876089dbce960fb6f4e2af1c32fd8097f90abed2104fe21dd7877bca0ca507bc2c375356e0994b8fe5bcfbbab58aea7dece3c002bf8e6e89e611795fe280684b17ae9e3cc1947a64da975048c595d2a1bfc02a8a7ef90e04ae97b01dedf8038741"
+    },
+    {
+      "key": "intent",
+      "term": 1003,
+      "value": {
+        "version": 1,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c",
+          "b": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "A1",
+              "A2"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_69bfa59b5dceda93997c",
+            "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+          },
+          "b": {
+            "point_id": "pnt_6a46e34c85a78abd2c5f",
+            "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+          }
+        },
+        "status": "prepared",
+        "failpoint": null,
+        "started_unix": 1798226228.6376405
+      },
+      "sig": "42c4e190365fcc6b9ec51c6831169b263e0de5af5aca6bc73322d559c1b114b658181b685bdca00087b317f74b46279f5fe30a92ae0dc69a38039270557889c588504472fbba42b3bf9c99b2759dd91770181c5734af0cffcf63712cdbc6c0b12f83f49566f9f0e000731fab0aad6960a42018abc1393b4a1033cc80a62c1f401a5984151f1ceee8ac23fd9337626925091481c80e0aa56c6c3c367a4311cb1420d14ab3bebc1758577682313824c1920682eea4158d6b525bbb8a37e82282ae4a1406f96eb66f4d7b2bb95cd9a8f7b2b29466510530eea9b16e7278db9acee45b810ec46b2ec24d25f801a628a80832a312de55fa9578ba398e186133a7e5f1"
+    },
+    {
+      "key": "versions",
+      "term": 1004,
+      "value": {
+        "head": 1,
+        "versions": {
+          "0": {
+            "version": 0,
+            "parents": [],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_e4b62fbc5743a259a0c0",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              },
+              "b": {
+                "point_id": "pnt_26b9b394a90064d862ba",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "bootstrap",
+            "committed_unix": 1798226228.5842166
+          },
+          "1": {
+            "version": 1,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_69bfa59b5dceda93997c",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              },
+              "b": {
+                "point_id": "pnt_6a46e34c85a78abd2c5f",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226233.4076102
+          }
+        }
+      },
+      "sig": "0cf7891aeff89634a650a281c4984377656fe88e24f7a0f1384ec026099e7660e9b4cd9587bd17d9aa2c36dcf950ed22771d42a1da2cb13e31d816aa425e6066178cf7337a21417564c74e1282d72c87badfcc637c0dba3e66f825a0fae40b4e869e509272e38b6f8dd5ebc6485b976d049f929a6e4ff27c4bb61e55f9145b5746d96080e0c3cadd30ea72bdb93b89f34e3e50952b4ca1847d6ed56d17cb1e9183eabc981885843abfbecd4c681961f95bf242d8b7d2b891379dcf201d73055635d9f25b32d80c8e60d032f41413e4a4eaf0a1b23e4bd66c3ff7ae262e93135d1d573d51baa3848eb3f82ceee5997bfd6ccbc442b6ab339ca4f429c6b730ee91"
+    },
+    {
+      "key": "intent",
+      "term": 1005,
+      "value": null,
+      "sig": "1a3f893ac7fec14f37accb907a702bd510e5cedb35f33d966e8be7a580f591d9bb8490ae21211af75a729bc471f6044138350087dce6971b17934e5bf20840118ad8b3e168f3fe009d58fb4fd4bdfa403118e69a1099c095d3dd76ad61b749aa99212c7dbbfde2a2bdfd5e16d67df4d1923207a465214acdfe15c4f2234b8a844d7bde94f1e6a5745280b8c3f9c00bbe346d4c76970ab23ff342fc9d53c2cc80e7b64baaafb9125b439c58750a1def3134387dc578b95adace479f2a3f5f5adb8f520205208fb5896c4b08e3ed767e07029bf910d529470b18477a9a140ed60faf141a535531222f2f0e877e90636e33ddb09a166dd6928a728b1177bf08bc05"
+    },
+    {
+      "key": "intent",
+      "term": 1006,
+      "value": {
+        "version": 2,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+          "b": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          }
+        },
+        "staged": {},
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226233.4993587
+      },
+      "sig": "29f27c3475da56fcf4a3230eaaede3ff528d21f2bd3aaa22bb06aecc1c432c6e12f0fd4d69c8e015302533a90fdca1f6530a0d93079f7479b64a6b1459de5e454c4cb38fa3fe66f7a3f3a756be276a44b2034cd24e2513b55492c3f9cf9db10d7c894e443b7c522b60dd6a6e359cbd2471db7f872a699a469253cf6a767a14fd91b3504a2c8b70571701a1311e72c6eb0b1052c701f787e970ce17555aac5288622db1f3f0c772a491ef8dda55da317bfb1d290000d28d80828225cf913607c15dade85e49a74aba68e601ae050c4b029e2502cecc0f59d707c70fe5910e54ddd658971b6314a4cc74c0a2228980c070c60a4f420779bcf9c5960148da00d597"
+    },
+    {
+      "key": "intent",
+      "term": 1007,
+      "value": {
+        "version": 2,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+          "b": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_2443f6461aec3bfaf837",
+            "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+          }
+        },
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226233.4993587
+      },
+      "sig": "0365773e281bca5cdcd948f6d8d17628d69cf09cb1dc8eadeb9fa735ea7c15c97cbce4dd108054e5d8963c03f319da40846d8087c4d25a021acb3a8c3ab49638502fe7d200c8216ba66d246f9668c445d383e11ea73a29711b0a5fac5500a1ef64ed5c687bff127a20bd2ee6025a36721b188688a017ee4fa1b7d081b0ced1726a9ecadf5df1ff830cb8c1ac37317c0730afab61923c598457ba866ba33591f91d05188900372ac5c146ad6135443dd0a35be1ded80e7a3cc8ccf2e35e8c0ececb587e1e24f9bfc312381d6c0610f2a0164625ee676d3ae72af886ed74eeac4d7092682cee89ff1af104a17302cf6765a2c6602a2cc779be9896aeca7115d64f"
+    },
+    {
+      "key": "intent",
+      "term": 1008,
+      "value": {
+        "version": 2,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9",
+          "b": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "B1",
+              "B2"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_2443f6461aec3bfaf837",
+            "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+          },
+          "b": {
+            "point_id": "pnt_de309cd7697ea7b1b116",
+            "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+          }
+        },
+        "status": "prepared",
+        "failpoint": null,
+        "started_unix": 1798226233.4993587
+      },
+      "sig": "2c51087931aa01bfef5fc8e75424a5902e394ebeea61ba8328dcd0b86dbfcfea1b68d998d1bab62d6791abc2d3728fb06c885a27e770f040dcef928a021b30d8d663e5fe3802b86d00fb91c9237eb2c3205b72a981aba41910822fa030d285d922d209adc2c823d5fe56bce602e9ef83aeb80171e1de39a58d19a34d6e5b1f3b45016b9b3f16c433966a8480fcbd42cc00b8b72244ec954aeb4c3b937685a0850314acccf80244de1283b0a5c5a4b0f9e45f417d5688d6f9ea42b1dcdf91bf7d921677c3cc4504b864942201da6d805a261b4bce4356103159b8946cacae41a6dd9c31c766440862bc0ec249a3ceb5fcd5d0bda4c5fcb0efa4ef07ef322204df"
+    },
+    {
+      "key": "versions",
+      "term": 1009,
+      "value": {
+        "head": 2,
+        "versions": {
+          "0": {
+            "version": 0,
+            "parents": [],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_e4b62fbc5743a259a0c0",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              },
+              "b": {
+                "point_id": "pnt_26b9b394a90064d862ba",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "bootstrap",
+            "committed_unix": 1798226228.5842166
+          },
+          "1": {
+            "version": 1,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_69bfa59b5dceda93997c",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              },
+              "b": {
+                "point_id": "pnt_6a46e34c85a78abd2c5f",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226233.4076102
+          },
+          "2": {
+            "version": 2,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_2443f6461aec3bfaf837",
+                "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+              },
+              "b": {
+                "point_id": "pnt_de309cd7697ea7b1b116",
+                "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226238.095763
+          }
+        }
+      },
+      "sig": "863607ef11d84db845bd60a14f122355022c78f09f3212c56ca6decaa0305c67ebf17e4bf547912781223ff10bf09f5ff0430d6b11574a90e52e3acc2e861d8063e1edc09efdea58d6b4406e691e6793b759af33adb8f8e85c41b34ba0e91e5a1570f97a6f5f24143e464c6c1d2b2f4afb8802f37bee0f76874afee2f9bcf2201a4c0617fc8c7121b2e486059935c41466a668c2669369dd7301d34f1c575c6b57daa647c90ae89a1e80af24a8db4f05809ddaddeb5d897e6e7c139f645f926a9741da0936cae2885990246729e6cd0f11dc815b6f7a6bab7804192be2824a2e228551d3b303b8ded31b9ad0e92bd1a57e3f22bad95cc28104b17930ea15d393"
+    },
+    {
+      "key": "intent",
+      "term": 1010,
+      "value": null,
+      "sig": "3a3e84515b35d22f07fd22056307005dd19b549950bbebde4f18f5ef7f103c07914ef9f0a292d7d8668476fd11b3051ed4eac1960c074192367696b019352adc8b4c65cdb84c2f40335f397477640d86d0dce91a9822889c6d930b829546c2c4f1506c3a75ee3c948b92b1fcd2e8f640e30925d62d19430a33d47550c287eb672d3a7d531a2f4485bcabd667f8c67a10d7e4de7bf57a224b58f39bccc8cd95a94821d91d10b33e74a955c8ae82bb30a50aa8ffc32c64815ec36cb0fbbbc9b495c382d69ee896622e33e5b1cea5d57724df25f972b5d111a98414f832994285ea1522728b5e232755d9579d625a8391ae213695cc25afae0583cf8d1ecce9eb3d"
+    },
+    {
+      "key": "intent",
+      "term": 1018,
+      "value": {
+        "version": 4,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+          "b": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          }
+        },
+        "staged": {},
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226257.6417637
+      },
+      "sig": "9d1ca5e4313b10c07d9fc4894e7c5014b2c877e8696c70f992f4b40cfdc3e3528718ddeb081fede829b4cc76f27bb368acc9aa70f5a696c8b7ef40fd261bc6042204411f8ccc4fa1755f1ceb5270561cbcc0260e394727586babbe9b9d684105bb322806387a77f140b8ff1071f1d2167655d0fc6782468cb13d32fde6e65bdce08b3983ccc0184857febc7aa4c3a0115c65b78230ff38ef472f67c15aaabc5b5efb8f01e9fce7d490e0e3f2d7658b38cd1b68a1b31989e207d1205ddaebe54e4ea310325bd8383781e558b82097ba46d5075f20f62dcd13208dd622303a83675f4f8913a2984e97d5584a691808589a95090617be454dbc0d24b7f72bf27374"
+    },
+    {
+      "key": "intent",
+      "term": 1019,
+      "value": {
+        "version": 4,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+          "b": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_efc60eb7509aa7c0de54",
+            "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+          }
+        },
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226257.6417637
+      },
+      "sig": "5c2f13584e07b811e6204c0aec01181626ad0bd563f4ef38a8c4cf63dd2f5799b8a7631e803ed513dbd12e363112100d91ba23135504587d2fd9f7d5231b8d1fde2cf38dfef96109f49435f33c5182c21d41f901ced82ce23174b7027b47fc36e68bc503a390d7fd75b3851c88484f84767abe92bf171bf1ca08b189a567d77dd73cf58b83953f7d5510889186cb97fd3e5e3f1ac8afe8a2403fa67f364a2ba73b7d2956132ef36607edc27f3db8199e7910df2809e843e109c35bfac4793b83e47121bbfe94340178e30c7393d69e3159106b3d198b4d7ad7872ab73524e537d46ffa56b49afe78d9cdcc916f414549ec9a1c739cae9f783b6fc8a92447f94e"
+    },
+    {
+      "key": "intent",
+      "term": 1020,
+      "value": {
+        "version": 4,
+        "base_version": 0,
+        "parents": [
+          0
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b",
+          "b": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+        },
+        "plan": {
+          "a": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          },
+          "b": {
+            "kind": "txn",
+            "txns": [
+              "C1"
+            ]
+          }
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_efc60eb7509aa7c0de54",
+            "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+          },
+          "b": {
+            "point_id": "pnt_260a7985b02cef703ac1",
+            "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+          }
+        },
+        "status": "prepared",
+        "failpoint": null,
+        "started_unix": 1798226257.6417637
+      },
+      "sig": "6ee307d63be93cf25a8392f96e76a74c0949c4d8e684052f1f3dee51dfa86a1283a7878f165ca6764a1527fe417d28603a3b516b07fa78eaee3408aa95564cbae3d47d9dc2eb83d2e4e2e08ec34c87b66318a951f08c5cae05807801b9d041a1fcd4d1311d3bedaaf2f8cd5d6f86d42e49f213b22621602bf484c7c8cd26ad291c1e4607940edb73355caf044bea2f40382d162c35a1d859a38da871cc50c1334b85fa6871ddca03015b9e088b113a55646beaf9c12befd7066cc64d6004a7491dcaf7bc680ddc5c19b2dab6d8f21dc0428c7834ac16cd30f7a355b57f6a0b8a40ce26365c5bc13d8816f98bfc99fee849a52a5238e18af4d6a0950a7d408002"
+    },
+    {
+      "key": "versions",
+      "term": 1021,
+      "value": {
+        "head": 4,
+        "versions": {
+          "0": {
+            "version": 0,
+            "parents": [],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_e4b62fbc5743a259a0c0",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              },
+              "b": {
+                "point_id": "pnt_26b9b394a90064d862ba",
+                "digest": "6a63236f2e06119428a21f4d31d1cc8aeb47758f0afc51bb8a382552f187336c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "bootstrap",
+            "committed_unix": 1798226228.5842166
+          },
+          "1": {
+            "version": 1,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_69bfa59b5dceda93997c",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              },
+              "b": {
+                "point_id": "pnt_6a46e34c85a78abd2c5f",
+                "digest": "e24f5dfd2532d26434e6aa6ab8c332f04501d4906e697898da6c2404a48b287c"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226233.4076102
+          },
+          "2": {
+            "version": 2,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_2443f6461aec3bfaf837",
+                "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+              },
+              "b": {
+                "point_id": "pnt_de309cd7697ea7b1b116",
+                "digest": "39bc1bc35da2e19f5caa6833fe5cc904ad56f5b845589129a20a380c580010e9"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226238.095763
+          },
+          "3": {
+            "version": 3,
+            "parents": [
+              1,
+              2
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_0b3f3a0057c05c967742",
+                "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+              },
+              "b": {
+                "point_id": "pnt_c6b40561ae70a9b42cd7",
+                "digest": "957c001c0b6ccf8d50f76804834ddc87b1946ef70b4e8ab54964d36da2d30ed2"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "recovery",
+            "committed_unix": 1798226254.6774328
+          },
+          "4": {
+            "version": 4,
+            "parents": [
+              0
+            ],
+            "nodes": {
+              "a": {
+                "point_id": "pnt_efc60eb7509aa7c0de54",
+                "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+              },
+              "b": {
+                "point_id": "pnt_260a7985b02cef703ac1",
+                "digest": "6c4c061a916a77155c3ae9a96dbe1d76a1fc0cd3a8c2a23218e61858cebfac6b"
+              }
+            },
+            "protocol": "karyogamy-2pc",
+            "committed_by": "commit",
+            "committed_unix": 1798226262.3344164
+          }
+        }
+      },
+      "sig": "2da1ced2341546e5eb25c6af94774067a91c04ba3b834bcf42e3807c164c65008a5356871e198b79491e6d8b141c515753186e32942c42bf0d24b3076981f826f731e668282b4ef4abab93c9c3fd65e300cea17d0ff96c182c1b41107db33893044a3f5c4dc8f4c6fb05dfc4997a0b15e43ff44bbac19205b48df9feaabc16ad094032a4a53cf5aa22567b9a3848b3c3a91016c139d407bbe4073f54287a8e33f28522e661f213d0f47d029cc465ea6bec3a5c1e326457697fc40785c0fa88d7867203769d3a14e4085b67d9c94624441f16a5f6de5f9763dbe5e02712e73c3f363db45d8cfffedad7d17db3f7326ff46bab8e156ac7e7c4e10fdee74593b531"
+    },
+    {
+      "key": "intent",
+      "term": 1022,
+      "value": null,
+      "sig": "61b5f36c8c95b41c72e55a6713a0e9001ecfa299517765eb8ad73121e0bb5402756534c765525b527d972ee9ad429d418067039a52f84031b6825c41639fd9ccf3a6ee13fda53ef6ec18e24f7a023516174ee6cb43b9bb79b086ca6b6adc0a7cd9f187aa9aa0fe1ad0fc82b417b751ccaafabc2570f9e19dbc32df56d7faa669fccb09cd4b22e7d1586b3f9d4c08433b19ab6460a4cbb46589a64c3111734dc4b026bac0c8c7cfdb25fcdc0fc2a13b497f4a2e0d59fd92bb99cec367abe3d47245732114f9d6b84783155b74f83161c228d44190b00fe524bcd1401e518b33aa1f630096a5a5d17a02fce3040db4b585bfca2a9a2c4b16c4afbbd1d3300d3a73"
+    },
+    {
+      "key": "intent",
+      "term": 1027,
+      "value": {
+        "version": 6,
+        "base_version": 0,
+        "parents": [
+          4,
+          5
+        ],
+        "protocol": "karyogamy-2pc",
+        "expect": {
+          "a": null,
+          "b": null
+        },
+        "plan": {
+          "a": {
+            "kind": "patch",
+            "rows": 3,
+            "sha256": "af882b1ae03b725ed6d28ea200a94f570b743f80b6d6b090f3c55569f42432f2"
+          },
+          "b": {
+            "kind": "patch",
+            "rows": 3,
+            "sha256": "af882b1ae03b725ed6d28ea200a94f570b743f80b6d6b090f3c55569f42432f2"
+          }
+        },
+        "staged": {},
+        "status": "preparing",
+        "failpoint": null,
+        "started_unix": 1798226273.008183
+      },
+      "sig": "6367f8717ebeb960f55d632c1b9deef2772898b38949acb64730025b814f5d3a00b476df576840289f58e9049483dd4f42dda640f749eb5c98990861c5419835cb011ef3b996aa0793207679a8cf204244c89cfdf30f0a57c07c6166c9870876ed061833323566b42972f167dcaa152eab78a5e92ab24975d8af1f7ff3ceed2aec891ed7ebdb324c588c0862122103677a42aef0f17472fc0b95871e175b29eaaed298b6da9e87747c46d3d586abc0d682fe7573727f4dbf930823e3785e464b323f9785a576224b94a5326af8984fe336364ca8ce6ea6afc2e9c8279aa0f8309fcdf332938c7d7884951520d7625f09736e00b64f0ef05e07b331cd9e25ec59"
+    },
+    {
+      "key": "intent",
+      "term": 1028,
+      "value": null,
+      "sig": "071e448a8c5593310b0968d356c5206761c75e06480a15134c88af45bdba7e2f808ffcfb33490206b77e8db965aba1072f0fac3b3c164800b40a99234e12476d88f8dda1d6d065621271c3afc809d89d5f83ff6ecb97b19c3e00ee641680f1fa1525317054924c5f7460dc8faf2ae7bc2c5777a107e2fda95586a2a3416ec133cf90e068bde88f7cf77ee2cd5de4e5baf4cff3e19670d8a6d0e2d3f74d95ad6a7647602bc6a1769db347560b2c30c134d44762b717bae748648bd83ccf37e0c91d1714d7757ee1cb8dca89f24e1ec1c13851f2747bd0b45e305deb72b2863dbde36e6b42f84e65247a180ab5547fad65067c4cd81401fb87d61cefcd79aaef0c"
+    }
+  ],
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 71911.9,
+  "teardown": {
+    "machines": 2,
+    "ports": 0,
+    "points": 12,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "bytes": {
+    "sqlite_replica_bytes": 57344,
+    "child_patch_bytes": 396,
+    "ratio": 0.00691
+  }
+}

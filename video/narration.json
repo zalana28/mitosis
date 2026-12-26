@@ -1,0 +1,18 @@
+[
+ ["s01", "This is MITOSIS. It treats a Virtax Point, a snapshot of a whole running machine, the way git treats source code."],
+ ["s02", "This server answered a request in eight point seven milliseconds. The request takes nine hundred. While it was idle, it had already lived that future."],
+ ["s03", "MITOSIS captures the service as a Point and forks one universe per predicted request. Each universe executes its request: real SQLite writes. When the request arrives, the universe that guessed right is promoted; the others are discarded."],
+ ["s04", "Twenty of thirty requests were already done. On an unpredictable stream, none were."],
+ ["s05", "The same primitive gives a running database what git gives code: two branches of a live SQLite cluster, merged value by value."],
+ ["s06", "Both branches moved account five's balance, so the deltas compose. Both changed its status, differently: a conflict, decided by a policy."],
+ ["s07", "The controller is really killed mid-commit; a separate process recovers. And here each branch is valid alone, but together they overdraw the account, and SQLite itself vetoes the child."],
+ ["s08", "The registry tolerates a lying replica: signed writes, signed reads, three of four must agree."],
+ ["s09", "This service writes a file, a counter and a database, and cannot roll back. So MITOSIS runs every request in a forked future first."],
+ ["s10", "Three requests kill the process: they died in universes we then destroyed. Two printed money: rejected. Nothing was rolled back, because nothing bad happened here."],
+ ["s11", "Then a rule nobody had written down fails. Five forks find the one request out of thirty-five, and the history is replayed without it. Without MITOSIS, the service died at request six."],
+ ["s12", "Because a fork is cheap, you can run evolution where every individual is a machine. The crossover is our merge; lethal mutants are rejected by SQLite itself."],
+ ["s13", "A hundred and twenty-eight organisms. The champion earns eleven percent more than random search, same budget, same machines."],
+ ["s14", "Underneath it all: one warm machine, forked into clones that resume the same process. Replica zero is killed after boot, re-forked from the same Point, and finishes its work. Every clone leaves a descendant Point you can fork again. A cold worker takes twenty-nine seconds here; a warm clone, one point nine."],
+ ["s15", "Every number you just saw is re-derived offline by a verifier: oracles, signatures, the timestamp. Sixty-four tests. Tampered evidence makes it fail."],
+ ["s16", "Honest limits: a nested lab; a schema-aware merge; guarding costs a fork per request; the registry is not Raft. MITOSIS: fork a running machine, merge its futures, answer before the question."]
+]

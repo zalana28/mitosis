@@ -1,0 +1,67 @@
+{
+  "ok": true,
+  "problems": [],
+  "scenarios": [
+    {
+      "name": "A-sigkill-after-first-stage",
+      "commit_child_rc": -9,
+      "commit_child_signal": 9,
+      "intent_status": "preparing",
+      "recovery_process_rc": 0,
+      "outcome": "rolled-back",
+      "head_after": 1,
+      "versions_after": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "B-sigkill-after-prepared",
+      "commit_child_rc": -9,
+      "commit_child_signal": 9,
+      "intent_status": "prepared",
+      "recovery_process_rc": 0,
+      "outcome": "rolled-forward",
+      "head_after": 2,
+      "versions_after": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "C-sigkill-after-publish",
+      "commit_child_rc": -9,
+      "commit_child_signal": 9,
+      "intent_status": "prepared",
+      "recovery_process_rc": 0,
+      "outcome": "already-committed",
+      "head_after": 3,
+      "versions_after": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "probes_ok": {
+    "v2": {
+      "a": true,
+      "b": true
+    },
+    "v3": {
+      "a": true,
+      "b": true
+    }
+  },
+  "head": 3,
+  "elapsed_ms": 63036.92,
+  "teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

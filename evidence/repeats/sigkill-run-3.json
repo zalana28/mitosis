@@ -1,0 +1,558 @@
+{
+  "kind": "karyogamy_sigkill_demo",
+  "started_unix": 1798088723.396752,
+  "nodes": [
+    "a",
+    "b"
+  ],
+  "txns": {
+    "tx-1": {
+      "a": [
+        10
+      ],
+      "b": [
+        2,
+        3
+      ]
+    },
+    "tx-2": {
+      "a": [
+        7
+      ],
+      "b": [
+        8
+      ]
+    },
+    "tx-3": {
+      "a": [
+        20
+      ],
+      "b": [
+        9
+      ]
+    }
+  },
+  "state": {
+    "cells_per_node": 2048,
+    "cell_bytes": 4096,
+    "cluster_bytes": 16777216,
+    "oracle_digests": {
+      "v0": {
+        "a": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912",
+        "b": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+      },
+      "v1": {
+        "a": "76dde800fc4a30292151f2c594435a91b80bef544b2315a9957a245d0f886e2e",
+        "b": "b715f9d13107db2c9e79c1ed6e3d30601a4091470adc13a4da454c1174bf742f"
+      },
+      "v2": {
+        "a": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c",
+        "b": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+      },
+      "v3": {
+        "a": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93",
+        "b": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6"
+      }
+    },
+    "crash": "real SIGKILL of a commit child process; recovery runs in a separate fresh process"
+  },
+  "scenarios": [
+    {
+      "name": "A-sigkill-after-first-stage",
+      "failpoint": "after_stage_a",
+      "commit_child": {
+        "action": "commit",
+        "returncode": -9,
+        "terminated_by_signal": true,
+        "signal": 9,
+        "stdout": "",
+        "stderr": "",
+        "parsed": null
+      },
+      "intent_before_recovery": {
+        "version": 2,
+        "base_version": 1,
+        "parents": [
+          1
+        ],
+        "expected": {
+          "a": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c",
+          "b": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+        },
+        "patches": {
+          "a": [
+            7
+          ],
+          "b": [
+            8
+          ]
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_6c9edce41978e14613e9",
+            "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+          }
+        },
+        "status": "preparing",
+        "failpoint": "after_stage_a",
+        "started_unix": 1798088751.6709034
+      },
+      "recovery_process": {
+        "action": "recover",
+        "returncode": 0,
+        "terminated_by_signal": false,
+        "signal": null,
+        "stdout": "{\"action\": \"recover\", \"result\": {\"outcome\": \"rolled-back\", \"version\": 2, \"base_version\": 1, \"staged_nodes\": [\"a\"], \"missing_nodes\": [\"b\"], \"removed_points\": [{\"node\": \"a\", \"point_id\": \"pnt_6c9edce41978e14613e9\"}], \"errors\": []}}",
+        "stderr": "",
+        "parsed": {
+          "action": "recover",
+          "result": {
+            "outcome": "rolled-back",
+            "version": 2,
+            "base_version": 1,
+            "staged_nodes": [
+              "a"
+            ],
+            "missing_nodes": [
+              "b"
+            ],
+            "removed_points": [
+              {
+                "node": "a",
+                "point_id": "pnt_6c9edce41978e14613e9"
+              }
+            ],
+            "errors": []
+          }
+        }
+      },
+      "recovery_result": {
+        "outcome": "rolled-back",
+        "version": 2,
+        "base_version": 1,
+        "staged_nodes": [
+          "a"
+        ],
+        "missing_nodes": [
+          "b"
+        ],
+        "removed_points": [
+          {
+            "node": "a",
+            "point_id": "pnt_6c9edce41978e14613e9"
+          }
+        ],
+        "errors": []
+      },
+      "head_before": {
+        "head": 1,
+        "versions": [
+          0,
+          1
+        ]
+      },
+      "head_after": {
+        "head": 1,
+        "versions": [
+          0,
+          1
+        ]
+      },
+      "staged_point_check": [
+        {
+          "point_id": "pnt_6c9edce41978e14613e9",
+          "exists": false,
+          "error": "Missing"
+        }
+      ]
+    },
+    {
+      "name": "B-sigkill-after-prepared",
+      "failpoint": "after_prepared",
+      "commit_child": {
+        "action": "commit",
+        "returncode": -9,
+        "terminated_by_signal": true,
+        "signal": 9,
+        "stdout": "",
+        "stderr": "",
+        "parsed": null
+      },
+      "intent_before_recovery": {
+        "version": 2,
+        "base_version": 1,
+        "parents": [
+          1
+        ],
+        "expected": {
+          "a": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c",
+          "b": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+        },
+        "patches": {
+          "a": [
+            7
+          ],
+          "b": [
+            8
+          ]
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_b9844ac87c2dbf9da1f6",
+            "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+          },
+          "b": {
+            "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+            "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+          }
+        },
+        "status": "prepared",
+        "failpoint": "after_prepared",
+        "started_unix": 1798088759.0400553
+      },
+      "recovery_process": {
+        "action": "recover",
+        "returncode": 0,
+        "terminated_by_signal": false,
+        "signal": null,
+        "stdout": "{\"action\": \"recover\", \"result\": {\"outcome\": \"rolled-forward\", \"version\": 2, \"head\": 2, \"points\": {\"a\": {\"point_id\": \"pnt_b9844ac87c2dbf9da1f6\", \"ready\": true, \"failed\": null}, \"b\": {\"point_id\": \"pnt_3c939c3c32fb7ac4ce1e\", \"ready\": true, \"failed\": null}}, \"version_record\": {\"version\": 2, \"parents\": [1], \"nodes\": {\"a\": {\"point_id\": \"pnt_b9844ac87c2dbf9da1f6\", \"digest\": \"f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c\"}, \"b\": {\"point_id\": \"pnt_3c939c3c32fb7ac4ce1e\", \"digest\": \"9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503\"}}, \"protocol\": \"karyogamy-2pc\", \"committed_by\": \"recovery\", \"committed_unix\": 1798088763.7851477}}}",
+        "stderr": "",
+        "parsed": {
+          "action": "recover",
+          "result": {
+            "outcome": "rolled-forward",
+            "version": 2,
+            "head": 2,
+            "points": {
+              "a": {
+                "point_id": "pnt_b9844ac87c2dbf9da1f6",
+                "ready": true,
+                "failed": null
+              },
+              "b": {
+                "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+                "ready": true,
+                "failed": null
+              }
+            },
+            "version_record": {
+              "version": 2,
+              "parents": [
+                1
+              ],
+              "nodes": {
+                "a": {
+                  "point_id": "pnt_b9844ac87c2dbf9da1f6",
+                  "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+                },
+                "b": {
+                  "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+                  "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+                }
+              },
+              "protocol": "karyogamy-2pc",
+              "committed_by": "recovery",
+              "committed_unix": 1798088763.7851477
+            }
+          }
+        }
+      },
+      "recovery_result": {
+        "outcome": "rolled-forward",
+        "version": 2,
+        "head": 2,
+        "points": {
+          "a": {
+            "point_id": "pnt_b9844ac87c2dbf9da1f6",
+            "ready": true,
+            "failed": null
+          },
+          "b": {
+            "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+            "ready": true,
+            "failed": null
+          }
+        },
+        "version_record": {
+          "version": 2,
+          "parents": [
+            1
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_b9844ac87c2dbf9da1f6",
+              "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+            },
+            "b": {
+              "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+              "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "recovery",
+          "committed_unix": 1798088763.7851477
+        }
+      },
+      "head_before": {
+        "head": 1,
+        "versions": [
+          0,
+          1
+        ]
+      },
+      "head_after": {
+        "head": 2,
+        "versions": [
+          0,
+          1,
+          2
+        ]
+      },
+      "staged_point_check": null
+    },
+    {
+      "name": "C-sigkill-after-publish",
+      "failpoint": "after_publish",
+      "commit_child": {
+        "action": "commit",
+        "returncode": -9,
+        "terminated_by_signal": true,
+        "signal": 9,
+        "stdout": "",
+        "stderr": "",
+        "parsed": null
+      },
+      "intent_before_recovery": {
+        "version": 3,
+        "base_version": 2,
+        "parents": [
+          2
+        ],
+        "expected": {
+          "a": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93",
+          "b": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6"
+        },
+        "patches": {
+          "a": [
+            20
+          ],
+          "b": [
+            9
+          ]
+        },
+        "staged": {
+          "a": {
+            "point_id": "pnt_eb1ba509907524ee71bd",
+            "digest": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93"
+          },
+          "b": {
+            "point_id": "pnt_49688acbe6466ead3830",
+            "digest": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6"
+          }
+        },
+        "status": "prepared",
+        "failpoint": "after_publish",
+        "started_unix": 1798088769.4620168
+      },
+      "recovery_process": {
+        "action": "recover",
+        "returncode": 0,
+        "terminated_by_signal": false,
+        "signal": null,
+        "stdout": "{\"action\": \"recover\", \"result\": {\"outcome\": \"already-committed\", \"version\": 3, \"head\": 3, \"cleared_intent\": true}}",
+        "stderr": "",
+        "parsed": {
+          "action": "recover",
+          "result": {
+            "outcome": "already-committed",
+            "version": 3,
+            "head": 3,
+            "cleared_intent": true
+          }
+        }
+      },
+      "recovery_result": {
+        "outcome": "already-committed",
+        "version": 3,
+        "head": 3,
+        "cleared_intent": true
+      },
+      "head_before": {
+        "head": 3,
+        "versions": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "head_after": {
+        "head": 3,
+        "versions": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "staged_point_check": null
+    }
+  ],
+  "probes": {
+    "v2": {
+      "a": {
+        "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c",
+        "digest_ok": true,
+        "marker_ok": true,
+        "boot_nonce_ok": true,
+        "warm_key_on_disk": false
+      },
+      "b": {
+        "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503",
+        "digest_ok": true,
+        "marker_ok": true,
+        "boot_nonce_ok": true,
+        "warm_key_on_disk": false
+      }
+    },
+    "v3": {
+      "a": {
+        "digest": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93",
+        "digest_ok": true,
+        "marker_ok": true,
+        "boot_nonce_ok": true,
+        "warm_key_on_disk": false
+      },
+      "b": {
+        "digest": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6",
+        "digest_ok": true,
+        "marker_ok": true,
+        "boot_nonce_ok": true,
+        "warm_key_on_disk": false
+      }
+    }
+  },
+  "ledger_final": {
+    "head": 3,
+    "versions": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "head_record": {
+      "version": 3,
+      "parents": [
+        2
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_eb1ba509907524ee71bd",
+          "digest": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93"
+        },
+        "b": {
+          "point_id": "pnt_49688acbe6466ead3830",
+          "digest": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798088776.3815134
+    }
+  },
+  "ledger_versions": {
+    "head": 3,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_f9479223803cf7d0847a",
+            "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+          },
+          "b": {
+            "point_id": "pnt_9fc7921714a52640e285",
+            "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "bootstrap",
+        "committed_unix": 1798088737.6849272
+      },
+      "1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_0e7fa2b0fc12ccbc7bbb",
+            "digest": "76dde800fc4a30292151f2c594435a91b80bef544b2315a9957a245d0f886e2e"
+          },
+          "b": {
+            "point_id": "pnt_51e79d87a12f93233de2",
+            "digest": "b715f9d13107db2c9e79c1ed6e3d30601a4091470adc13a4da454c1174bf742f"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798088747.960378
+      },
+      "2": {
+        "version": 2,
+        "parents": [
+          1
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_b9844ac87c2dbf9da1f6",
+            "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+          },
+          "b": {
+            "point_id": "pnt_3c939c3c32fb7ac4ce1e",
+            "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "recovery",
+        "committed_unix": 1798088763.7851477
+      },
+      "3": {
+        "version": 3,
+        "parents": [
+          2
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_eb1ba509907524ee71bd",
+            "digest": "3d9e2db6b51bea52bdc0e6fa7d321f769afa4b3f60fea5e4529b4d4a6cfedd93"
+          },
+          "b": {
+            "point_id": "pnt_49688acbe6466ead3830",
+            "digest": "1d6e1b7e8deffa860326585fb9e1b31d63a2d1053edffe6363d49c3d497d8cc6"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798088776.3815134
+      }
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 61102.02,
+  "inventory_before_teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 2
+  },
+  "teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

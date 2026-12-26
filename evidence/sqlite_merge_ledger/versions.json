@@ -1,0 +1,55 @@
+{
+  "head": 2,
+  "versions": {
+    "0": {
+      "version": 0,
+      "parents": [],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_c2ab74bfd8740509096d",
+          "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+        }
+      },
+      "total": 102909712,
+      "protocol": "sqlite-merge"
+    },
+    "1": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_95507fe1d93fd907f238",
+          "digest": "a038e4dbb1a8bf83173f7578c7290d6e4da539f31500f19bcbffa14f6598aba1"
+        }
+      },
+      "total": 102909712,
+      "protocol": "sqlite-merge",
+      "merged_from": {
+        "a": "pnt_f9036f9203cbeaaad7be",
+        "b": "pnt_eb763e52254ba3008c74"
+      },
+      "merged_b_txns": [
+        "B2"
+      ]
+    },
+    "2": {
+      "version": 2,
+      "parents": [
+        1
+      ],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_b2d7701721a6786f08fc",
+          "digest": "37439ad30dacc2b6a5466f7718c351832c4f69f044755829442673dcce31544e"
+        }
+      },
+      "total": 102909712,
+      "protocol": "sqlite-merge",
+      "rebased_txns": [
+        "B1"
+      ]
+    }
+  }
+}

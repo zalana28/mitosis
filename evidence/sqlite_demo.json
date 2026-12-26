@@ -1,0 +1,765 @@
+{
+  "kind": "sqlite_demo",
+  "started_unix": 1798121783.9556217,
+  "state": {
+    "engine": "Python stdlib sqlite3 (in-memory ACID database)",
+    "accounts": 4096,
+    "partition_accounts": 64,
+    "transfers_per_item": 8,
+    "items": 12,
+    "initial_total": 411643720,
+    "sqlite_version": "3.46.1",
+    "warm_db_pages": 14
+  },
+  "oracle": {
+    "0": {
+      "item": 0,
+      "partition": 0,
+      "transfers": 8,
+      "partition_sum": 6429592,
+      "total_sum": 411643720,
+      "digest": "de248358a005c57f4bcaceffb6ad337f3b91d3e61c719829b6276712e8ac59f4"
+    },
+    "1": {
+      "item": 1,
+      "partition": 64,
+      "transfers": 8,
+      "partition_sum": 6433144,
+      "total_sum": 411643720,
+      "digest": "8effeb9551e9fbcde59ce1a6ba59c6af962527ecea1049d5b2f5b9e4351217ae"
+    },
+    "2": {
+      "item": 2,
+      "partition": 128,
+      "transfers": 8,
+      "partition_sum": 6434696,
+      "total_sum": 411643720,
+      "digest": "dbcbd9f0b00287e41505f59973b82f1a7a7f0719fc409c6fc3fba5fe3f61c74a"
+    },
+    "3": {
+      "item": 3,
+      "partition": 192,
+      "transfers": 8,
+      "partition_sum": 6430248,
+      "total_sum": 411643720,
+      "digest": "fbdac5b6fe710888adc7f25892bd0a392a945861d92f513acc88e74a0f6ffc73"
+    },
+    "4": {
+      "item": 4,
+      "partition": 256,
+      "transfers": 8,
+      "partition_sum": 6433800,
+      "total_sum": 411643720,
+      "digest": "be80a9474c01da7a180d1fb72dedf85fba7b1b870284025af39c145b23a1d9a6"
+    },
+    "5": {
+      "item": 5,
+      "partition": 320,
+      "transfers": 8,
+      "partition_sum": 6432352,
+      "total_sum": 411643720,
+      "digest": "87b0a627ee236f5b2fd9be3d8ecb6508274fc6e461ebba1cb2d8226f7b03c8ac"
+    },
+    "6": {
+      "item": 6,
+      "partition": 384,
+      "transfers": 8,
+      "partition_sum": 6430904,
+      "total_sum": 411643720,
+      "digest": "7075cacf3d8946fb8f532b75711c942ad5fee77a47aeba9912e30fe49d72799c"
+    },
+    "7": {
+      "item": 7,
+      "partition": 448,
+      "transfers": 8,
+      "partition_sum": 6434456,
+      "total_sum": 411643720,
+      "digest": "912fa61db57446ad856ce015714de182e751974354b16c8e667647d00192352c"
+    },
+    "8": {
+      "item": 8,
+      "partition": 512,
+      "transfers": 8,
+      "partition_sum": 6430008,
+      "total_sum": 411643720,
+      "digest": "343ac9b875c1119f538e3decf2b737de044e3993489b7490f3dd39ea3aefe037"
+    },
+    "9": {
+      "item": 9,
+      "partition": 576,
+      "transfers": 8,
+      "partition_sum": 6431560,
+      "total_sum": 411643720,
+      "digest": "392214cbdf5bc603a165b16b1874a0b35334b845a1f70a285aa6e51e7d7b9c0c"
+    },
+    "10": {
+      "item": 10,
+      "partition": 640,
+      "transfers": 8,
+      "partition_sum": 6434112,
+      "total_sum": 411643720,
+      "digest": "55c84b71e34a2cfde947adfc81ad55b8b2430505f3311d6fe078420ba22825b6"
+    },
+    "11": {
+      "item": 11,
+      "partition": 704,
+      "transfers": 8,
+      "partition_sum": 6428664,
+      "total_sum": 411643720,
+      "digest": "bd2e6cd22ec639e7912f214ccdd127c378cd7b7bad5c7d5748ab0207b91c7278"
+    }
+  },
+  "warm": {
+    "machine_id": "mch_c563694b3aeca109e7f2",
+    "address": "10.64.0.2",
+    "boot_ms": 2612.63,
+    "total_ms": 19700.68,
+    "health": {
+      "ok": true,
+      "service": "mitosis-agent",
+      "pid": 1,
+      "hostname": "sqlite-demo",
+      "warm_seconds": 0.029,
+      "uptime_seconds": 0.181,
+      "now": 1798121803.501,
+      "boot_nonce": "627ab639e2a2a41d",
+      "memory_marker": "4ba93d5f441ac8c7",
+      "sqlite_version": "3.46.1",
+      "accounts": 4096,
+      "total_balance": 411643720,
+      "db_pages": 14,
+      "gen_ms": 29.4,
+      "boot_epoch": 1798121803.388,
+      "warm_key_on_disk": false
+    }
+  },
+  "run": {
+    "run_id": "ea420759",
+    "name": "sqlite-demo",
+    "workers": 4,
+    "items": 12,
+    "started_unix": 1798121810.984189,
+    "wall_ms": 7326.34,
+    "point": {
+      "id": "pnt_6fb106e273ee138ee4b0",
+      "capture_ms": 972.32
+    },
+    "warm": {
+      "machine_id": "mch_c563694b3aeca109e7f2",
+      "address": "10.64.0.2",
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "sqlite-demo",
+        "warm_seconds": 0.029,
+        "uptime_seconds": 0.181,
+        "now": 1798121803.501,
+        "boot_nonce": "627ab639e2a2a41d",
+        "memory_marker": "4ba93d5f441ac8c7",
+        "sqlite_version": "3.46.1",
+        "accounts": 4096,
+        "total_balance": 411643720,
+        "db_pages": 14,
+        "gen_ms": 29.4,
+        "boot_epoch": 1798121803.388,
+        "warm_key_on_disk": false
+      }
+    },
+    "per_worker": [
+      {
+        "worker": 0,
+        "indexes": [
+          0,
+          4,
+          8
+        ],
+        "attempt": 1,
+        "machine_id": "mch_16b16a62e3f99b413799",
+        "address": "10.64.0.3",
+        "ready_ms": 3480.44,
+        "run_ms": 1211.33,
+        "image_point_ms": 25.01,
+        "create_ms": 3.61,
+        "running_ms": 95.63,
+        "health_ms": 3356.15,
+        "health": {
+          "ok": true,
+          "service": "mitosis-agent",
+          "pid": 1,
+          "hostname": "sqlite-demo-w0-a0",
+          "warm_seconds": 0.029,
+          "uptime_seconds": 3.444,
+          "now": 1798121807.693,
+          "boot_nonce": "627ab639e2a2a41d",
+          "memory_marker": "4ba93d5f441ac8c7",
+          "sqlite_version": "3.46.1",
+          "accounts": 4096,
+          "total_balance": 411643720,
+          "db_pages": 14,
+          "gen_ms": 29.4,
+          "boot_epoch": 1798121803.388,
+          "warm_key_on_disk": false
+        },
+        "warm_key_absent": true,
+        "warm_key_stat_error": "Missing",
+        "response_ms": 1079.093,
+        "marker": "4ba93d5f441ac8c7",
+        "boot_nonce": "627ab639e2a2a41d",
+        "hostname": "sqlite-demo-w0-a0",
+        "pid": 1,
+        "results": [
+          {
+            "index": 0,
+            "value": {
+              "item": 0,
+              "partition": 0,
+              "transfers": 8,
+              "partition_sum": 6429592,
+              "total_sum": 411643720,
+              "digest": "de248358a005c57f4bcaceffb6ad337f3b91d3e61c719829b6276712e8ac59f4"
+            },
+            "ms": 1068.982
+          },
+          {
+            "index": 4,
+            "value": {
+              "item": 4,
+              "partition": 256,
+              "transfers": 8,
+              "partition_sum": 6433800,
+              "total_sum": 411643720,
+              "digest": "be80a9474c01da7a180d1fb72dedf85fba7b1b870284025af39c145b23a1d9a6"
+            },
+            "ms": 1.998
+          },
+          {
+            "index": 8,
+            "value": {
+              "item": 8,
+              "partition": 512,
+              "transfers": 8,
+              "partition_sum": 6430008,
+              "total_sum": 411643720,
+              "digest": "343ac9b875c1119f538e3decf2b737de044e3993489b7490f3dd39ea3aefe037"
+            },
+            "ms": 0.378
+          }
+        ],
+        "descendant_point": "pnt_79936bd89e2319bf4a67",
+        "descendant_capture_ms": 427.05,
+        "attempts": 1,
+        "cleanup_ms": 488.61
+      },
+      {
+        "worker": 1,
+        "indexes": [
+          1,
+          5,
+          9
+        ],
+        "attempt": 1,
+        "machine_id": "mch_c1d62d5eea10b4997164",
+        "address": "10.64.0.6",
+        "ready_ms": 3760.04,
+        "run_ms": 1252.83,
+        "image_point_ms": 33.26,
+        "create_ms": 6.44,
+        "running_ms": 177.68,
+        "health_ms": 3542.63,
+        "health": {
+          "ok": true,
+          "service": "mitosis-agent",
+          "pid": 1,
+          "hostname": "sqlite-demo-w1-a0",
+          "warm_seconds": 0.029,
+          "uptime_seconds": 3.601,
+          "now": 1798121807.842,
+          "boot_nonce": "627ab639e2a2a41d",
+          "memory_marker": "4ba93d5f441ac8c7",
+          "sqlite_version": "3.46.1",
+          "accounts": 4096,
+          "total_balance": 411643720,
+          "db_pages": 14,
+          "gen_ms": 29.4,
+          "boot_epoch": 1798121803.388,
+          "warm_key_on_disk": false
+        },
+        "warm_key_absent": true,
+        "warm_key_stat_error": "Missing",
+        "response_ms": 1116.687,
+        "marker": "4ba93d5f441ac8c7",
+        "boot_nonce": "627ab639e2a2a41d",
+        "hostname": "sqlite-demo-w1-a0",
+        "pid": 1,
+        "results": [
+          {
+            "index": 1,
+            "value": {
+              "item": 1,
+              "partition": 64,
+              "transfers": 8,
+              "partition_sum": 6433144,
+              "total_sum": 411643720,
+              "digest": "8effeb9551e9fbcde59ce1a6ba59c6af962527ecea1049d5b2f5b9e4351217ae"
+            },
+            "ms": 1099.67
+          },
+          {
+            "index": 5,
+            "value": {
+              "item": 5,
+              "partition": 320,
+              "transfers": 8,
+              "partition_sum": 6432352,
+              "total_sum": 411643720,
+              "digest": "87b0a627ee236f5b2fd9be3d8ecb6508274fc6e461ebba1cb2d8226f7b03c8ac"
+            },
+            "ms": 5.52
+          },
+          {
+            "index": 9,
+            "value": {
+              "item": 9,
+              "partition": 576,
+              "transfers": 8,
+              "partition_sum": 6431560,
+              "total_sum": 411643720,
+              "digest": "392214cbdf5bc603a165b16b1874a0b35334b845a1f70a285aa6e51e7d7b9c0c"
+            },
+            "ms": 3.476
+          }
+        ],
+        "descendant_point": "pnt_a03e58ff73e8c3fae1c3",
+        "descendant_capture_ms": 530.19,
+        "attempts": 1,
+        "cleanup_ms": 201.32
+      },
+      {
+        "worker": 2,
+        "indexes": [
+          2,
+          6,
+          10
+        ],
+        "attempt": 1,
+        "machine_id": "mch_b1b95010f496fc9aa7ad",
+        "address": "10.64.0.5",
+        "ready_ms": 3911.93,
+        "run_ms": 1377.9,
+        "image_point_ms": 29.64,
+        "create_ms": 8.86,
+        "running_ms": 216.86,
+        "health_ms": 3655.82,
+        "health": {
+          "ok": true,
+          "service": "mitosis-agent",
+          "pid": 1,
+          "hostname": "sqlite-demo-w2-a0",
+          "warm_seconds": 0.029,
+          "uptime_seconds": 3.72,
+          "now": 1798121807.976,
+          "boot_nonce": "627ab639e2a2a41d",
+          "memory_marker": "4ba93d5f441ac8c7",
+          "sqlite_version": "3.46.1",
+          "accounts": 4096,
+          "total_balance": 411643720,
+          "db_pages": 14,
+          "gen_ms": 29.4,
+          "boot_epoch": 1798121803.388,
+          "warm_key_on_disk": false
+        },
+        "warm_key_absent": true,
+        "warm_key_stat_error": "Missing",
+        "response_ms": 1208.12,
+        "marker": "4ba93d5f441ac8c7",
+        "boot_nonce": "627ab639e2a2a41d",
+        "hostname": "sqlite-demo-w2-a0",
+        "pid": 1,
+        "results": [
+          {
+            "index": 2,
+            "value": {
+              "item": 2,
+              "partition": 128,
+              "transfers": 8,
+              "partition_sum": 6434696,
+              "total_sum": 411643720,
+              "digest": "dbcbd9f0b00287e41505f59973b82f1a7a7f0719fc409c6fc3fba5fe3f61c74a"
+            },
+            "ms": 1201.545
+          },
+          {
+            "index": 6,
+            "value": {
+              "item": 6,
+              "partition": 384,
+              "transfers": 8,
+              "partition_sum": 6430904,
+              "total_sum": 411643720,
+              "digest": "7075cacf3d8946fb8f532b75711c942ad5fee77a47aeba9912e30fe49d72799c"
+            },
+            "ms": 1.558
+          },
+          {
+            "index": 10,
+            "value": {
+              "item": 10,
+              "partition": 640,
+              "transfers": 8,
+              "partition_sum": 6434112,
+              "total_sum": 411643720,
+              "digest": "55c84b71e34a2cfde947adfc81ad55b8b2430505f3311d6fe078420ba22825b6"
+            },
+            "ms": 0.47
+          }
+        ],
+        "descendant_point": "pnt_dc16653b46ef80445fa3",
+        "descendant_capture_ms": 333.25,
+        "attempts": 1,
+        "cleanup_ms": 138.74
+      },
+      {
+        "worker": 3,
+        "indexes": [
+          3,
+          7,
+          11
+        ],
+        "attempt": 1,
+        "machine_id": "mch_008b546e63295df9127e",
+        "address": "10.64.0.4",
+        "ready_ms": 3693.76,
+        "run_ms": 1092.3,
+        "image_point_ms": 27.89,
+        "create_ms": 6.14,
+        "running_ms": 255.28,
+        "health_ms": 3404.21,
+        "health": {
+          "ok": true,
+          "service": "mitosis-agent",
+          "pid": 1,
+          "hostname": "sqlite-demo-w3-a0",
+          "warm_seconds": 0.029,
+          "uptime_seconds": 3.487,
+          "now": 1798121807.844,
+          "boot_nonce": "627ab639e2a2a41d",
+          "memory_marker": "4ba93d5f441ac8c7",
+          "sqlite_version": "3.46.1",
+          "accounts": 4096,
+          "total_balance": 411643720,
+          "db_pages": 14,
+          "gen_ms": 29.4,
+          "boot_epoch": 1798121803.388,
+          "warm_key_on_disk": false
+        },
+        "warm_key_absent": true,
+        "warm_key_stat_error": "Missing",
+        "response_ms": 965.902,
+        "marker": "4ba93d5f441ac8c7",
+        "boot_nonce": "627ab639e2a2a41d",
+        "hostname": "sqlite-demo-w3-a0",
+        "pid": 1,
+        "results": [
+          {
+            "index": 3,
+            "value": {
+              "item": 3,
+              "partition": 192,
+              "transfers": 8,
+              "partition_sum": 6430248,
+              "total_sum": 411643720,
+              "digest": "fbdac5b6fe710888adc7f25892bd0a392a945861d92f513acc88e74a0f6ffc73"
+            },
+            "ms": 955.44
+          },
+          {
+            "index": 7,
+            "value": {
+              "item": 7,
+              "partition": 448,
+              "transfers": 8,
+              "partition_sum": 6434456,
+              "total_sum": 411643720,
+              "digest": "912fa61db57446ad856ce015714de182e751974354b16c8e667647d00192352c"
+            },
+            "ms": 1.642
+          },
+          {
+            "index": 11,
+            "value": {
+              "item": 11,
+              "partition": 704,
+              "transfers": 8,
+              "partition_sum": 6428664,
+              "total_sum": 411643720,
+              "digest": "bd2e6cd22ec639e7912f214ccdd127c378cd7b7bad5c7d5748ab0207b91c7278"
+            },
+            "ms": 5.574
+          }
+        ],
+        "descendant_point": "pnt_98d8b3b816bf5dbb3658",
+        "descendant_capture_ms": 377.4,
+        "attempts": 1,
+        "cleanup_ms": 467.37
+      }
+    ],
+    "results": [
+      {
+        "index": 0,
+        "value": {
+          "item": 0,
+          "partition": 0,
+          "transfers": 8,
+          "partition_sum": 6429592,
+          "total_sum": 411643720,
+          "digest": "de248358a005c57f4bcaceffb6ad337f3b91d3e61c719829b6276712e8ac59f4"
+        },
+        "ms": 1068.982,
+        "worker": 0
+      },
+      {
+        "index": 1,
+        "value": {
+          "item": 1,
+          "partition": 64,
+          "transfers": 8,
+          "partition_sum": 6433144,
+          "total_sum": 411643720,
+          "digest": "8effeb9551e9fbcde59ce1a6ba59c6af962527ecea1049d5b2f5b9e4351217ae"
+        },
+        "ms": 1099.67,
+        "worker": 1
+      },
+      {
+        "index": 2,
+        "value": {
+          "item": 2,
+          "partition": 128,
+          "transfers": 8,
+          "partition_sum": 6434696,
+          "total_sum": 411643720,
+          "digest": "dbcbd9f0b00287e41505f59973b82f1a7a7f0719fc409c6fc3fba5fe3f61c74a"
+        },
+        "ms": 1201.545,
+        "worker": 2
+      },
+      {
+        "index": 3,
+        "value": {
+          "item": 3,
+          "partition": 192,
+          "transfers": 8,
+          "partition_sum": 6430248,
+          "total_sum": 411643720,
+          "digest": "fbdac5b6fe710888adc7f25892bd0a392a945861d92f513acc88e74a0f6ffc73"
+        },
+        "ms": 955.44,
+        "worker": 3
+      },
+      {
+        "index": 4,
+        "value": {
+          "item": 4,
+          "partition": 256,
+          "transfers": 8,
+          "partition_sum": 6433800,
+          "total_sum": 411643720,
+          "digest": "be80a9474c01da7a180d1fb72dedf85fba7b1b870284025af39c145b23a1d9a6"
+        },
+        "ms": 1.998,
+        "worker": 0
+      },
+      {
+        "index": 5,
+        "value": {
+          "item": 5,
+          "partition": 320,
+          "transfers": 8,
+          "partition_sum": 6432352,
+          "total_sum": 411643720,
+          "digest": "87b0a627ee236f5b2fd9be3d8ecb6508274fc6e461ebba1cb2d8226f7b03c8ac"
+        },
+        "ms": 5.52,
+        "worker": 1
+      },
+      {
+        "index": 6,
+        "value": {
+          "item": 6,
+          "partition": 384,
+          "transfers": 8,
+          "partition_sum": 6430904,
+          "total_sum": 411643720,
+          "digest": "7075cacf3d8946fb8f532b75711c942ad5fee77a47aeba9912e30fe49d72799c"
+        },
+        "ms": 1.558,
+        "worker": 2
+      },
+      {
+        "index": 7,
+        "value": {
+          "item": 7,
+          "partition": 448,
+          "transfers": 8,
+          "partition_sum": 6434456,
+          "total_sum": 411643720,
+          "digest": "912fa61db57446ad856ce015714de182e751974354b16c8e667647d00192352c"
+        },
+        "ms": 1.642,
+        "worker": 3
+      },
+      {
+        "index": 8,
+        "value": {
+          "item": 8,
+          "partition": 512,
+          "transfers": 8,
+          "partition_sum": 6430008,
+          "total_sum": 411643720,
+          "digest": "343ac9b875c1119f538e3decf2b737de044e3993489b7490f3dd39ea3aefe037"
+        },
+        "ms": 0.378,
+        "worker": 0
+      },
+      {
+        "index": 9,
+        "value": {
+          "item": 9,
+          "partition": 576,
+          "transfers": 8,
+          "partition_sum": 6431560,
+          "total_sum": 411643720,
+          "digest": "392214cbdf5bc603a165b16b1874a0b35334b845a1f70a285aa6e51e7d7b9c0c"
+        },
+        "ms": 3.476,
+        "worker": 1
+      },
+      {
+        "index": 10,
+        "value": {
+          "item": 10,
+          "partition": 640,
+          "transfers": 8,
+          "partition_sum": 6434112,
+          "total_sum": 411643720,
+          "digest": "55c84b71e34a2cfde947adfc81ad55b8b2430505f3311d6fe078420ba22825b6"
+        },
+        "ms": 0.47,
+        "worker": 2
+      },
+      {
+        "index": 11,
+        "value": {
+          "item": 11,
+          "partition": 704,
+          "transfers": 8,
+          "partition_sum": 6428664,
+          "total_sum": 411643720,
+          "digest": "bd2e6cd22ec639e7912f214ccdd127c378cd7b7bad5c7d5748ab0207b91c7278"
+        },
+        "ms": 5.574,
+        "worker": 3
+      }
+    ],
+    "verification": {
+      "checked": 12,
+      "passed": 12,
+      "failed": 0,
+      "mismatches": [],
+      "ok": true
+    },
+    "proof": {
+      "markers_match": true,
+      "boot_nonces_match": true,
+      "warm_key_absent": true,
+      "descendant_points": true,
+      "descendants": [
+        "pnt_79936bd89e2319bf4a67",
+        "pnt_a03e58ff73e8c3fae1c3",
+        "pnt_dc16653b46ef80445fa3",
+        "pnt_98d8b3b816bf5dbb3658"
+      ],
+      "all_workers_ok": true,
+      "marker": "4ba93d5f441ac8c7",
+      "boot_nonce": "627ab639e2a2a41d",
+      "data_sha256": null,
+      "data_bytes": null
+    },
+    "timings": {
+      "image_point_ms": {
+        "n": 4,
+        "min": 25.01,
+        "median": 28.77,
+        "max": 33.26
+      },
+      "create_ms": {
+        "n": 4,
+        "min": 3.61,
+        "median": 6.29,
+        "max": 8.86
+      },
+      "running_ms": {
+        "n": 4,
+        "min": 95.63,
+        "median": 197.27,
+        "max": 255.28
+      },
+      "health_ms": {
+        "n": 4,
+        "min": 3356.15,
+        "median": 3473.42,
+        "max": 3655.82
+      },
+      "ready_ms": {
+        "n": 4,
+        "min": 3480.44,
+        "median": 3726.9,
+        "max": 3911.93
+      },
+      "run_ms": {
+        "n": 4,
+        "min": 1092.3,
+        "median": 1232.08,
+        "max": 1377.9
+      },
+      "response_ms": {
+        "n": 4,
+        "min": 965.9,
+        "median": 1097.89,
+        "max": 1208.12
+      },
+      "descendant_capture_ms": {
+        "n": 4,
+        "min": 333.25,
+        "median": 402.23,
+        "max": 530.19
+      },
+      "cleanup_ms": {
+        "n": 4,
+        "min": 138.74,
+        "median": 334.35,
+        "max": 488.61
+      },
+      "errors": []
+    },
+    "inject_loss": null
+  },
+  "ok": true,
+  "problems": [],
+  "teardown": {
+    "machines": 1,
+    "ports": 0,
+    "points": 5,
+    "networks": 1,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "elapsed_ms": 27650.32
+}

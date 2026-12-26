@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mitosis-virtax"
+version = "0.2.0"
+description = "Fork-native compute, lineage, merge and crash-safe cluster transactions on Virtax Points"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["virtax>=0.1.18"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mitosis"]

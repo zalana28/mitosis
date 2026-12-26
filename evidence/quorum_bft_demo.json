@@ -1,0 +1,147 @@
+{
+  "kind": "quorum_bft",
+  "topology": {
+    "replicas": 4,
+    "honest": 3,
+    "byzantine": 1,
+    "quorum": "3f+1 with f=1, signed 3-of-4 agreement",
+    "majority": 3,
+    "record_signing": "RSA-SHA256 controller signature (openssl), replicas verify with public key",
+    "response_signing": "per-replica HMAC-SHA256 over (term, value)",
+    "auth": "X-Ledger-Token on /data"
+  },
+  "byzantine": {
+    "behavior": "returns higher-term (999) fake versions signed with its own valid secret s4 + fake 200 acks",
+    "fake_term": 999,
+    "fake_value": {
+      "head": 666,
+      "versions": {
+        "666": {
+          "byzantine": true
+        }
+      }
+    }
+  },
+  "checks": {
+    "forged_write_no_signature_status": 403,
+    "forged_write_garbage_signature_status": 403,
+    "head_after_write_0": 0,
+    "intent_read_status": "prepared",
+    "head_after_write_1": 1,
+    "versions_1_state": "committed",
+    "honest_term_used": 1002,
+    "byzantine_gets_served": 6,
+    "byzantine_puts_fake_acked": 3,
+    "byzantine_ignored": true,
+    "intent_after_clear": null,
+    "one_honest_down": "QuorumUnavailable",
+    "one_honest_down_error": "no signed quorum of 3 agrees for versions",
+    "pass": true
+  },
+  "controller_public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoMBvClwrpXKqxdeUmxDB\ncP/Kb4u+LILmmq4L5boaKBF2PgqXbIgjSPURJH7YO/swOJZjD6l8k1TCgW69sJ0l\nJMI5aBgS76mfnfu2WktixGC8LBGYlyEgiJwqRsa18rBrw765PuXZ4V9rCGzwU4pf\nodwhFlGHBd0UQL2yHyH/7y1IPUbhqWpcItuOTIUjIX8LQzVWLaXYdLgMmgD21lrW\nfVBTije491S4EouI+Q/AJUmgnLoOkOCMoitDUspAmUd0OfWkkXBXfp1MILryq4G8\npO99iXm1i0ITgMqCBiSa+SFQ+Nw2JLxELSVI0etmkjlvCQWpEqjPxMSXc5BNt9kH\n5wIDAQAB\n-----END PUBLIC KEY-----\n",
+  "ephemeral_demo_secrets_note": "demo-only per-replica HMAC secrets generated and destroyed per run; included so the offline verifier can check archived responses",
+  "signed_records": [
+    {
+      "key": "versions",
+      "term": 1000,
+      "value": {
+        "head": 0,
+        "versions": {
+          "0": {
+            "state": "genesis"
+          }
+        }
+      },
+      "sig": "330739ceeb74d59da62b96a81a5f80c9ac58bc4e381a3cbb4cfb628ceb51bb8148ef8961fce22779da721b2799d9e0bec4c513aaa3f9d04bac2be6706367f762a6c71763417ad0f3318cc2851d06d376b51e9db88e7cff54347fe46ae08cd9f24e7763f0fc019445300dc955ed9101c544ad599c61e1c11298cb03fa336ac4d84d3343e795e448711b2101d6ee8b7f2f3188e0083f3f6f25f18484a2e9d924c9d66179ad4788bfd89057cbdad125f4e91d9361bfbcccb8a558fc13f2fa830c77f8a22cbe97ecc0c5832749cb05c22b3f49da98785ab36fc9e018ebe57feeddf67f93a235097d0b0339bf6b82b8905819447901c70c8cca9fd8d46cf36d761021"
+    },
+    {
+      "key": "intent",
+      "term": 1001,
+      "value": {
+        "version": 1,
+        "status": "prepared",
+        "staged": {
+          "a": {
+            "ok": true
+          }
+        }
+      },
+      "sig": "7d7fb1f6e225a49cb629ad104daafabfc02f9341386c30e579f0da5b8a9ea3044bdf88440a369d40460228ed42526ae5092a4e53f9362f8105dce0880d571e1956bd4c5d6c9f76d53775bda62d1483188c202bbbecc794e4ec1afe818433e82145df7244324b9edda78ee4415201588f46a4f932d1e81ebc38a07ffda1d0e05548827ce2729fb033020fefd6add7e4685e7842b1c5a25029d4118376389ae0ef516299d94162aec57519ef7d05505404c7027df5acf056b91008944ea9b1aedb8378884ce10cf42db1b2761a51324d67d84d3e6cbb38ce1594d950edc71a874b00d61f2df4eddab8cd37cdbbe31962c444aa8e395be8e7ef37891682ac3d29c8"
+    },
+    {
+      "key": "versions",
+      "term": 1002,
+      "value": {
+        "head": 1,
+        "versions": {
+          "0": {
+            "state": "genesis"
+          },
+          "1": {
+            "state": "committed"
+          }
+        }
+      },
+      "sig": "148d6086ef2beaaada11049ad41c1397f074ab911b588f171bf31499ccf65caa9d164ded60ae0212a76789b08ea170c52117bf48a116de49530ff9c487ce2394ef5ad55d87236d6b3b373f2f18e47711e402c3a7d8a626204080cda3e785cf5525a372b2633c472a08c0b2dbbfcbcaca17bad82387d77be39c98f0f369828862461da940cebcbadf5fbd69fc43d49878c60ed2b1759781dc5d7223b20d9226da514804ed9d43ac822777512b84e448f3d8da3ba0300034c0ff6001126fdd5e50a7d309789b0557f942b71432eb6df22ae3acc234ef84afa1ced042fa76499c7ebd1cc64f95ae34384bcfec896e094bee883147e23c6ecbe9009c01950fb9bc53"
+    },
+    {
+      "key": "intent",
+      "term": 1003,
+      "value": null,
+      "sig": "5753921a95195f344e34d65afcab44a5669c8bdc71f0972714a399f2d99d64683017b43dc2c029ca6ade30c4a93790e9bf1ef5b8c7939ab6a22ccde0c25b71f8b3e1990edc7acc9c2fffc9f8400088c23159ae83a3a2399d2f3776cccb7a64297bdcbbd847ea2409ee1218b46554594a023a056e32c96f355bdaa76629cf1b5759a36a74bca93c5ffd25b98dfe724dbcebd2c4d48aff177d11b0a8f3a7e05b76f4fb216e4989eb632b78eb902d90ffba534bf38a94acf034b3e1ca1d42a3a581f97b467944b2883989d6c340be07f9330c9d329c54b507fe8e2e13f3445ed3e3a0ae2a8efe91842a786bfccad6be049edcc4007952174c3581a1fca135e4ce82"
+    }
+  ],
+  "response_signing_samples": [
+    {
+      "replica": "honest1",
+      "secret": "s1",
+      "term": 1002,
+      "value": {
+        "head": 1,
+        "versions": {
+          "0": {
+            "state": "genesis"
+          },
+          "1": {
+            "state": "committed"
+          }
+        }
+      },
+      "sig": "a199f80a470c787154723500b24cb35bd255e73b889f0878ad719a0c83f9fe35"
+    },
+    {
+      "replica": "honest2",
+      "secret": "s2",
+      "term": 1002,
+      "value": {
+        "head": 1,
+        "versions": {
+          "0": {
+            "state": "genesis"
+          },
+          "1": {
+            "state": "committed"
+          }
+        }
+      },
+      "sig": "556719ffb115738cb701511248254abdc8aadbf34b4effbe8218fa6649a843f4"
+    },
+    {
+      "replica": "honest3",
+      "secret": "s3",
+      "term": 1002,
+      "value": {
+        "head": 1,
+        "versions": {
+          "0": {
+            "state": "genesis"
+          },
+          "1": {
+            "state": "committed"
+          }
+        }
+      },
+      "sig": "76f3e25fa674dd70cc0ef3f6083b4c413751e8bb55a8e9df0df5c8bd46edc3e7"
+    }
+  ]
+}

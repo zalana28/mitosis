@@ -1,0 +1,202 @@
+{
+  "kind": "quorum_demo",
+  "started_unix": 1798087954.633069,
+  "nodes": [
+    "a",
+    "b"
+  ],
+  "txns": {
+    "tx-1": {
+      "a": [
+        1
+      ],
+      "b": [
+        2
+      ]
+    },
+    "tx-2": {
+      "a": [
+        3
+      ],
+      "b": [
+        4
+      ]
+    },
+    "tx-3": {
+      "a": [
+        5
+      ],
+      "b": [
+        6
+      ]
+    },
+    "tx-orphan": {
+      "a": [
+        7
+      ],
+      "b": [
+        8
+      ]
+    }
+  },
+  "state": {
+    "cells_per_node": 1024,
+    "cell_bytes": 4096,
+    "oracle_digests": {
+      "v0": {
+        "a": "cd6d3ca5d066723abd3d119d6ab3999730a29157329703ccc12a8bc9c0d6f2a2",
+        "b": "cd6d3ca5d066723abd3d119d6ab3999730a29157329703ccc12a8bc9c0d6f2a2"
+      },
+      "v1": {
+        "a": "fc1ec1c95635f3e275a614b1742557e4e0eb0b0c3e314cfd477970c5e41fc957",
+        "b": "6df14bae3b9e0bec9506bfc98c367c1b37efa47f8b88cb6a79ab722f82cbba3d"
+      },
+      "v2": {
+        "a": "bcaf2838cad3dd0b920e7be5cb810191198a681235cb01fa896ea148f3640817",
+        "b": "e8067cb0d37a069fbf8ea0678dbd0ca70a460dfb2b1933fbccd4fd0d4eb6185a"
+      },
+      "v3": {
+        "a": "1c5275d26c79628012250a2cad89b95496062f85c6b65dede41e906dc2fe891c",
+        "b": "e69932dea9e9f1465001782f7a603e69caa52e7a28fddeb9cd15da5c4b6234d5"
+      }
+    }
+  },
+  "replicas": [
+    {
+      "id": "r1",
+      "url": "http://127.0.0.1:52457",
+      "dir": "/home/ubuntu/mitosis-src/evidence/quorum_replicas/r1"
+    },
+    {
+      "id": "r2",
+      "url": "http://127.0.0.1:43521",
+      "dir": "/home/ubuntu/mitosis-src/evidence/quorum_replicas/r2"
+    },
+    {
+      "id": "r3",
+      "url": "http://127.0.0.1:47399",
+      "dir": "/home/ubuntu/mitosis-src/evidence/quorum_replicas/r3"
+    }
+  ],
+  "kills": [
+    {
+      "replica": "r3",
+      "action": "SIGKILL",
+      "returncode": -9
+    },
+    {
+      "replica": "r2",
+      "action": "SIGKILL",
+      "returncode": -9
+    }
+  ],
+  "fencing": {
+    "url": "http://127.0.0.1:52457",
+    "stale_term": 1,
+    "status": 409,
+    "body": {
+      "error": "stale-term",
+      "term": 10
+    },
+    "head_after": 2
+  },
+  "gc": {
+    "orphan_point": "pnt_93a3f24834af32719e25",
+    "removed": [
+      "pnt_93a3f24834af32719e25"
+    ],
+    "kept_count": 6,
+    "errors": [],
+    "orphan_gone": true
+  },
+  "noquorum": {
+    "commit_error": "QuorumUnavailable: only 1 replicas answered for versions",
+    "read_error": "QuorumUnavailable: only 1 replicas answered for versions",
+    "r1_versions_head": 2,
+    "r1_intent": {
+      "term": 11,
+      "value": null
+    },
+    "reachable": 1
+  },
+  "commit_v1": {
+    "outcome": "committed",
+    "term": 6,
+    "head": {
+      "head": 1,
+      "versions": [
+        0,
+        1
+      ],
+      "head_record": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_7b7917592e25126386ce",
+            "digest": "fc1ec1c95635f3e275a614b1742557e4e0eb0b0c3e314cfd477970c5e41fc957"
+          },
+          "b": {
+            "point_id": "pnt_a678df427de440313b17",
+            "digest": "6df14bae3b9e0bec9506bfc98c367c1b37efa47f8b88cb6a79ab722f82cbba3d"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798087978.246076
+      }
+    }
+  },
+  "replica_heads_after_v1": {
+    "r1": 1,
+    "r2": 1,
+    "r3": 1
+  },
+  "commit_v2": {
+    "outcome": "committed",
+    "term": 11,
+    "head": {
+      "head": 2,
+      "versions": [
+        0,
+        1,
+        2
+      ],
+      "head_record": {
+        "version": 2,
+        "parents": [
+          1
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_9b15f8f84690aca70fe5",
+            "digest": "bcaf2838cad3dd0b920e7be5cb810191198a681235cb01fa896ea148f3640817"
+          },
+          "b": {
+            "point_id": "pnt_3dd7f8ba81aae03a8940",
+            "digest": "e8067cb0d37a069fbf8ea0678dbd0ca70a460dfb2b1933fbccd4fd0d4eb6185a"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798087985.8748157
+      }
+    }
+  },
+  "replica_heads_after_v2": {
+    "r1": 2,
+    "r2": 2
+  },
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 39320.78,
+  "teardown": {
+    "machines": 2,
+    "points": 6,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

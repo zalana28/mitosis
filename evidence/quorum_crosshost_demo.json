@@ -1,0 +1,173 @@
+{
+  "kind": "quorum_crosshost_demo",
+  "started_unix": 1798089071.736622,
+  "nodes": [
+    "a",
+    "b"
+  ],
+  "txns": {
+    "tx-1": {
+      "a": [
+        1
+      ],
+      "b": [
+        2
+      ]
+    },
+    "tx-2": {
+      "a": [
+        3
+      ],
+      "b": [
+        4
+      ]
+    },
+    "tx-3": {
+      "a": [
+        5
+      ],
+      "b": [
+        6
+      ]
+    },
+    "tx-orphan": {
+      "a": [
+        7
+      ],
+      "b": [
+        8
+      ]
+    }
+  },
+  "replica_urls": [
+    "https://mitosis-q1-60888a.boxd.sh",
+    "https://mitosis-q2-60888a.boxd.sh",
+    "https://mitosis-q3-60888a.boxd.sh"
+  ],
+  "state": {
+    "cells_per_node": 1024,
+    "cell_bytes": 4096,
+    "oracle_digests": {
+      "v0": {
+        "a": "cd6d3ca5d066723abd3d119d6ab3999730a29157329703ccc12a8bc9c0d6f2a2",
+        "b": "cd6d3ca5d066723abd3d119d6ab3999730a29157329703ccc12a8bc9c0d6f2a2"
+      },
+      "v1": {
+        "a": "fc1ec1c95635f3e275a614b1742557e4e0eb0b0c3e314cfd477970c5e41fc957",
+        "b": "6df14bae3b9e0bec9506bfc98c367c1b37efa47f8b88cb6a79ab722f82cbba3d"
+      },
+      "v2": {
+        "a": "bcaf2838cad3dd0b920e7be5cb810191198a681235cb01fa896ea148f3640817",
+        "b": "e8067cb0d37a069fbf8ea0678dbd0ca70a460dfb2b1933fbccd4fd0d4eb6185a"
+      },
+      "v3": {
+        "a": "1c5275d26c79628012250a2cad89b95496062f85c6b65dede41e906dc2fe891c",
+        "b": "e69932dea9e9f1465001782f7a603e69caa52e7a28fddeb9cd15da5c4b6234d5"
+      }
+    }
+  },
+  "kills": [],
+  "fencing": {
+    "url": "https://mitosis-q1-60888a.boxd.sh",
+    "stale_term": 1,
+    "status": 409,
+    "body": {
+      "error": "stale-term",
+      "term": 10
+    },
+    "head_after": 2
+  },
+  "gc": {
+    "orphan_point": "pnt_675e2e7bff8fc0adf6a2",
+    "removed": [
+      "pnt_675e2e7bff8fc0adf6a2"
+    ],
+    "kept_count": 6,
+    "errors": [],
+    "orphan_gone": true
+  },
+  "noquorum": {
+    "commit_error": "QuorumUnavailable: only 1 replicas answered for versions",
+    "read_error": "QuorumUnavailable: only 1 replicas answered for versions",
+    "r1_versions_head": 2,
+    "r1_intent": {
+      "term": 11,
+      "value": null
+    },
+    "reachable": 1
+  },
+  "replica_health_before": [
+    {
+      "url": "https://mitosis-q1-60888a.boxd.sh",
+      "ok": true,
+      "keys": [],
+      "now": 1798089071.7917416
+    },
+    {
+      "url": "https://mitosis-q2-60888a.boxd.sh",
+      "ok": true,
+      "keys": [],
+      "now": 1798089071.8506663
+    },
+    {
+      "url": "https://mitosis-q3-60888a.boxd.sh",
+      "ok": true,
+      "keys": [],
+      "now": 1798089071.9161906
+    }
+  ],
+  "commit_v1": {
+    "outcome": "committed",
+    "term": 6,
+    "head": 1
+  },
+  "heads_v1": {
+    "https://mitosis-q1-60888a.boxd.sh": 1,
+    "https://mitosis-q2-60888a.boxd.sh": 1,
+    "https://mitosis-q3-60888a.boxd.sh": 1
+  },
+  "offline_r3": [
+    200,
+    {
+      "offline": true
+    }
+  ],
+  "commit_v2": {
+    "outcome": "committed",
+    "term": 11,
+    "head": 2
+  },
+  "heads_v2": {
+    "https://mitosis-q1-60888a.boxd.sh": 2,
+    "https://mitosis-q2-60888a.boxd.sh": 2,
+    "https://mitosis-q3-60888a.boxd.sh": null
+  },
+  "offline_r2": [
+    200,
+    {
+      "offline": true
+    }
+  ],
+  "online_r3": [
+    200,
+    {
+      "offline": false
+    }
+  ],
+  "online_r2": [
+    200,
+    {
+      "offline": false
+    }
+  ],
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 49837.94,
+  "teardown": {
+    "machines": 2,
+    "points": 6,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

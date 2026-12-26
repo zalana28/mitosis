@@ -1,0 +1,582 @@
+{
+  "run_id": "93685c59",
+  "name": "mitosis-demo-93685c59",
+  "workers": 4,
+  "items": 24,
+  "started_unix": 1798088509.9201343,
+  "wall_ms": 8487.44,
+  "point": {
+    "id": "pnt_181df61b6b9ed0067db3",
+    "capture_ms": 123.28
+  },
+  "warm": {
+    "machine_id": "mch_8885c2b5120a2ff1ef1f",
+    "address": "10.64.0.2",
+    "health": {
+      "ok": true,
+      "service": "mitosis-agent",
+      "pid": 1,
+      "hostname": "mitosis-demo-warm-e256b6",
+      "warm_seconds": 8.483,
+      "uptime_seconds": 8.587,
+      "now": 1798088096.284,
+      "boot_nonce": "8c9410de5297ec7d",
+      "memory_marker": "f5345593e113fa67",
+      "data_bytes": 134217728,
+      "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+      "gen_ms": 8392.5,
+      "boot_epoch": 1798088096.099,
+      "warm_key_on_disk": false
+    }
+  },
+  "per_worker": [
+    {
+      "worker": 0,
+      "indexes": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "attempt": 1,
+      "machine_id": "mch_60d4f9758c91d1db1edd",
+      "address": "10.64.0.6",
+      "ready_ms": 3210.25,
+      "run_ms": 4076.46,
+      "image_point_ms": 27.94,
+      "create_ms": 14.03,
+      "running_ms": 185.25,
+      "health_ms": 2982.9,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "mitosis-demo-93685c59-w0-a0",
+        "warm_seconds": 8.483,
+        "uptime_seconds": 416.268,
+        "now": 1798088504.13,
+        "boot_nonce": "8c9410de5297ec7d",
+        "memory_marker": "f5345593e113fa67",
+        "data_bytes": 134217728,
+        "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+        "gen_ms": 8392.5,
+        "boot_epoch": 1798088096.099,
+        "warm_key_on_disk": false
+      },
+      "warm_key_absent": true,
+      "warm_key_stat_error": "Missing",
+      "response_ms": 4013.228,
+      "marker": "f5345593e113fa67",
+      "boot_nonce": "8c9410de5297ec7d",
+      "hostname": "mitosis-demo-93685c59-w0-a0",
+      "pid": 1,
+      "results": [
+        {
+          "index": 0,
+          "value": "fe3e3786dc183c29723e06a387ea62ae",
+          "ms": 1213.949
+        },
+        {
+          "index": 4,
+          "value": "44465e01b5e9af90840d9cf786e1d5ef",
+          "ms": 749.765
+        },
+        {
+          "index": 8,
+          "value": "891ccdc15652ff0c4d70658f4ae7c275",
+          "ms": 375.148
+        },
+        {
+          "index": 12,
+          "value": "98338b293ac09e4e94104955d10ab566",
+          "ms": 623.136
+        },
+        {
+          "index": 16,
+          "value": "3ad70c683a82390575c70b28fe2220b9",
+          "ms": 429.149
+        },
+        {
+          "index": 20,
+          "value": "636c22744d37fcb9f5aaf9969837f029",
+          "ms": 616.932
+        }
+      ],
+      "descendant_point": "pnt_86ee3afd044a4ba90510",
+      "descendant_capture_ms": 300.61,
+      "attempts": 1,
+      "cleanup_ms": 245.62
+    },
+    {
+      "worker": 1,
+      "indexes": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+      ],
+      "attempt": 1,
+      "machine_id": "mch_8ac24086a4f56d02fa47",
+      "address": "10.64.0.5",
+      "ready_ms": 3313.75,
+      "run_ms": 4093.48,
+      "image_point_ms": 25.24,
+      "create_ms": 15.0,
+      "running_ms": 225.09,
+      "health_ms": 3048.34,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "mitosis-demo-93685c59-w1-a0",
+        "warm_seconds": 8.483,
+        "uptime_seconds": 416.357,
+        "now": 1798088504.196,
+        "boot_nonce": "8c9410de5297ec7d",
+        "memory_marker": "f5345593e113fa67",
+        "data_bytes": 134217728,
+        "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+        "gen_ms": 8392.5,
+        "boot_epoch": 1798088096.099,
+        "warm_key_on_disk": false
+      },
+      "warm_key_absent": true,
+      "warm_key_stat_error": "Missing",
+      "response_ms": 4037.065,
+      "marker": "f5345593e113fa67",
+      "boot_nonce": "8c9410de5297ec7d",
+      "hostname": "mitosis-demo-93685c59-w1-a0",
+      "pid": 1,
+      "results": [
+        {
+          "index": 1,
+          "value": "5aef34cd46887693da1bffc8fe5fb378",
+          "ms": 1194.822
+        },
+        {
+          "index": 5,
+          "value": "a84b7b681e08f4e89f5bd5adf17255aa",
+          "ms": 775.895
+        },
+        {
+          "index": 9,
+          "value": "dced244c1219926e205405d1c9d8cca1",
+          "ms": 588.836
+        },
+        {
+          "index": 13,
+          "value": "ca73842455a8895474f8125dd831f03d",
+          "ms": 615.577
+        },
+        {
+          "index": 17,
+          "value": "15e53fa9630c060884edec6bc2d70137",
+          "ms": 249.153
+        },
+        {
+          "index": 21,
+          "value": "2615e1d4d46274b5159584a883eb057f",
+          "ms": 607.35
+        }
+      ],
+      "descendant_point": "pnt_e67df7321e42ff12554e",
+      "descendant_capture_ms": 412.09,
+      "attempts": 1,
+      "cleanup_ms": 172.84
+    },
+    {
+      "worker": 2,
+      "indexes": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22
+      ],
+      "attempt": 1,
+      "machine_id": "mch_f71718ec2564ba9a1d48",
+      "address": "10.64.0.4",
+      "ready_ms": 3350.31,
+      "run_ms": 3985.98,
+      "image_point_ms": 23.92,
+      "create_ms": 7.0,
+      "running_ms": 283.74,
+      "health_ms": 3035.61,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "mitosis-demo-93685c59-w2-a0",
+        "warm_seconds": 8.483,
+        "uptime_seconds": 416.335,
+        "now": 1798088504.24,
+        "boot_nonce": "8c9410de5297ec7d",
+        "memory_marker": "f5345593e113fa67",
+        "data_bytes": 134217728,
+        "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+        "gen_ms": 8392.5,
+        "boot_epoch": 1798088096.099,
+        "warm_key_on_disk": false
+      },
+      "warm_key_absent": true,
+      "warm_key_stat_error": "Missing",
+      "response_ms": 3929.387,
+      "marker": "f5345593e113fa67",
+      "boot_nonce": "8c9410de5297ec7d",
+      "hostname": "mitosis-demo-93685c59-w2-a0",
+      "pid": 1,
+      "results": [
+        {
+          "index": 2,
+          "value": "17c2f18ae9b574eb159a772de38b3f05",
+          "ms": 1223.84
+        },
+        {
+          "index": 6,
+          "value": "a9f3b6435e82b2556879b654180a47c5",
+          "ms": 803.407
+        },
+        {
+          "index": 10,
+          "value": "1dd231ce10a4cf985b6c7fa372e2df07",
+          "ms": 600.115
+        },
+        {
+          "index": 14,
+          "value": "1891cd3fbd251bfcbeb5c9ce25db2900",
+          "ms": 616.203
+        },
+        {
+          "index": 18,
+          "value": "d3137e6efe7e73f0a6b25b32f4bfd616",
+          "ms": 98.966
+        },
+        {
+          "index": 22,
+          "value": "7f6a637b6e60023f639a51f9885ecec7",
+          "ms": 582.283
+        }
+      ],
+      "descendant_point": "pnt_8125ac866cdf422c70fc",
+      "descendant_capture_ms": 370.12,
+      "attempts": 1,
+      "cleanup_ms": 235.9
+    },
+    {
+      "worker": 3,
+      "indexes": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23
+      ],
+      "attempt": 1,
+      "machine_id": "mch_4cab96a78acad5cfe6f3",
+      "address": "10.64.0.3",
+      "ready_ms": 3021.54,
+      "run_ms": 4352.91,
+      "image_point_ms": 16.22,
+      "create_ms": 4.84,
+      "running_ms": 102.66,
+      "health_ms": 2897.79,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "mitosis-demo-93685c59-w3-a0",
+        "warm_seconds": 8.483,
+        "uptime_seconds": 416.187,
+        "now": 1798088504.022,
+        "boot_nonce": "8c9410de5297ec7d",
+        "memory_marker": "f5345593e113fa67",
+        "data_bytes": 134217728,
+        "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+        "gen_ms": 8392.5,
+        "boot_epoch": 1798088096.099,
+        "warm_key_on_disk": false
+      },
+      "warm_key_absent": true,
+      "warm_key_stat_error": "Missing",
+      "response_ms": 4282.175,
+      "marker": "f5345593e113fa67",
+      "boot_nonce": "8c9410de5297ec7d",
+      "hostname": "mitosis-demo-93685c59-w3-a0",
+      "pid": 1,
+      "results": [
+        {
+          "index": 3,
+          "value": "3d3e0ee9af292cba87859f957cc56db3",
+          "ms": 1180.756
+        },
+        {
+          "index": 7,
+          "value": "bd8de99bbd5dc87235c27523dd24e516",
+          "ms": 756.608
+        },
+        {
+          "index": 11,
+          "value": "57b3036ce3ef62a719b202091ec98ac7",
+          "ms": 615.207
+        },
+        {
+          "index": 15,
+          "value": "79caace4249b0b9087a628a2d43debac",
+          "ms": 586.065
+        },
+        {
+          "index": 19,
+          "value": "d31518d01ea1620d7f2baac0f1f1ff7d",
+          "ms": 575.13
+        },
+        {
+          "index": 23,
+          "value": "bc5b6bb7b4f8260a9be59eaae45695a3",
+          "ms": 564.39
+        }
+      ],
+      "descendant_point": "pnt_b65b136fd82c5e53e97f",
+      "descendant_capture_ms": 420.08,
+      "attempts": 1,
+      "cleanup_ms": 162.35
+    }
+  ],
+  "results": [
+    {
+      "index": 0,
+      "value": "fe3e3786dc183c29723e06a387ea62ae",
+      "ms": 1213.949,
+      "worker": 0
+    },
+    {
+      "index": 1,
+      "value": "5aef34cd46887693da1bffc8fe5fb378",
+      "ms": 1194.822,
+      "worker": 1
+    },
+    {
+      "index": 2,
+      "value": "17c2f18ae9b574eb159a772de38b3f05",
+      "ms": 1223.84,
+      "worker": 2
+    },
+    {
+      "index": 3,
+      "value": "3d3e0ee9af292cba87859f957cc56db3",
+      "ms": 1180.756,
+      "worker": 3
+    },
+    {
+      "index": 4,
+      "value": "44465e01b5e9af90840d9cf786e1d5ef",
+      "ms": 749.765,
+      "worker": 0
+    },
+    {
+      "index": 5,
+      "value": "a84b7b681e08f4e89f5bd5adf17255aa",
+      "ms": 775.895,
+      "worker": 1
+    },
+    {
+      "index": 6,
+      "value": "a9f3b6435e82b2556879b654180a47c5",
+      "ms": 803.407,
+      "worker": 2
+    },
+    {
+      "index": 7,
+      "value": "bd8de99bbd5dc87235c27523dd24e516",
+      "ms": 756.608,
+      "worker": 3
+    },
+    {
+      "index": 8,
+      "value": "891ccdc15652ff0c4d70658f4ae7c275",
+      "ms": 375.148,
+      "worker": 0
+    },
+    {
+      "index": 9,
+      "value": "dced244c1219926e205405d1c9d8cca1",
+      "ms": 588.836,
+      "worker": 1
+    },
+    {
+      "index": 10,
+      "value": "1dd231ce10a4cf985b6c7fa372e2df07",
+      "ms": 600.115,
+      "worker": 2
+    },
+    {
+      "index": 11,
+      "value": "57b3036ce3ef62a719b202091ec98ac7",
+      "ms": 615.207,
+      "worker": 3
+    },
+    {
+      "index": 12,
+      "value": "98338b293ac09e4e94104955d10ab566",
+      "ms": 623.136,
+      "worker": 0
+    },
+    {
+      "index": 13,
+      "value": "ca73842455a8895474f8125dd831f03d",
+      "ms": 615.577,
+      "worker": 1
+    },
+    {
+      "index": 14,
+      "value": "1891cd3fbd251bfcbeb5c9ce25db2900",
+      "ms": 616.203,
+      "worker": 2
+    },
+    {
+      "index": 15,
+      "value": "79caace4249b0b9087a628a2d43debac",
+      "ms": 586.065,
+      "worker": 3
+    },
+    {
+      "index": 16,
+      "value": "3ad70c683a82390575c70b28fe2220b9",
+      "ms": 429.149,
+      "worker": 0
+    },
+    {
+      "index": 17,
+      "value": "15e53fa9630c060884edec6bc2d70137",
+      "ms": 249.153,
+      "worker": 1
+    },
+    {
+      "index": 18,
+      "value": "d3137e6efe7e73f0a6b25b32f4bfd616",
+      "ms": 98.966,
+      "worker": 2
+    },
+    {
+      "index": 19,
+      "value": "d31518d01ea1620d7f2baac0f1f1ff7d",
+      "ms": 575.13,
+      "worker": 3
+    },
+    {
+      "index": 20,
+      "value": "636c22744d37fcb9f5aaf9969837f029",
+      "ms": 616.932,
+      "worker": 0
+    },
+    {
+      "index": 21,
+      "value": "2615e1d4d46274b5159584a883eb057f",
+      "ms": 607.35,
+      "worker": 1
+    },
+    {
+      "index": 22,
+      "value": "7f6a637b6e60023f639a51f9885ecec7",
+      "ms": 582.283,
+      "worker": 2
+    },
+    {
+      "index": 23,
+      "value": "bc5b6bb7b4f8260a9be59eaae45695a3",
+      "ms": 564.39,
+      "worker": 3
+    }
+  ],
+  "verification": {
+    "checked": 24,
+    "passed": 24,
+    "failed": 0,
+    "mismatches": [],
+    "ok": true
+  },
+  "proof": {
+    "markers_match": true,
+    "boot_nonces_match": true,
+    "warm_key_absent": true,
+    "descendant_points": true,
+    "descendants": [
+      "pnt_86ee3afd044a4ba90510",
+      "pnt_e67df7321e42ff12554e",
+      "pnt_8125ac866cdf422c70fc",
+      "pnt_b65b136fd82c5e53e97f"
+    ],
+    "all_workers_ok": true,
+    "marker": "f5345593e113fa67",
+    "boot_nonce": "8c9410de5297ec7d",
+    "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+    "data_bytes": 134217728
+  },
+  "timings": {
+    "image_point_ms": {
+      "n": 4,
+      "min": 16.22,
+      "median": 24.58,
+      "max": 27.94
+    },
+    "create_ms": {
+      "n": 4,
+      "min": 4.84,
+      "median": 10.52,
+      "max": 15.0
+    },
+    "running_ms": {
+      "n": 4,
+      "min": 102.66,
+      "median": 205.17,
+      "max": 283.74
+    },
+    "health_ms": {
+      "n": 4,
+      "min": 2897.79,
+      "median": 3009.26,
+      "max": 3048.34
+    },
+    "ready_ms": {
+      "n": 4,
+      "min": 3021.54,
+      "median": 3262.0,
+      "max": 3350.31
+    },
+    "run_ms": {
+      "n": 4,
+      "min": 3985.98,
+      "median": 4084.97,
+      "max": 4352.91
+    },
+    "response_ms": {
+      "n": 4,
+      "min": 3929.39,
+      "median": 4025.15,
+      "max": 4282.18
+    },
+    "descendant_capture_ms": {
+      "n": 4,
+      "min": 300.61,
+      "median": 391.11,
+      "max": 420.08
+    },
+    "cleanup_ms": {
+      "n": 4,
+      "min": 162.35,
+      "median": 204.37,
+      "max": 245.62
+    },
+    "errors": []
+  },
+  "inject_loss": null,
+  "submitted_workers": 4,
+  "submitted_items": 24,
+  "submitted_chaos": false,
+  "server_elapsed_ms": 8704.13
+}

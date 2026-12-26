@@ -1,0 +1,863 @@
+{
+  "kind": "whatif_sqlite_demo",
+  "started_unix": 1798123983.7281334,
+  "state": {
+    "engine": "Python stdlib sqlite3 (in-memory ACID database)",
+    "accounts": 1024,
+    "initial_total": 102909712,
+    "oracle": {
+      "P1": {
+        "plan": "P1",
+        "digest": "f60173872a37fdf4319f85906e2c615bb78d0d03413fee56208abf1ed9241b0f",
+        "total": 102909712,
+        "score": 100027,
+        "changes": {
+          "P1-1": {
+            "0": [
+              100000,
+              100011
+            ],
+            "1": [
+              100037,
+              99026
+            ],
+            "2": [
+              100074,
+              101074
+            ]
+          },
+          "P1-2": {
+            "0": [
+              100011,
+              100020
+            ],
+            "3": [
+              100111,
+              99302
+            ],
+            "4": [
+              100148,
+              100948
+            ]
+          },
+          "P1-3": {
+            "0": [
+              100020,
+              100027
+            ],
+            "5": [
+              100185,
+              99578
+            ],
+            "6": [
+              100222,
+              100822
+            ]
+          }
+        }
+      },
+      "P2": {
+        "plan": "P2",
+        "digest": "b7509c52cd5c7c826efc85f96ab6f998fd49d49fc0e5c3239d3ff1533ab59b0c",
+        "total": 102909712,
+        "score": 100074,
+        "changes": {
+          "P2-1": {
+            "0": [
+              100000,
+              100021
+            ],
+            "1": [
+              100037,
+              98816
+            ],
+            "7": [
+              100259,
+              101459
+            ]
+          },
+          "P2-2": {
+            "0": [
+              100021,
+              100037
+            ],
+            "2": [
+              100074,
+              99158
+            ],
+            "8": [
+              100296,
+              101196
+            ]
+          },
+          "P2-3": {
+            "0": [
+              100037,
+              100062
+            ],
+            "3": [
+              100111,
+              98586
+            ],
+            "9": [
+              100333,
+              101833
+            ]
+          },
+          "P2-4": {
+            "0": [
+              100062,
+              100074
+            ],
+            "4": [
+              100148,
+              99436
+            ],
+            "10": [
+              100370,
+              101070
+            ]
+          }
+        }
+      },
+      "P3": {
+        "plan": "P3",
+        "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06",
+        "total": 102909712,
+        "score": 100087,
+        "changes": {
+          "P3-1": {
+            "0": [
+              100000,
+              100031
+            ],
+            "1": [
+              100037,
+              98006
+            ],
+            "11": [
+              100407,
+              102407
+            ]
+          },
+          "P3-2": {
+            "0": [
+              100031,
+              100060
+            ],
+            "2": [
+              100074,
+              98245
+            ],
+            "12": [
+              100444,
+              102244
+            ]
+          },
+          "P3-3": {
+            "0": [
+              100060,
+              100087
+            ],
+            "3": [
+              100111,
+              98484
+            ],
+            "13": [
+              100481,
+              102081
+            ]
+          }
+        }
+      },
+      "P4": {
+        "plan": "P4",
+        "digest": "cf352b71fbe4a3fd98094be61ac5b1b1e141a3ce52724c371a4349508b3ddb8a",
+        "total": 102909712,
+        "score": 100009,
+        "changes": {
+          "P4-1": {
+            "0": [
+              100000,
+              100005
+            ],
+            "1": [
+              100037,
+              99532
+            ],
+            "14": [
+              100518,
+              101018
+            ]
+          },
+          "P4-2": {
+            "0": [
+              100005,
+              100009
+            ],
+            "2": [
+              100074,
+              99670
+            ],
+            "15": [
+              100555,
+              100955
+            ]
+          }
+        }
+      }
+    },
+    "sqlite_version": "3.46.1"
+  },
+  "plans": {
+    "P1": [
+      {
+        "id": "P1-1",
+        "transfers": [
+          [
+            1,
+            2,
+            1000
+          ],
+          [
+            1,
+            0,
+            11
+          ]
+        ]
+      },
+      {
+        "id": "P1-2",
+        "transfers": [
+          [
+            3,
+            4,
+            800
+          ],
+          [
+            3,
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "P1-3",
+        "transfers": [
+          [
+            5,
+            6,
+            600
+          ],
+          [
+            5,
+            0,
+            7
+          ]
+        ]
+      }
+    ],
+    "P2": [
+      {
+        "id": "P2-1",
+        "transfers": [
+          [
+            1,
+            7,
+            1200
+          ],
+          [
+            1,
+            0,
+            21
+          ]
+        ]
+      },
+      {
+        "id": "P2-2",
+        "transfers": [
+          [
+            2,
+            8,
+            900
+          ],
+          [
+            2,
+            0,
+            16
+          ]
+        ]
+      },
+      {
+        "id": "P2-3",
+        "transfers": [
+          [
+            3,
+            9,
+            1500
+          ],
+          [
+            3,
+            0,
+            25
+          ]
+        ]
+      },
+      {
+        "id": "P2-4",
+        "transfers": [
+          [
+            4,
+            10,
+            700
+          ],
+          [
+            4,
+            0,
+            12
+          ]
+        ]
+      }
+    ],
+    "P3": [
+      {
+        "id": "P3-1",
+        "transfers": [
+          [
+            1,
+            11,
+            2000
+          ],
+          [
+            1,
+            0,
+            31
+          ]
+        ]
+      },
+      {
+        "id": "P3-2",
+        "transfers": [
+          [
+            2,
+            12,
+            1800
+          ],
+          [
+            2,
+            0,
+            29
+          ]
+        ]
+      },
+      {
+        "id": "P3-3",
+        "transfers": [
+          [
+            3,
+            13,
+            1600
+          ],
+          [
+            3,
+            0,
+            27
+          ]
+        ]
+      }
+    ],
+    "P4": [
+      {
+        "id": "P4-1",
+        "transfers": [
+          [
+            1,
+            14,
+            500
+          ],
+          [
+            1,
+            0,
+            5
+          ]
+        ]
+      },
+      {
+        "id": "P4-2",
+        "transfers": [
+          [
+            2,
+            15,
+            400
+          ],
+          [
+            2,
+            0,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  "winner": "P3",
+  "ranking": [
+    "P3",
+    "P2",
+    "P1",
+    "P4"
+  ],
+  "score_metric": "balance of fee account 0 after real SQLite transactions",
+  "warm": {
+    "machine_id": "mch_fd5d62470d45120ccdbd",
+    "address": "10.64.0.3",
+    "boot_ms": 1700.71,
+    "total_ms": 9776.1,
+    "health": {
+      "ok": true,
+      "service": "mitosis-agent",
+      "pid": 1,
+      "hostname": "whatif-warm",
+      "warm_seconds": 0.035,
+      "uptime_seconds": 0.213,
+      "now": 1798123993.334,
+      "boot_nonce": "4db158c59dc0c0bb",
+      "memory_marker": "b81bd41cecb6e810",
+      "sqlite_version": "3.46.1",
+      "accounts": 1024,
+      "total_balance": 102909712,
+      "balance_0": 100000,
+      "db_pages": 5,
+      "gen_ms": 0.0,
+      "boot_epoch": 1798123993.2,
+      "warm_key_on_disk": false
+    }
+  },
+  "branches": {
+    "P1": {
+      "plan": "P1",
+      "ready_ms": 3557.04,
+      "run_ms": 1540.48,
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "P1-1",
+            "touched": [
+              0,
+              1,
+              2
+            ],
+            "changes": {
+              "0": [
+                100000,
+                100011
+              ],
+              "1": [
+                100037,
+                99026
+              ],
+              "2": [
+                100074,
+                101074
+              ]
+            }
+          },
+          {
+            "id": "P1-2",
+            "touched": [
+              0,
+              3,
+              4
+            ],
+            "changes": {
+              "0": [
+                100011,
+                100020
+              ],
+              "3": [
+                100111,
+                99302
+              ],
+              "4": [
+                100148,
+                100948
+              ]
+            }
+          },
+          {
+            "id": "P1-3",
+            "touched": [
+              0,
+              5,
+              6
+            ],
+            "changes": {
+              "0": [
+                100020,
+                100027
+              ],
+              "5": [
+                100185,
+                99578
+              ],
+              "6": [
+                100222,
+                100822
+              ]
+            }
+          }
+        ],
+        "digest": "f60173872a37fdf4319f85906e2c615bb78d0d03413fee56208abf1ed9241b0f",
+        "total": 102909712,
+        "accounts": 1024,
+        "score": 100027,
+        "sqlite_version": "3.46.1"
+      },
+      "point": "pnt_b74f4002b038c60e1c39",
+      "point_capture_ms": null,
+      "marker": "b81bd41cecb6e810",
+      "boot_nonce": "4db158c59dc0c0bb",
+      "marker_ok": true,
+      "oracle_ok": true,
+      "txns_ok": true
+    },
+    "P2": {
+      "plan": "P2",
+      "ready_ms": 3711.45,
+      "run_ms": 1285.58,
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "P2-1",
+            "touched": [
+              0,
+              1,
+              7
+            ],
+            "changes": {
+              "0": [
+                100000,
+                100021
+              ],
+              "1": [
+                100037,
+                98816
+              ],
+              "7": [
+                100259,
+                101459
+              ]
+            }
+          },
+          {
+            "id": "P2-2",
+            "touched": [
+              0,
+              2,
+              8
+            ],
+            "changes": {
+              "0": [
+                100021,
+                100037
+              ],
+              "2": [
+                100074,
+                99158
+              ],
+              "8": [
+                100296,
+                101196
+              ]
+            }
+          },
+          {
+            "id": "P2-3",
+            "touched": [
+              0,
+              3,
+              9
+            ],
+            "changes": {
+              "0": [
+                100037,
+                100062
+              ],
+              "3": [
+                100111,
+                98586
+              ],
+              "9": [
+                100333,
+                101833
+              ]
+            }
+          },
+          {
+            "id": "P2-4",
+            "touched": [
+              0,
+              4,
+              10
+            ],
+            "changes": {
+              "0": [
+                100062,
+                100074
+              ],
+              "4": [
+                100148,
+                99436
+              ],
+              "10": [
+                100370,
+                101070
+              ]
+            }
+          }
+        ],
+        "digest": "b7509c52cd5c7c826efc85f96ab6f998fd49d49fc0e5c3239d3ff1533ab59b0c",
+        "total": 102909712,
+        "accounts": 1024,
+        "score": 100074,
+        "sqlite_version": "3.46.1"
+      },
+      "point": "pnt_7e88b172eb9ffb7a4e6d",
+      "point_capture_ms": null,
+      "marker": "b81bd41cecb6e810",
+      "boot_nonce": "4db158c59dc0c0bb",
+      "marker_ok": true,
+      "oracle_ok": true,
+      "txns_ok": true
+    },
+    "P3": {
+      "plan": "P3",
+      "ready_ms": 3884.75,
+      "run_ms": 1258.5,
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "P3-1",
+            "touched": [
+              0,
+              1,
+              11
+            ],
+            "changes": {
+              "0": [
+                100000,
+                100031
+              ],
+              "1": [
+                100037,
+                98006
+              ],
+              "11": [
+                100407,
+                102407
+              ]
+            }
+          },
+          {
+            "id": "P3-2",
+            "touched": [
+              0,
+              2,
+              12
+            ],
+            "changes": {
+              "0": [
+                100031,
+                100060
+              ],
+              "2": [
+                100074,
+                98245
+              ],
+              "12": [
+                100444,
+                102244
+              ]
+            }
+          },
+          {
+            "id": "P3-3",
+            "touched": [
+              0,
+              3,
+              13
+            ],
+            "changes": {
+              "0": [
+                100060,
+                100087
+              ],
+              "3": [
+                100111,
+                98484
+              ],
+              "13": [
+                100481,
+                102081
+              ]
+            }
+          }
+        ],
+        "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06",
+        "total": 102909712,
+        "accounts": 1024,
+        "score": 100087,
+        "sqlite_version": "3.46.1"
+      },
+      "point": "pnt_84f162fc494d797cb1c4",
+      "point_capture_ms": null,
+      "marker": "b81bd41cecb6e810",
+      "boot_nonce": "4db158c59dc0c0bb",
+      "marker_ok": true,
+      "oracle_ok": true,
+      "txns_ok": true
+    },
+    "P4": {
+      "plan": "P4",
+      "ready_ms": 3878.58,
+      "run_ms": 1332.42,
+      "value": {
+        "op": "apply",
+        "txns": [
+          {
+            "id": "P4-1",
+            "touched": [
+              0,
+              1,
+              14
+            ],
+            "changes": {
+              "0": [
+                100000,
+                100005
+              ],
+              "1": [
+                100037,
+                99532
+              ],
+              "14": [
+                100518,
+                101018
+              ]
+            }
+          },
+          {
+            "id": "P4-2",
+            "touched": [
+              0,
+              2,
+              15
+            ],
+            "changes": {
+              "0": [
+                100005,
+                100009
+              ],
+              "2": [
+                100074,
+                99670
+              ],
+              "15": [
+                100555,
+                100955
+              ]
+            }
+          }
+        ],
+        "digest": "cf352b71fbe4a3fd98094be61ac5b1b1e141a3ce52724c371a4349508b3ddb8a",
+        "total": 102909712,
+        "accounts": 1024,
+        "score": 100009,
+        "sqlite_version": "3.46.1"
+      },
+      "point": "pnt_71653f6d6ac5c85c7086",
+      "point_capture_ms": null,
+      "marker": "b81bd41cecb6e810",
+      "boot_nonce": "4db158c59dc0c0bb",
+      "marker_ok": true,
+      "oracle_ok": true,
+      "txns_ok": true
+    }
+  },
+  "branches_wall_ms": 5670.34,
+  "winner_point": "pnt_84f162fc494d797cb1c4",
+  "winner_score": 100087,
+  "probe": {
+    "point": "pnt_84f162fc494d797cb1c4",
+    "ready_ms": 1578.81,
+    "state": {
+      "op": "state",
+      "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06",
+      "total": 102909712,
+      "accounts": 1024,
+      "score": 100087,
+      "sqlite_version": "3.46.1"
+    },
+    "digest_ok": true,
+    "total_ok": true,
+    "score_ok": true,
+    "marker_ok": true
+  },
+  "ledger": {
+    "head": 1,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "node": {
+          "sqlite": {
+            "point_id": "pnt_0c36beae5eaa63230d3f",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          }
+        },
+        "total": 102909712,
+        "protocol": "whatif-sqlite"
+      },
+      "1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "node": {
+          "sqlite": {
+            "point_id": "pnt_84f162fc494d797cb1c4",
+            "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06"
+          }
+        },
+        "total": 102909712,
+        "protocol": "whatif-sqlite",
+        "selected_plan": "P3",
+        "candidates": [
+          "P3",
+          "P2",
+          "P1",
+          "P4"
+        ]
+      }
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "teardown": {
+    "machines": 2,
+    "ports": 0,
+    "points": 5,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "elapsed_ms": 18530.2
+}

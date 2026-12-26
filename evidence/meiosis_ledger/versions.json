@@ -1,0 +1,80 @@
+{
+  "head": 3,
+  "versions": {
+    "0": {
+      "version": 0,
+      "parents": [],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_d58dce886e8198346734",
+          "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+        },
+        "b": {
+          "point_id": "pnt_4c93cda2587d1efd7ae9",
+          "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "bootstrap",
+      "committed_unix": 1798086795.5583518
+    },
+    "1": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_130e9842147ecf89ca2f",
+          "digest": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004"
+        },
+        "b": {
+          "point_id": "pnt_0f0c6138afffb91b2bee",
+          "digest": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798086804.8778527
+    },
+    "2": {
+      "version": 2,
+      "parents": [
+        0
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_1c9a62f70ef98d2f878b",
+          "digest": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727"
+        },
+        "b": {
+          "point_id": "pnt_b68d513f03625fa11ec2",
+          "digest": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798086813.9337387
+    },
+    "3": {
+      "version": 3,
+      "parents": [
+        1,
+        2
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_c5cca4d7f66f1257a1ad",
+          "digest": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917"
+        },
+        "b": {
+          "point_id": "pnt_d5479b9525030f8aec86",
+          "digest": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798086824.6426756
+    }
+  }
+}

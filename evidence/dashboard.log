@@ -1,0 +1,6 @@
+[mitosis] starting controller
+[mitosis] loaded 4 prior runs from evidence
+[mitosis] pre-clean: {"machines": 1, "ports": 0, "points": 17, "networks": 1, "disks": 0, "errors": []}
+[mitosis] warm ready: {"name": "mitosis-demo-warm-3bdf11", "machine_id": "mch_9063a43f7e3148114980", "network_id": "net_4094b4323e868862f042", "address": "10.64.0.2", "health": {"ok": true, "service": "mitosis-agent", "pid": 1, "hostname": "mitosis-demo-warm-3bdf11", "warm_seconds": 7.741, "uptime_seconds": 7.787, "now": 1798073736.46, "boot_nonce": "59aacdbf3f8b277e", "memory_marker": "908f944587094076", "data_bytes": 134217728, "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef", "gen_ms": 7654.5, "boot_epoch": 1798073736.336, "warm_key_on_disk": false}, "boot_ms": 9079.27, "total_ms": 24715.67}
+[mitosis] oracle data ready in 333.3 ms
+[mitosis] dashboard on http://0.0.0.0:4747

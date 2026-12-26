@@ -1,0 +1,2182 @@
+{
+  "kind": "sentinel_demo",
+  "version": 20,
+  "started_unix": 1798228822.230821,
+  "state": {
+    "engine": "in-memory SQLite settlement service with a state file on disk and a counter in RAM",
+    "accounts": 1024,
+    "transfers_per_request": 1500,
+    "initial_total": 102909712,
+    "floor": 50000,
+    "trace": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "kinds": {
+      "1": "transfer",
+      "2": "transfer",
+      "3": "transfer",
+      "4": "transfer",
+      "5": "transfer",
+      "6": "bomb",
+      "7": "transfer",
+      "8": "transfer",
+      "9": "transfer",
+      "10": "transfer",
+      "11": "mint",
+      "12": "transfer",
+      "13": "transfer",
+      "14": "transfer",
+      "15": "transfer",
+      "16": "transfer",
+      "17": "transfer",
+      "18": "transfer",
+      "19": "latent",
+      "20": "transfer",
+      "21": "bomb",
+      "22": "transfer",
+      "23": "transfer",
+      "24": "transfer",
+      "25": "transfer",
+      "26": "transfer",
+      "27": "mint",
+      "28": "transfer",
+      "29": "transfer",
+      "30": "transfer",
+      "31": "transfer",
+      "32": "transfer",
+      "33": "bomb",
+      "34": "transfer",
+      "35": "transfer",
+      "36": "transfer",
+      "37": "transfer",
+      "38": "transfer",
+      "39": "transfer",
+      "40": "transfer"
+    },
+    "guard_checks": [
+      "the future answers",
+      "PRAGMA integrity_check = ok",
+      "file, memory and database agree",
+      "money is conserved",
+      "exactly one request was processed"
+    ],
+    "audit_rule_added_later": "no account below 50000 at close of day"
+  },
+  "guard": {
+    "warm": {
+      "machine_id": "mch_409f3a8555588fd3b8c0",
+      "address": "10.64.0.3",
+      "boot_ms": 1492.52,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "sentinel-primary",
+        "warm_seconds": 0.038,
+        "uptime_seconds": 0.214,
+        "now": 1798228831.537,
+        "boot_nonce": "b036ef86062c330f",
+        "memory_marker": "d7355a34ea7a8166",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "processed": 0,
+        "stores_consistent": true,
+        "gen_ms": 38.2,
+        "boot_epoch": 1798228831.403,
+        "warm_key_on_disk": false
+      }
+    },
+    "steps": [
+      {
+        "step": 0,
+        "req": 1,
+        "kind": "transfer",
+        "commit": 0,
+        "point": "pnt_8955c10dcc8ac9a6627f",
+        "ready_ms": 1645.35,
+        "inherited": true,
+        "future_ms": 184.86,
+        "future": {
+          "digest": "1e1a01698d7a324fa47566b9b52f9646db84f55dcc6d44683cdf69fcbc03a0a0",
+          "total": 102909712,
+          "min_balance": 99934,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 1
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "reality": {
+          "digest": "1e1a01698d7a324fa47566b9b52f9646db84f55dcc6d44683cdf69fcbc03a0a0",
+          "total": 102909712,
+          "min_balance": 99934,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 1
+        },
+        "digest_ok": true,
+        "guard_ms": 2085.5
+      },
+      {
+        "step": 1,
+        "req": 2,
+        "kind": "transfer",
+        "commit": 1,
+        "point": "pnt_4841aac5e8e262c3cf10",
+        "ready_ms": 1607.7,
+        "inherited": true,
+        "future_ms": 136.56,
+        "future": {
+          "digest": "aa405463422ecb055b745fdadec56d17e28bab81aaab30fd8bba46fa848f2bc2",
+          "total": 102909712,
+          "min_balance": 99904,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 2
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 129.48
+        },
+        "reality": {
+          "digest": "aa405463422ecb055b745fdadec56d17e28bab81aaab30fd8bba46fa848f2bc2",
+          "total": 102909712,
+          "min_balance": 99904,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 2
+        },
+        "digest_ok": true,
+        "guard_ms": 1990.63
+      },
+      {
+        "step": 2,
+        "req": 3,
+        "kind": "transfer",
+        "commit": 2,
+        "point": "pnt_d03c6360451253839135",
+        "ready_ms": 1598.56,
+        "inherited": true,
+        "future_ms": 114.79,
+        "future": {
+          "digest": "02d6527f05bd0e5f39a9207a72ed69716e64e7aa1aa4342f2db7a6be81fefe03",
+          "total": 102909712,
+          "min_balance": 99853,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 3
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 132.75
+        },
+        "reality": {
+          "digest": "02d6527f05bd0e5f39a9207a72ed69716e64e7aa1aa4342f2db7a6be81fefe03",
+          "total": 102909712,
+          "min_balance": 99853,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 3
+        },
+        "digest_ok": true,
+        "guard_ms": 1968.92
+      },
+      {
+        "step": 3,
+        "req": 4,
+        "kind": "transfer",
+        "commit": 3,
+        "point": "pnt_ae7cbebd0547648a9395",
+        "ready_ms": 1627.73,
+        "inherited": true,
+        "future_ms": 112.24,
+        "future": {
+          "digest": "205ea7e050c1d00d13f63cf178aa6714493db9f96c0ccd8ff06631e2d1825eda",
+          "total": 102909712,
+          "min_balance": 99825,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 4
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 127.43
+        },
+        "reality": {
+          "digest": "205ea7e050c1d00d13f63cf178aa6714493db9f96c0ccd8ff06631e2d1825eda",
+          "total": 102909712,
+          "min_balance": 99825,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 4
+        },
+        "digest_ok": true,
+        "guard_ms": 1989.63
+      },
+      {
+        "step": 4,
+        "req": 5,
+        "kind": "transfer",
+        "commit": 4,
+        "point": "pnt_1a7697a25d0f02b71f39",
+        "ready_ms": 1669.59,
+        "inherited": true,
+        "future_ms": 219.38,
+        "future": {
+          "digest": "d7d8c348a9afbb60a641369b60ecbe521bd9b13a98f9f79f1a66c3322e3378a7",
+          "total": 102909712,
+          "min_balance": 99815,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 5
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 156.86
+        },
+        "reality": {
+          "digest": "d7d8c348a9afbb60a641369b60ecbe521bd9b13a98f9f79f1a66c3322e3378a7",
+          "total": 102909712,
+          "min_balance": 99815,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 5
+        },
+        "digest_ok": true,
+        "guard_ms": 2177.9
+      },
+      {
+        "step": 5,
+        "req": 6,
+        "kind": "bomb",
+        "commit": 5,
+        "point": "pnt_3ef1224e8c3cef1473f4",
+        "ready_ms": 1658.52,
+        "inherited": true,
+        "future_ms": 248.46,
+        "outcome": "discarded",
+        "why": "crashed",
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "future_answers_after": false,
+        "destroyed": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 158.98
+        },
+        "reality": {
+          "digest": "d7d8c348a9afbb60a641369b60ecbe521bd9b13a98f9f79f1a66c3322e3378a7",
+          "total": 102909712,
+          "min_balance": 99815,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 5
+        },
+        "digest_ok": true,
+        "guard_ms": 2616.24,
+        "reality_untouched": true
+      },
+      {
+        "step": 6,
+        "req": 7,
+        "kind": "transfer",
+        "commit": 5,
+        "point": "pnt_3ef1224e8c3cef1473f4",
+        "ready_ms": 1690.82,
+        "inherited": true,
+        "future_ms": 120.36,
+        "future": {
+          "digest": "7995153836852a767348fed474df2acfbe894d53fa34b601ae201be028e6a648",
+          "total": 102909712,
+          "min_balance": 99792,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 6
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 148.98
+        },
+        "reality": {
+          "digest": "7995153836852a767348fed474df2acfbe894d53fa34b601ae201be028e6a648",
+          "total": 102909712,
+          "min_balance": 99792,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 6
+        },
+        "digest_ok": true,
+        "guard_ms": 1995.25
+      },
+      {
+        "step": 7,
+        "req": 8,
+        "kind": "transfer",
+        "commit": 6,
+        "point": "pnt_d5f5c7d76200ed912689",
+        "ready_ms": 1661.74,
+        "inherited": true,
+        "future_ms": 118.68,
+        "future": {
+          "digest": "af6801d437b54a7cf8a6afd069460099bbd62f850d6e26b453537725906efe38",
+          "total": 102909712,
+          "min_balance": 99788,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 7
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 120.9
+        },
+        "reality": {
+          "digest": "af6801d437b54a7cf8a6afd069460099bbd62f850d6e26b453537725906efe38",
+          "total": 102909712,
+          "min_balance": 99788,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 7
+        },
+        "digest_ok": true,
+        "guard_ms": 2025.09
+      },
+      {
+        "step": 8,
+        "req": 9,
+        "kind": "transfer",
+        "commit": 7,
+        "point": "pnt_d3aaae18c6da378689be",
+        "ready_ms": 1700.95,
+        "inherited": true,
+        "future_ms": 138.56,
+        "future": {
+          "digest": "5b4fd647fff0c29e61279f9d552b88796d238b32757125ff41c1e921aa06ef54",
+          "total": 102909712,
+          "min_balance": 99811,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 8
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 177.33
+        },
+        "reality": {
+          "digest": "5b4fd647fff0c29e61279f9d552b88796d238b32757125ff41c1e921aa06ef54",
+          "total": 102909712,
+          "min_balance": 99811,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 8
+        },
+        "digest_ok": true,
+        "guard_ms": 2157.96
+      },
+      {
+        "step": 9,
+        "req": 10,
+        "kind": "transfer",
+        "commit": 8,
+        "point": "pnt_caafa68413e3a4de7591",
+        "ready_ms": 1622.1,
+        "inherited": true,
+        "future_ms": 122.09,
+        "future": {
+          "digest": "c4e082e121e3c029e9872d581ba6b345deb29f9aa4d3da5c1bf53a837cf1f49b",
+          "total": 102909712,
+          "min_balance": 99717,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 9
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 135.19
+        },
+        "reality": {
+          "digest": "c4e082e121e3c029e9872d581ba6b345deb29f9aa4d3da5c1bf53a837cf1f49b",
+          "total": 102909712,
+          "min_balance": 99717,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 9
+        },
+        "digest_ok": true,
+        "guard_ms": 2045.66
+      },
+      {
+        "step": 10,
+        "req": 11,
+        "kind": "mint",
+        "commit": 9,
+        "point": "pnt_5d5080e7937e32eb3747",
+        "ready_ms": 1663.99,
+        "inherited": true,
+        "future_ms": 112.8,
+        "future": {
+          "digest": "7804f64e7bfe08db00e3f20726092b3afe559e72416d9d19a0116d26b5226e10",
+          "total": 102934712,
+          "min_balance": 99640,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 10
+        },
+        "outcome": "discarded",
+        "why": "corrupt",
+        "verdict": {
+          "healthy": false,
+          "reasons": [
+            "money not conserved: total 102934712 != 102909712"
+          ]
+        },
+        "destroyed": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 131.24
+        },
+        "reality": {
+          "digest": "c4e082e121e3c029e9872d581ba6b345deb29f9aa4d3da5c1bf53a837cf1f49b",
+          "total": 102909712,
+          "min_balance": 99717,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 9
+        },
+        "digest_ok": true,
+        "guard_ms": 2405.52,
+        "reality_untouched": true
+      },
+      {
+        "step": 11,
+        "req": 12,
+        "kind": "transfer",
+        "commit": 9,
+        "point": "pnt_5d5080e7937e32eb3747",
+        "ready_ms": 1645.92,
+        "inherited": true,
+        "future_ms": 149.99,
+        "future": {
+          "digest": "08f62985f825bbf7ec78fc1344aef4816119c943d310816ba41e7744b361e7c1",
+          "total": 102909712,
+          "min_balance": 99718,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 10
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 132.58
+        },
+        "reality": {
+          "digest": "08f62985f825bbf7ec78fc1344aef4816119c943d310816ba41e7744b361e7c1",
+          "total": 102909712,
+          "min_balance": 99718,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 10
+        },
+        "digest_ok": true,
+        "guard_ms": 1965.16
+      },
+      {
+        "step": 12,
+        "req": 13,
+        "kind": "transfer",
+        "commit": 10,
+        "point": "pnt_43104aa9e66b088c0d57",
+        "ready_ms": 1651.46,
+        "inherited": true,
+        "future_ms": 125.05,
+        "future": {
+          "digest": "0fa8f822be78694e88bc65f7c1acec7bb580d8b9a76681dc194a0b8bba268089",
+          "total": 102909712,
+          "min_balance": 99698,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 11
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 139.29
+        },
+        "reality": {
+          "digest": "0fa8f822be78694e88bc65f7c1acec7bb580d8b9a76681dc194a0b8bba268089",
+          "total": 102909712,
+          "min_balance": 99698,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 11
+        },
+        "digest_ok": true,
+        "guard_ms": 2059.09
+      },
+      {
+        "step": 13,
+        "req": 14,
+        "kind": "transfer",
+        "commit": 11,
+        "point": "pnt_ff05f3f48bc37866b204",
+        "ready_ms": 1523.16,
+        "inherited": true,
+        "future_ms": 119.6,
+        "future": {
+          "digest": "c6ba620770ceb3e5c0a1ebeb0bdde3cfabac632fdae96872bd19e1272cd05605",
+          "total": 102909712,
+          "min_balance": 99667,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 12
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 152.91
+        },
+        "reality": {
+          "digest": "c6ba620770ceb3e5c0a1ebeb0bdde3cfabac632fdae96872bd19e1272cd05605",
+          "total": 102909712,
+          "min_balance": 99667,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 12
+        },
+        "digest_ok": true,
+        "guard_ms": 1959.79
+      },
+      {
+        "step": 14,
+        "req": 15,
+        "kind": "transfer",
+        "commit": 12,
+        "point": "pnt_0aa40988ba4db95504bd",
+        "ready_ms": 1515.04,
+        "inherited": true,
+        "future_ms": 110.15,
+        "future": {
+          "digest": "bce6d44e356c7d08a58df44ddf9ade8a0b79c5e4134e624c14ae8ac492cb841b",
+          "total": 102909712,
+          "min_balance": 99671,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 13
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 140.84
+        },
+        "reality": {
+          "digest": "bce6d44e356c7d08a58df44ddf9ade8a0b79c5e4134e624c14ae8ac492cb841b",
+          "total": 102909712,
+          "min_balance": 99671,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 13
+        },
+        "digest_ok": true,
+        "guard_ms": 1915.8
+      },
+      {
+        "step": 15,
+        "req": 16,
+        "kind": "transfer",
+        "commit": 13,
+        "point": "pnt_6b77c057a23cc1036a4f",
+        "ready_ms": 1645.3,
+        "inherited": true,
+        "future_ms": 109.57,
+        "future": {
+          "digest": "86fd06cabd2076ea992a89384a0d064bbf63d3da3c4219227fd56d3fa0ae5b98",
+          "total": 102909712,
+          "min_balance": 99650,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 14
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 127.54
+        },
+        "reality": {
+          "digest": "86fd06cabd2076ea992a89384a0d064bbf63d3da3c4219227fd56d3fa0ae5b98",
+          "total": 102909712,
+          "min_balance": 99650,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 14
+        },
+        "digest_ok": true,
+        "guard_ms": 2035.98
+      },
+      {
+        "step": 16,
+        "req": 17,
+        "kind": "transfer",
+        "commit": 14,
+        "point": "pnt_63dbc438297179ca7037",
+        "ready_ms": 1601.44,
+        "inherited": true,
+        "future_ms": 113.64,
+        "future": {
+          "digest": "78078d7b2e5d0d1827097e3ede0ef21924325fc8de7a063e8e4152dc1058404d",
+          "total": 102909712,
+          "min_balance": 99612,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 15
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 125.44
+        },
+        "reality": {
+          "digest": "78078d7b2e5d0d1827097e3ede0ef21924325fc8de7a063e8e4152dc1058404d",
+          "total": 102909712,
+          "min_balance": 99612,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 15
+        },
+        "digest_ok": true,
+        "guard_ms": 2000.19
+      },
+      {
+        "step": 17,
+        "req": 18,
+        "kind": "transfer",
+        "commit": 15,
+        "point": "pnt_9269b9db7ec417fe9a83",
+        "ready_ms": 1845.03,
+        "inherited": true,
+        "future_ms": 109.0,
+        "future": {
+          "digest": "2f3a6fed5820a2183c02a436f3f289366082217b819c9b952bc8dab6450475cd",
+          "total": 102909712,
+          "min_balance": 99625,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 16
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 141.5
+        },
+        "reality": {
+          "digest": "2f3a6fed5820a2183c02a436f3f289366082217b819c9b952bc8dab6450475cd",
+          "total": 102909712,
+          "min_balance": 99625,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 16
+        },
+        "digest_ok": true,
+        "guard_ms": 2269.54
+      },
+      {
+        "step": 18,
+        "req": 19,
+        "kind": "latent",
+        "commit": 16,
+        "point": "pnt_2d25384ae6ef7e15b800",
+        "ready_ms": 1614.43,
+        "inherited": true,
+        "future_ms": 87.49,
+        "future": {
+          "digest": "4d8e2b08db087e28b4adf3ca7c87490ba825e5924f573ebae1d77fe778cf7800",
+          "total": 102909712,
+          "min_balance": 40441,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 17
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 133.62
+        },
+        "reality": {
+          "digest": "4d8e2b08db087e28b4adf3ca7c87490ba825e5924f573ebae1d77fe778cf7800",
+          "total": 102909712,
+          "min_balance": 40441,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 17
+        },
+        "digest_ok": true,
+        "guard_ms": 2014.98
+      },
+      {
+        "step": 19,
+        "req": 20,
+        "kind": "transfer",
+        "commit": 17,
+        "point": "pnt_4fa7b4b0375062622d27",
+        "ready_ms": 1630.22,
+        "inherited": true,
+        "future_ms": 138.67,
+        "future": {
+          "digest": "4c7ef23ea2c8b76bf3b2cb28990d67655b9bec5cf2c582a96e9712d7be8d532e",
+          "total": 102909712,
+          "min_balance": 40522,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 18
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 145.94
+        },
+        "reality": {
+          "digest": "4c7ef23ea2c8b76bf3b2cb28990d67655b9bec5cf2c582a96e9712d7be8d532e",
+          "total": 102909712,
+          "min_balance": 40522,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 18
+        },
+        "digest_ok": true,
+        "guard_ms": 2074.95
+      },
+      {
+        "step": 20,
+        "req": 21,
+        "kind": "bomb",
+        "commit": 18,
+        "point": "pnt_86840d18cb31f14f52f7",
+        "ready_ms": 1772.18,
+        "inherited": true,
+        "future_ms": 212.88,
+        "outcome": "discarded",
+        "why": "crashed",
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "future_answers_after": false,
+        "destroyed": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 158.72
+        },
+        "reality": {
+          "digest": "4c7ef23ea2c8b76bf3b2cb28990d67655b9bec5cf2c582a96e9712d7be8d532e",
+          "total": 102909712,
+          "min_balance": 40522,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 18
+        },
+        "digest_ok": true,
+        "guard_ms": 2733.03,
+        "reality_untouched": true
+      },
+      {
+        "step": 21,
+        "req": 22,
+        "kind": "transfer",
+        "commit": 18,
+        "point": "pnt_86840d18cb31f14f52f7",
+        "ready_ms": 1602.84,
+        "inherited": true,
+        "future_ms": 103.75,
+        "future": {
+          "digest": "4676f35337e9d9f86d113c56143c4b0ff68f5cee01be7237d8a7b3a09e66634b",
+          "total": 102909712,
+          "min_balance": 40515,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 19
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 144.91
+        },
+        "reality": {
+          "digest": "4676f35337e9d9f86d113c56143c4b0ff68f5cee01be7237d8a7b3a09e66634b",
+          "total": 102909712,
+          "min_balance": 40515,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 19
+        },
+        "digest_ok": true,
+        "guard_ms": 1907.13
+      },
+      {
+        "step": 22,
+        "req": 23,
+        "kind": "transfer",
+        "commit": 19,
+        "point": "pnt_39dc8100cba35e935c19",
+        "ready_ms": 1622.31,
+        "inherited": true,
+        "future_ms": 115.26,
+        "future": {
+          "digest": "a05e9a16282a091d8338eaf31862b89e42e1abf32909b5c7cb18059c81c7bc52",
+          "total": 102909712,
+          "min_balance": 40524,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 20
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 139.75
+        },
+        "reality": {
+          "digest": "a05e9a16282a091d8338eaf31862b89e42e1abf32909b5c7cb18059c81c7bc52",
+          "total": 102909712,
+          "min_balance": 40524,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 20
+        },
+        "digest_ok": true,
+        "guard_ms": 2054.65
+      },
+      {
+        "step": 23,
+        "req": 24,
+        "kind": "transfer",
+        "commit": 20,
+        "point": "pnt_56db2da28700e94427a5",
+        "ready_ms": 1695.99,
+        "inherited": true,
+        "future_ms": 155.42,
+        "future": {
+          "digest": "a8447e07dd72f672ac803e1ae9966173f5d5f2cb38508c932a32b43fc89dbad8",
+          "total": 102909712,
+          "min_balance": 40556,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 21
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 152.43
+        },
+        "reality": {
+          "digest": "a8447e07dd72f672ac803e1ae9966173f5d5f2cb38508c932a32b43fc89dbad8",
+          "total": 102909712,
+          "min_balance": 40556,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 21
+        },
+        "digest_ok": true,
+        "guard_ms": 2165.56
+      },
+      {
+        "step": 24,
+        "req": 25,
+        "kind": "transfer",
+        "commit": 21,
+        "point": "pnt_9d14ab08fe41582750c2",
+        "ready_ms": 1597.01,
+        "inherited": true,
+        "future_ms": 124.26,
+        "future": {
+          "digest": "133a6314f080f03bdaae5ab8b3ac46def1beeefa5039e3cdb4aaf09ed871de27",
+          "total": 102909712,
+          "min_balance": 40574,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 22
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 140.07
+        },
+        "reality": {
+          "digest": "133a6314f080f03bdaae5ab8b3ac46def1beeefa5039e3cdb4aaf09ed871de27",
+          "total": 102909712,
+          "min_balance": 40574,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 22
+        },
+        "digest_ok": true,
+        "guard_ms": 2079.28
+      },
+      {
+        "step": 25,
+        "req": 26,
+        "kind": "transfer",
+        "commit": 22,
+        "point": "pnt_10654223c65ea9e029a4",
+        "ready_ms": 1477.28,
+        "inherited": true,
+        "future_ms": 101.68,
+        "future": {
+          "digest": "fb863789bea1d1586514f8da7f77880a4c2b9e4d4a01dc9be249e82c92e30c38",
+          "total": 102909712,
+          "min_balance": 40605,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 23
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 157.43
+        },
+        "reality": {
+          "digest": "fb863789bea1d1586514f8da7f77880a4c2b9e4d4a01dc9be249e82c92e30c38",
+          "total": 102909712,
+          "min_balance": 40605,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 23
+        },
+        "digest_ok": true,
+        "guard_ms": 1914.02
+      },
+      {
+        "step": 26,
+        "req": 27,
+        "kind": "mint",
+        "commit": 23,
+        "point": "pnt_60764cc666994ea13367",
+        "ready_ms": 1524.31,
+        "inherited": true,
+        "future_ms": 94.75,
+        "future": {
+          "digest": "d9fa307f240fad64f4122cfc7e2e47dfcc30bac8c5b6fc1720715393f2e9bbcc",
+          "total": 102934712,
+          "min_balance": 40592,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 24
+        },
+        "outcome": "discarded",
+        "why": "corrupt",
+        "verdict": {
+          "healthy": false,
+          "reasons": [
+            "money not conserved: total 102934712 != 102909712"
+          ]
+        },
+        "destroyed": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 145.26
+        },
+        "reality": {
+          "digest": "fb863789bea1d1586514f8da7f77880a4c2b9e4d4a01dc9be249e82c92e30c38",
+          "total": 102909712,
+          "min_balance": 40605,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 23
+        },
+        "digest_ok": true,
+        "guard_ms": 2245.04,
+        "reality_untouched": true
+      },
+      {
+        "step": 27,
+        "req": 28,
+        "kind": "transfer",
+        "commit": 23,
+        "point": "pnt_60764cc666994ea13367",
+        "ready_ms": 1557.51,
+        "inherited": true,
+        "future_ms": 119.62,
+        "future": {
+          "digest": "99f05e810f9092b949873ef798bab4493202e42798e6a653a5bc59a02047847d",
+          "total": 102909712,
+          "min_balance": 40592,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 24
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 143.11
+        },
+        "reality": {
+          "digest": "99f05e810f9092b949873ef798bab4493202e42798e6a653a5bc59a02047847d",
+          "total": 102909712,
+          "min_balance": 40592,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 24
+        },
+        "digest_ok": true,
+        "guard_ms": 1891.69
+      },
+      {
+        "step": 28,
+        "req": 29,
+        "kind": "transfer",
+        "commit": 24,
+        "point": "pnt_28515620c0f0a72c4176",
+        "ready_ms": 1595.83,
+        "inherited": true,
+        "future_ms": 129.88,
+        "future": {
+          "digest": "df0a6c87ebbd3b079474806fbf0df89c1bd73ff8ea281d700b39ed8b976e7da0",
+          "total": 102909712,
+          "min_balance": 40579,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 25
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 155.63
+        },
+        "reality": {
+          "digest": "df0a6c87ebbd3b079474806fbf0df89c1bd73ff8ea281d700b39ed8b976e7da0",
+          "total": 102909712,
+          "min_balance": 40579,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 25
+        },
+        "digest_ok": true,
+        "guard_ms": 2069.42
+      },
+      {
+        "step": 29,
+        "req": 30,
+        "kind": "transfer",
+        "commit": 25,
+        "point": "pnt_3410ac0b0038926edcf3",
+        "ready_ms": 1608.81,
+        "inherited": true,
+        "future_ms": 131.85,
+        "future": {
+          "digest": "24302d2c730e303ccc751094c344b82f89768b46e80fbcdd706dc71a5b9c4215",
+          "total": 102909712,
+          "min_balance": 40633,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 26
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 150.25
+        },
+        "reality": {
+          "digest": "24302d2c730e303ccc751094c344b82f89768b46e80fbcdd706dc71a5b9c4215",
+          "total": 102909712,
+          "min_balance": 40633,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 26
+        },
+        "digest_ok": true,
+        "guard_ms": 2077.5
+      },
+      {
+        "step": 30,
+        "req": 31,
+        "kind": "transfer",
+        "commit": 26,
+        "point": "pnt_c872672c318ec3d7833a",
+        "ready_ms": 1510.23,
+        "inherited": true,
+        "future_ms": 104.05,
+        "future": {
+          "digest": "7edfd63530822d4515740780e18f66f8620a673a94f109c8eca3026020bc1a06",
+          "total": 102909712,
+          "min_balance": 40656,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 27
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 146.66
+        },
+        "reality": {
+          "digest": "7edfd63530822d4515740780e18f66f8620a673a94f109c8eca3026020bc1a06",
+          "total": 102909712,
+          "min_balance": 40656,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 27
+        },
+        "digest_ok": true,
+        "guard_ms": 1974.63
+      },
+      {
+        "step": 31,
+        "req": 32,
+        "kind": "transfer",
+        "commit": 27,
+        "point": "pnt_0e635c00a1ddee0e78b8",
+        "ready_ms": 1610.21,
+        "inherited": true,
+        "future_ms": 118.98,
+        "future": {
+          "digest": "8d24dee3072976596bad7a13287c2241a18caf44ca1d39fad657193db6efcdd9",
+          "total": 102909712,
+          "min_balance": 40643,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 28
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 126.43
+        },
+        "reality": {
+          "digest": "8d24dee3072976596bad7a13287c2241a18caf44ca1d39fad657193db6efcdd9",
+          "total": 102909712,
+          "min_balance": 40643,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 28
+        },
+        "digest_ok": true,
+        "guard_ms": 2043.31
+      },
+      {
+        "step": 32,
+        "req": 33,
+        "kind": "bomb",
+        "commit": 28,
+        "point": "pnt_4c73d553e41eee832503",
+        "ready_ms": 1510.41,
+        "inherited": true,
+        "future_ms": 182.06,
+        "outcome": "discarded",
+        "why": "crashed",
+        "error": "RemoteDisconnected: Remote end closed connection without response",
+        "future_answers_after": false,
+        "destroyed": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 184.41
+        },
+        "reality": {
+          "digest": "8d24dee3072976596bad7a13287c2241a18caf44ca1d39fad657193db6efcdd9",
+          "total": 102909712,
+          "min_balance": 40643,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 28
+        },
+        "digest_ok": true,
+        "guard_ms": 2404.87,
+        "reality_untouched": true
+      },
+      {
+        "step": 33,
+        "req": 34,
+        "kind": "transfer",
+        "commit": 28,
+        "point": "pnt_4c73d553e41eee832503",
+        "ready_ms": 1514.88,
+        "inherited": true,
+        "future_ms": 105.62,
+        "future": {
+          "digest": "4fdd33de225e2923ee009550abbe9394ad3e5ecddab74c6eb45f8d0621468c11",
+          "total": 102909712,
+          "min_balance": 40566,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 29
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 148.35
+        },
+        "reality": {
+          "digest": "4fdd33de225e2923ee009550abbe9394ad3e5ecddab74c6eb45f8d0621468c11",
+          "total": 102909712,
+          "min_balance": 40566,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 29
+        },
+        "digest_ok": true,
+        "guard_ms": 1840.34
+      },
+      {
+        "step": 34,
+        "req": 35,
+        "kind": "transfer",
+        "commit": 29,
+        "point": "pnt_b3393826545941d5ad80",
+        "ready_ms": 1578.03,
+        "inherited": true,
+        "future_ms": 112.98,
+        "future": {
+          "digest": "450135782ec82cfe5475854173753df10bb196358714c1cd3772cf59de50b9ca",
+          "total": 102909712,
+          "min_balance": 40525,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 30
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 166.12
+        },
+        "reality": {
+          "digest": "450135782ec82cfe5475854173753df10bb196358714c1cd3772cf59de50b9ca",
+          "total": 102909712,
+          "min_balance": 40525,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 30
+        },
+        "digest_ok": true,
+        "guard_ms": 2050.86
+      },
+      {
+        "step": 35,
+        "req": 36,
+        "kind": "transfer",
+        "commit": 30,
+        "point": "pnt_1d0981e08fedb30ac1f0",
+        "ready_ms": 1628.24,
+        "inherited": true,
+        "future_ms": 106.66,
+        "future": {
+          "digest": "20b9b3bdced49bd7f6a5df9844be8e86d38ef02c4e47afeac10a915a42bfa73b",
+          "total": 102909712,
+          "min_balance": 40566,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 31
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 153.84
+        },
+        "reality": {
+          "digest": "20b9b3bdced49bd7f6a5df9844be8e86d38ef02c4e47afeac10a915a42bfa73b",
+          "total": 102909712,
+          "min_balance": 40566,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 31
+        },
+        "digest_ok": true,
+        "guard_ms": 2115.26
+      },
+      {
+        "step": 36,
+        "req": 37,
+        "kind": "transfer",
+        "commit": 31,
+        "point": "pnt_8af010dee2396282b64c",
+        "ready_ms": 1602.94,
+        "inherited": true,
+        "future_ms": 109.95,
+        "future": {
+          "digest": "c8cd4f10baf763158a7f9355e11d07fd11ddc0d13b9a41f23117effe41443b55",
+          "total": 102909712,
+          "min_balance": 40599,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 32
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 149.37
+        },
+        "reality": {
+          "digest": "c8cd4f10baf763158a7f9355e11d07fd11ddc0d13b9a41f23117effe41443b55",
+          "total": 102909712,
+          "min_balance": 40599,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 32
+        },
+        "digest_ok": true,
+        "guard_ms": 2117.08
+      },
+      {
+        "step": 37,
+        "req": 38,
+        "kind": "transfer",
+        "commit": 32,
+        "point": "pnt_cdb9a6c8436f0f4e58d3",
+        "ready_ms": 1654.12,
+        "inherited": true,
+        "future_ms": 125.08,
+        "future": {
+          "digest": "469c6ee6ae672e4a47b6ff627fc30d0cdf892555cfe8b4b8448e5a306962014b",
+          "total": 102909712,
+          "min_balance": 40613,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 33
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 144.58
+        },
+        "reality": {
+          "digest": "469c6ee6ae672e4a47b6ff627fc30d0cdf892555cfe8b4b8448e5a306962014b",
+          "total": 102909712,
+          "min_balance": 40613,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 33
+        },
+        "digest_ok": true,
+        "guard_ms": 2164.23
+      },
+      {
+        "step": 38,
+        "req": 39,
+        "kind": "transfer",
+        "commit": 33,
+        "point": "pnt_db5d4ad7c9a9ee3631a2",
+        "ready_ms": 1549.88,
+        "inherited": true,
+        "future_ms": 130.94,
+        "future": {
+          "digest": "181de40a1a71e41cb8afb9cb8db43718718ad0f95d41a669b4447139f2933aef",
+          "total": 102909712,
+          "min_balance": 40600,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 34
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 138.89
+        },
+        "reality": {
+          "digest": "181de40a1a71e41cb8afb9cb8db43718718ad0f95d41a669b4447139f2933aef",
+          "total": 102909712,
+          "min_balance": 40600,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 34
+        },
+        "digest_ok": true,
+        "guard_ms": 2038.64
+      },
+      {
+        "step": 39,
+        "req": 40,
+        "kind": "transfer",
+        "commit": 34,
+        "point": "pnt_6852f6c31a24eb86e3fa",
+        "ready_ms": 1554.21,
+        "inherited": true,
+        "future_ms": 100.3,
+        "future": {
+          "digest": "9cd3667dac99f62ec7c7064896944be189ae242205ea7b1585a4f2838095f136",
+          "total": 102909712,
+          "min_balance": 40650,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 35
+        },
+        "outcome": "promoted",
+        "verdict": {
+          "healthy": true,
+          "reasons": []
+        },
+        "superseded": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 143.68
+        },
+        "reality": {
+          "digest": "9cd3667dac99f62ec7c7064896944be189ae242205ea7b1585a4f2838095f136",
+          "total": 102909712,
+          "min_balance": 40650,
+          "stores_consistent": true,
+          "integrity": "ok",
+          "processed": 35
+        },
+        "digest_ok": true,
+        "guard_ms": 2072.77
+      }
+    ],
+    "commits": [
+      {
+        "after": 0,
+        "point": "pnt_8955c10dcc8ac9a6627f",
+        "capture_ms": 228.55,
+        "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+      },
+      {
+        "after": 1,
+        "point": "pnt_4841aac5e8e262c3cf10",
+        "capture_ms": 95.35,
+        "digest": "1e1a01698d7a324fa47566b9b52f9646db84f55dcc6d44683cdf69fcbc03a0a0"
+      },
+      {
+        "after": 2,
+        "point": "pnt_d03c6360451253839135",
+        "capture_ms": 92.96,
+        "digest": "aa405463422ecb055b745fdadec56d17e28bab81aaab30fd8bba46fa848f2bc2"
+      },
+      {
+        "after": 3,
+        "point": "pnt_ae7cbebd0547648a9395",
+        "capture_ms": 97.67,
+        "digest": "02d6527f05bd0e5f39a9207a72ed69716e64e7aa1aa4342f2db7a6be81fefe03"
+      },
+      {
+        "after": 4,
+        "point": "pnt_1a7697a25d0f02b71f39",
+        "capture_ms": 101.57,
+        "digest": "205ea7e050c1d00d13f63cf178aa6714493db9f96c0ccd8ff06631e2d1825eda"
+      },
+      {
+        "after": 5,
+        "point": "pnt_3ef1224e8c3cef1473f4",
+        "capture_ms": 116.6,
+        "digest": "d7d8c348a9afbb60a641369b60ecbe521bd9b13a98f9f79f1a66c3322e3378a7"
+      },
+      {
+        "after": 6,
+        "point": "pnt_d5f5c7d76200ed912689",
+        "capture_ms": 92.75,
+        "digest": "7995153836852a767348fed474df2acfbe894d53fa34b601ae201be028e6a648"
+      },
+      {
+        "after": 7,
+        "point": "pnt_d3aaae18c6da378689be",
+        "capture_ms": 83.45,
+        "digest": "af6801d437b54a7cf8a6afd069460099bbd62f850d6e26b453537725906efe38"
+      },
+      {
+        "after": 8,
+        "point": "pnt_caafa68413e3a4de7591",
+        "capture_ms": 110.48,
+        "digest": "5b4fd647fff0c29e61279f9d552b88796d238b32757125ff41c1e921aa06ef54"
+      },
+      {
+        "after": 9,
+        "point": "pnt_5d5080e7937e32eb3747",
+        "capture_ms": 99.13,
+        "digest": "c4e082e121e3c029e9872d581ba6b345deb29f9aa4d3da5c1bf53a837cf1f49b"
+      },
+      {
+        "after": 10,
+        "point": "pnt_43104aa9e66b088c0d57",
+        "capture_ms": 103.74,
+        "digest": "08f62985f825bbf7ec78fc1344aef4816119c943d310816ba41e7744b361e7c1"
+      },
+      {
+        "after": 11,
+        "point": "pnt_ff05f3f48bc37866b204",
+        "capture_ms": 108.0,
+        "digest": "0fa8f822be78694e88bc65f7c1acec7bb580d8b9a76681dc194a0b8bba268089"
+      },
+      {
+        "after": 12,
+        "point": "pnt_0aa40988ba4db95504bd",
+        "capture_ms": 99.73,
+        "digest": "c6ba620770ceb3e5c0a1ebeb0bdde3cfabac632fdae96872bd19e1272cd05605"
+      },
+      {
+        "after": 13,
+        "point": "pnt_6b77c057a23cc1036a4f",
+        "capture_ms": 106.17,
+        "digest": "bce6d44e356c7d08a58df44ddf9ade8a0b79c5e4134e624c14ae8ac492cb841b"
+      },
+      {
+        "after": 14,
+        "point": "pnt_63dbc438297179ca7037",
+        "capture_ms": 96.44,
+        "digest": "86fd06cabd2076ea992a89384a0d064bbf63d3da3c4219227fd56d3fa0ae5b98"
+      },
+      {
+        "after": 15,
+        "point": "pnt_9269b9db7ec417fe9a83",
+        "capture_ms": 120.77,
+        "digest": "78078d7b2e5d0d1827097e3ede0ef21924325fc8de7a063e8e4152dc1058404d"
+      },
+      {
+        "after": 16,
+        "point": "pnt_2d25384ae6ef7e15b800",
+        "capture_ms": 125.34,
+        "digest": "2f3a6fed5820a2183c02a436f3f289366082217b819c9b952bc8dab6450475cd"
+      },
+      {
+        "after": 17,
+        "point": "pnt_4fa7b4b0375062622d27",
+        "capture_ms": 108.86,
+        "digest": "4d8e2b08db087e28b4adf3ca7c87490ba825e5924f573ebae1d77fe778cf7800"
+      },
+      {
+        "after": 18,
+        "point": "pnt_86840d18cb31f14f52f7",
+        "capture_ms": 121.58,
+        "digest": "4c7ef23ea2c8b76bf3b2cb28990d67655b9bec5cf2c582a96e9712d7be8d532e"
+      },
+      {
+        "after": 19,
+        "point": "pnt_39dc8100cba35e935c19",
+        "capture_ms": 118.03,
+        "digest": "4676f35337e9d9f86d113c56143c4b0ff68f5cee01be7237d8a7b3a09e66634b"
+      },
+      {
+        "after": 20,
+        "point": "pnt_56db2da28700e94427a5",
+        "capture_ms": 93.53,
+        "digest": "a05e9a16282a091d8338eaf31862b89e42e1abf32909b5c7cb18059c81c7bc52"
+      },
+      {
+        "after": 21,
+        "point": "pnt_9d14ab08fe41582750c2",
+        "capture_ms": 120.21,
+        "digest": "a8447e07dd72f672ac803e1ae9966173f5d5f2cb38508c932a32b43fc89dbad8"
+      },
+      {
+        "after": 22,
+        "point": "pnt_10654223c65ea9e029a4",
+        "capture_ms": 98.18,
+        "digest": "133a6314f080f03bdaae5ab8b3ac46def1beeefa5039e3cdb4aaf09ed871de27"
+      },
+      {
+        "after": 23,
+        "point": "pnt_60764cc666994ea13367",
+        "capture_ms": 120.34,
+        "digest": "fb863789bea1d1586514f8da7f77880a4c2b9e4d4a01dc9be249e82c92e30c38"
+      },
+      {
+        "after": 24,
+        "point": "pnt_28515620c0f0a72c4176",
+        "capture_ms": 118.82,
+        "digest": "99f05e810f9092b949873ef798bab4493202e42798e6a653a5bc59a02047847d"
+      },
+      {
+        "after": 25,
+        "point": "pnt_3410ac0b0038926edcf3",
+        "capture_ms": 120.07,
+        "digest": "df0a6c87ebbd3b079474806fbf0df89c1bd73ff8ea281d700b39ed8b976e7da0"
+      },
+      {
+        "after": 26,
+        "point": "pnt_c872672c318ec3d7833a",
+        "capture_ms": 135.81,
+        "digest": "24302d2c730e303ccc751094c344b82f89768b46e80fbcdd706dc71a5b9c4215"
+      },
+      {
+        "after": 27,
+        "point": "pnt_0e635c00a1ddee0e78b8",
+        "capture_ms": 111.84,
+        "digest": "7edfd63530822d4515740780e18f66f8620a673a94f109c8eca3026020bc1a06"
+      },
+      {
+        "after": 28,
+        "point": "pnt_4c73d553e41eee832503",
+        "capture_ms": 108.69,
+        "digest": "8d24dee3072976596bad7a13287c2241a18caf44ca1d39fad657193db6efcdd9"
+      },
+      {
+        "after": 29,
+        "point": "pnt_b3393826545941d5ad80",
+        "capture_ms": 124.43,
+        "digest": "4fdd33de225e2923ee009550abbe9394ad3e5ecddab74c6eb45f8d0621468c11"
+      },
+      {
+        "after": 30,
+        "point": "pnt_1d0981e08fedb30ac1f0",
+        "capture_ms": 139.46,
+        "digest": "450135782ec82cfe5475854173753df10bb196358714c1cd3772cf59de50b9ca"
+      },
+      {
+        "after": 31,
+        "point": "pnt_8af010dee2396282b64c",
+        "capture_ms": 174.28,
+        "digest": "20b9b3bdced49bd7f6a5df9844be8e86d38ef02c4e47afeac10a915a42bfa73b"
+      },
+      {
+        "after": 32,
+        "point": "pnt_cdb9a6c8436f0f4e58d3",
+        "capture_ms": 157.99,
+        "digest": "c8cd4f10baf763158a7f9355e11d07fd11ddc0d13b9a41f23117effe41443b55"
+      },
+      {
+        "after": 33,
+        "point": "pnt_db5d4ad7c9a9ee3631a2",
+        "capture_ms": 139.88,
+        "digest": "469c6ee6ae672e4a47b6ff627fc30d0cdf892555cfe8b4b8448e5a306962014b"
+      },
+      {
+        "after": 34,
+        "point": "pnt_6852f6c31a24eb86e3fa",
+        "capture_ms": 188.18,
+        "digest": "181de40a1a71e41cb8afb9cb8db43718718ad0f95d41a669b4447139f2933aef"
+      },
+      {
+        "after": 35,
+        "point": "pnt_60ca2355a7cc96d91af6",
+        "capture_ms": 159.24,
+        "digest": "9cd3667dac99f62ec7c7064896944be189ae242205ea7b1585a4f2838095f136"
+      }
+    ],
+    "promoted": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "final_primary": "universe 39",
+    "summary": {
+      "requests": 40,
+      "promoted": 35,
+      "discarded_crashed": 3,
+      "discarded_corrupt": 2,
+      "commits": 36,
+      "guard_ms": {
+        "n": 40,
+        "median": 2052.76,
+        "min": 1840.34,
+        "max": 2733.03
+      },
+      "future_ms": {
+        "n": 40,
+        "median": 119.29,
+        "min": 87.49,
+        "max": 248.46
+      },
+      "ready_ms": {
+        "n": 40,
+        "median": 1612.32,
+        "min": 1477.28,
+        "max": 1845.03
+      },
+      "reality_equals_oracle": true,
+      "discards_left_reality_untouched": true,
+      "elapsed_ms": 93345.4
+    }
+  },
+  "audit": {
+    "commit": 35,
+    "point": "pnt_60ca2355a7cc96d91af6",
+    "probe_ms": 1755.47,
+    "ready_ms": 1566.52,
+    "ms": 38.53,
+    "cleanup": {
+      "phase_before": "running",
+      "errors": [],
+      "ms": 150.2
+    },
+    "digest": "9cd3667dac99f62ec7c7064896944be189ae242205ea7b1585a4f2838095f136",
+    "total": 102909712,
+    "min_balance": 40650,
+    "stores_consistent": true,
+    "integrity": "ok",
+    "processed": 35,
+    "passed": false,
+    "reasons": [
+      "account below the solvency floor: 40650 < 50000"
+    ]
+  },
+  "bisect": {
+    "probes": [
+      {
+        "lo": 0,
+        "hi": 35,
+        "mid": 17,
+        "bad": true
+      },
+      {
+        "lo": 0,
+        "hi": 17,
+        "mid": 8,
+        "bad": false
+      },
+      {
+        "lo": 9,
+        "hi": 17,
+        "mid": 13,
+        "bad": false
+      },
+      {
+        "lo": 14,
+        "hi": 17,
+        "mid": 15,
+        "bad": false
+      },
+      {
+        "lo": 16,
+        "hi": 17,
+        "mid": 16,
+        "bad": false
+      }
+    ],
+    "first_bad": 17,
+    "probes_detail": [
+      {
+        "commit": 17,
+        "ready_ms": 1554.99,
+        "ms": 35.69,
+        "cleanup": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 147.52
+        },
+        "min_balance": 40441,
+        "digest": "4d8e2b08db087e28b4adf3ca7c87490ba825e5924f573ebae1d77fe778cf7800",
+        "oracle_ok": true
+      },
+      {
+        "commit": 8,
+        "ready_ms": 1037.49,
+        "ms": 40.2,
+        "cleanup": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 160.96
+        },
+        "min_balance": 99811,
+        "digest": "5b4fd647fff0c29e61279f9d552b88796d238b32757125ff41c1e921aa06ef54",
+        "oracle_ok": true
+      },
+      {
+        "commit": 13,
+        "ready_ms": 1556.85,
+        "ms": 37.95,
+        "cleanup": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 159.5
+        },
+        "min_balance": 99671,
+        "digest": "bce6d44e356c7d08a58df44ddf9ade8a0b79c5e4134e624c14ae8ac492cb841b",
+        "oracle_ok": true
+      },
+      {
+        "commit": 15,
+        "ready_ms": 1670.47,
+        "ms": 39.48,
+        "cleanup": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 151.27
+        },
+        "min_balance": 99612,
+        "digest": "78078d7b2e5d0d1827097e3ede0ef21924325fc8de7a063e8e4152dc1058404d",
+        "oracle_ok": true
+      },
+      {
+        "commit": 16,
+        "ready_ms": 1125.51,
+        "ms": 38.59,
+        "cleanup": {
+          "phase_before": "running",
+          "errors": [],
+          "ms": 143.94
+        },
+        "min_balance": 99625,
+        "digest": "2f3a6fed5820a2183c02a436f3f289366082217b819c9b952bc8dab6450475cd",
+        "oracle_ok": true
+      }
+    ],
+    "culprit": 19,
+    "kind": "latent",
+    "commits": 36,
+    "linear_scan_would_need_up_to": 34,
+    "probe_ms": 8036.68
+  },
+  "blame": {
+    "culprit": 19,
+    "from_commit": 16,
+    "to_commit": 17,
+    "rows_changed": 4,
+    "rows": [
+      {
+        "account": 314,
+        "before": 100441,
+        "after": 40441,
+        "delta": -60000
+      },
+      {
+        "account": 777,
+        "before": 100743,
+        "after": 160743,
+        "delta": 60000
+      },
+      {
+        "account": 120,
+        "before": 100445,
+        "after": 100145,
+        "delta": -300
+      },
+      {
+        "account": 121,
+        "before": 100260,
+        "after": 100560,
+        "delta": 300
+      }
+    ],
+    "largest": {
+      "account": 314,
+      "before": 100441,
+      "after": 40441,
+      "delta": -60000
+    },
+    "probe_ms": 3152.17,
+    "matches_oracle": true
+  },
+  "heal": {
+    "from_commit": 16,
+    "skipped": 19,
+    "replayed": [
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "ready_ms": 973.16,
+    "state": {
+      "digest": "4f9303cb91e01376368a185db67fbb7b4c2f3242c0346210bed3b08ab54b188d",
+      "total": 102909712,
+      "min_balance": 99443,
+      "stores_consistent": true,
+      "integrity": "ok",
+      "processed": 34
+    },
+    "point": "pnt_f81b2008915023119be6",
+    "heal_ms": 1647.85,
+    "passes_audit": true,
+    "equals_oracle": true
+  },
+  "control": {
+    "warm": {
+      "machine_id": "mch_e07adde023d0f32180aa",
+      "address": "10.64.0.5",
+      "boot_ms": 1189.95
+    },
+    "as_deployed": {
+      "request": 6,
+      "kind": "bomb",
+      "requests_survived": 5,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "phase_after": "running",
+      "state_after": false
+    },
+    "if_crashes_were_patched_out": {
+      "digest": "f3eb5eafeee9801610b4db96851fb36de9954d28863f76955350e9fff2c5b3d0",
+      "total": 102959712,
+      "min_balance": 40672,
+      "stores_consistent": true,
+      "integrity": "ok",
+      "processed": 37,
+      "requests_applied": 37,
+      "minted": 50000,
+      "guard_verdict": {
+        "healthy": false,
+        "reasons": [
+          "money not conserved: total 102959712 != 102909712"
+        ]
+      },
+      "audit": {
+        "passed": false,
+        "reasons": [
+          "account below the solvency floor: 40672 < 50000"
+        ]
+      },
+      "equals_oracle": true
+    },
+    "probe_ms": 12477.28,
+    "cleanup": {
+      "phase_before": "running",
+      "errors": [],
+      "ms": 149.71
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "teardown": {
+    "machines": 4,
+    "ports": 0,
+    "points": 38,
+    "networks": 4,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "elapsed_ms": 121807.58
+}

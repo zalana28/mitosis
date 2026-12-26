@@ -1,0 +1,38 @@
+{
+  "head": 1,
+  "versions": {
+    "0": {
+      "version": 0,
+      "parents": [],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_0c36beae5eaa63230d3f",
+          "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+        }
+      },
+      "total": 102909712,
+      "protocol": "whatif-sqlite"
+    },
+    "1": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_84f162fc494d797cb1c4",
+          "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06"
+        }
+      },
+      "total": 102909712,
+      "protocol": "whatif-sqlite",
+      "selected_plan": "P3",
+      "candidates": [
+        "P3",
+        "P2",
+        "P1",
+        "P4"
+      ]
+    }
+  }
+}

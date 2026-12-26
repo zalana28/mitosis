@@ -1,0 +1,128 @@
+{
+  "ok": true,
+  "problems": [],
+  "conflicts": [
+    {
+      "txn": "tx-2",
+      "reasons": [
+        {
+          "node": "a",
+          "cells": [
+            1
+          ],
+          "kind": "write-write"
+        },
+        {
+          "node": "a",
+          "cells": [
+            1
+          ],
+          "kind": "read-write"
+        }
+      ]
+    },
+    {
+      "txn": "tx-4",
+      "reasons": [
+        {
+          "node": "b",
+          "cells": [
+            2
+          ],
+          "kind": "write-write"
+        },
+        {
+          "node": "b",
+          "cells": [
+            2
+          ],
+          "kind": "read-write"
+        }
+      ]
+    }
+  ],
+  "final_balances": {
+    "a": {
+      "1": {
+        "balance": 99237,
+        "expected": 99237,
+        "ok": true,
+        "hash_ok": true
+      },
+      "4": {
+        "balance": 99448,
+        "expected": 99448,
+        "ok": true,
+        "hash_ok": true
+      },
+      "6": {
+        "balance": 100022,
+        "expected": 100022,
+        "ok": true,
+        "hash_ok": true
+      }
+    },
+    "b": {
+      "2": {
+        "balance": 100774,
+        "expected": 100774,
+        "ok": true,
+        "hash_ok": true
+      },
+      "3": {
+        "balance": 100411,
+        "expected": 100411,
+        "ok": true,
+        "hash_ok": true
+      },
+      "5": {
+        "balance": 100885,
+        "expected": 100885,
+        "ok": true,
+        "hash_ok": true
+      }
+    }
+  },
+  "invariant": {
+    "initial_total": 205819424,
+    "final_total": 205819424,
+    "conserved": true
+  },
+  "probe_v3": {
+    "a": {
+      "digest": "6d2638433e040f74738c6ffa3b7ef4776faac810a0ee2fc294697eea700c4da8",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    },
+    "b": {
+      "digest": "fd7e9e6f67dc61551849a99ab2cfcb22f3747af49c2ba501df5caa03af9b0f79",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    }
+  },
+  "points": {
+    "v3": {
+      "a": "pnt_7301237d11676c4f503f",
+      "b": "pnt_1d1044de1f088193ce86"
+    }
+  },
+  "bytes": {
+    "cluster_state_bytes": 8388608,
+    "apply_response_b64_bytes": 65568,
+    "commit_patch_b64_bytes": 43712,
+    "total_b64_bytes": 109280,
+    "ratio": 0.01303
+  },
+  "elapsed_ms": 58709.47,
+  "teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}

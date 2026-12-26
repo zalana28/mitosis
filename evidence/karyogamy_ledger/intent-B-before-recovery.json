@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "base_version": 1,
+  "parents": [
+    1
+  ],
+  "expected": {
+    "a": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c",
+    "b": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+  },
+  "patches": {
+    "a": [
+      7
+    ],
+    "b": [
+      8
+    ]
+  },
+  "staged": {
+    "a": {
+      "point_id": "pnt_e23550d044ef2c152497",
+      "digest": "f5964e8203d3aaa6d2b54e8ef0497af7516d65529338ba624f8bc7db323b5e8c"
+    },
+    "b": {
+      "point_id": "pnt_989057c8bb1eb715f04a",
+      "digest": "9ae43543269bacd6609fcd25532639cd7b9d390e99dcee74a49337694f911503"
+    }
+  },
+  "status": "prepared",
+  "failpoint": "after_prepared",
+  "started_unix": 1798075986.4542632
+}

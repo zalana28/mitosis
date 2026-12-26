@@ -1,0 +1,22 @@
+{
+  "kind": "rfc3161_timestamp",
+  "tsa_url": "http://timestamp.digicert.com",
+  "manifest": "evidence/MANIFEST.sha256",
+  "query": "evidence/MANIFEST.tsq",
+  "response": "evidence/MANIFEST.tsr",
+  "manifest_files": 87,
+  "manifest_sha256": "03e26524198c209cd3d64c16403895dad5b5e954d97fe7cc55672c58b119f748",
+  "query_sha256": "c4c79931678ac36b000d86eebbf619a4a1b8adc0e24c68002b27b382ac2103e4",
+  "response_bytes": 6007,
+  "response_sha256": "9d897414a1d0638232944d4c379f5db294da09457d9501fbd0260167047446ff",
+  "ca_bundle": "/etc/ssl/certs/ca-certificates.crt",
+  "verified_locally": true,
+  "tsa_reply": {
+    "status": "Granted.",
+    "serial": "0x6100489C34A8E6DB03B9886848F6B8FC",
+    "gen_time": "Dec 25 20:38:44 2026 GMT",
+    "policy": "2.16.840.1.114412.7.1",
+    "hash_algorithm": "sha256"
+  },
+  "note": "RFC 3161 response attests that the manifest digest existed at gen_time; it does not attest to the truth of operator observations."
+}

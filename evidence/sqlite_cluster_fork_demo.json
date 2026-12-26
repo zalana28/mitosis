@@ -1,0 +1,541 @@
+{
+  "kind": "sqlite_cluster_fork_demo",
+  "started_unix": 1798128055.480577,
+  "state": {
+    "engine": "two-node replicated in-memory SQLite clusters",
+    "accounts": 1024,
+    "initial_total": 102909712,
+    "oracle": {
+      "v0": {
+        "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af",
+        "total": 102909712
+      },
+      "T1": {
+        "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+        "total": 102909712,
+        "changes": {
+          "1": [
+            100037,
+            99537
+          ],
+          "2": [
+            100074,
+            100574
+          ],
+          "3": [
+            100111,
+            99811
+          ],
+          "4": [
+            100148,
+            100448
+          ]
+        }
+      },
+      "T2": {
+        "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+        "total": 102909712,
+        "changes": {
+          "5": [
+            100185,
+            99485
+          ],
+          "6": [
+            100222,
+            100922
+          ],
+          "7": [
+            100259,
+            100059
+          ],
+          "8": [
+            100296,
+            100496
+          ]
+        }
+      }
+    },
+    "txns": {
+      "T1": {
+        "id": "T1",
+        "transfers": [
+          [
+            1,
+            2,
+            500
+          ],
+          [
+            3,
+            4,
+            300
+          ]
+        ]
+      },
+      "T2": {
+        "id": "T2",
+        "transfers": [
+          [
+            5,
+            6,
+            700
+          ],
+          [
+            7,
+            8,
+            200
+          ]
+        ]
+      }
+    },
+    "sqlite_version": "3.46.1"
+  },
+  "nodes": {
+    "a": {
+      "machine_id": "mch_2956aa679f6eb0eef92d",
+      "address": "10.64.0.3",
+      "boot_ms": 1833.5,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "clusterfork-a",
+        "warm_seconds": 0.031,
+        "uptime_seconds": 0.257,
+        "now": 1798128066.181,
+        "boot_nonce": "48b02d6c580e467a",
+        "memory_marker": "04aed0c400995f6f",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 5,
+        "pending": null,
+        "gen_ms": 0.0,
+        "boot_epoch": 1798128066.032,
+        "warm_key_on_disk": false
+      }
+    },
+    "b": {
+      "machine_id": "mch_18de6a9b5e1f10547edc",
+      "address": "10.64.0.4",
+      "boot_ms": 3230.83,
+      "health": {
+        "ok": true,
+        "service": "mitosis-agent",
+        "pid": 1,
+        "hostname": "clusterfork-b",
+        "warm_seconds": 0.039,
+        "uptime_seconds": 0.22,
+        "now": 1798128077.627,
+        "boot_nonce": "1327809565c00cf7",
+        "memory_marker": "1379e395649a3ead",
+        "sqlite_version": "3.46.1",
+        "accounts": 1024,
+        "total_balance": 102909712,
+        "db_pages": 5,
+        "pending": null,
+        "gen_ms": 0.0,
+        "boot_epoch": 1798128077.491,
+        "warm_key_on_disk": false
+      }
+    }
+  },
+  "v0_points": {
+    "a": "pnt_76a8b22bab12bbfa51c2",
+    "b": "pnt_0cb618c6ef62bc49a6cd"
+  },
+  "branches": {
+    "T1": {
+      "txn": "T1",
+      "ready_ms": {
+        "a": 1661.3,
+        "b": 1739.05
+      },
+      "prepare_ok": true,
+      "commit_ok": true,
+      "markers_ok": true,
+      "prepare": {
+        "a": {
+          "op": "prepare",
+          "txn": "T1",
+          "txns": [
+            {
+              "id": "T1",
+              "touched": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "changes": {
+                "1": [
+                  100037,
+                  99537
+                ],
+                "2": [
+                  100074,
+                  100574
+                ],
+                "3": [
+                  100111,
+                  99811
+                ],
+                "4": [
+                  100148,
+                  100448
+                ]
+              }
+            }
+          ],
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": true
+        },
+        "b": {
+          "op": "prepare",
+          "txn": "T1",
+          "txns": [
+            {
+              "id": "T1",
+              "touched": [
+                1,
+                2,
+                3,
+                4
+              ],
+              "changes": {
+                "1": [
+                  100037,
+                  99537
+                ],
+                "2": [
+                  100074,
+                  100574
+                ],
+                "3": [
+                  100111,
+                  99811
+                ],
+                "4": [
+                  100148,
+                  100448
+                ]
+              }
+            }
+          ],
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": true
+        }
+      },
+      "commit": {
+        "a": {
+          "op": "commit",
+          "txn": "T1",
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "b": {
+          "op": "commit",
+          "txn": "T1",
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        }
+      },
+      "v1_points": {
+        "a": "pnt_276739d8dae25a77065c",
+        "b": "pnt_717a17b4f5b73a9797f5"
+      }
+    },
+    "T2": {
+      "txn": "T2",
+      "ready_ms": {
+        "a": 1565.5,
+        "b": 1598.13
+      },
+      "prepare_ok": true,
+      "commit_ok": true,
+      "markers_ok": true,
+      "prepare": {
+        "a": {
+          "op": "prepare",
+          "txn": "T2",
+          "txns": [
+            {
+              "id": "T2",
+              "touched": [
+                5,
+                6,
+                7,
+                8
+              ],
+              "changes": {
+                "5": [
+                  100185,
+                  99485
+                ],
+                "6": [
+                  100222,
+                  100922
+                ],
+                "7": [
+                  100259,
+                  100059
+                ],
+                "8": [
+                  100296,
+                  100496
+                ]
+              }
+            }
+          ],
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": true
+        },
+        "b": {
+          "op": "prepare",
+          "txn": "T2",
+          "txns": [
+            {
+              "id": "T2",
+              "touched": [
+                5,
+                6,
+                7,
+                8
+              ],
+              "changes": {
+                "5": [
+                  100185,
+                  99485
+                ],
+                "6": [
+                  100222,
+                  100922
+                ],
+                "7": [
+                  100259,
+                  100059
+                ],
+                "8": [
+                  100296,
+                  100496
+                ]
+              }
+            }
+          ],
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": true
+        }
+      },
+      "commit": {
+        "a": {
+          "op": "commit",
+          "txn": "T2",
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "b": {
+          "op": "commit",
+          "txn": "T2",
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        }
+      },
+      "v1_points": {
+        "a": "pnt_4c302e640480ad23c144",
+        "b": "pnt_f436b74d2dad9a1d6b0f"
+      }
+    }
+  },
+  "probes": {
+    "T1": {
+      "a": {
+        "point": "pnt_276739d8dae25a77065c",
+        "ready_ms": 1043.75,
+        "state": {
+          "op": "state",
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "digest_ok": true,
+        "total_ok": true,
+        "marker_ok": true
+      },
+      "b": {
+        "point": "pnt_717a17b4f5b73a9797f5",
+        "ready_ms": 1586.78,
+        "state": {
+          "op": "state",
+          "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "digest_ok": true,
+        "total_ok": true,
+        "marker_ok": true
+      }
+    },
+    "T2": {
+      "a": {
+        "point": "pnt_4c302e640480ad23c144",
+        "ready_ms": 1145.82,
+        "state": {
+          "op": "state",
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "digest_ok": true,
+        "total_ok": true,
+        "marker_ok": true
+      },
+      "b": {
+        "point": "pnt_f436b74d2dad9a1d6b0f",
+        "ready_ms": 1527.46,
+        "state": {
+          "op": "state",
+          "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b",
+          "total": 102909712,
+          "accounts": 1024,
+          "sqlite_version": "3.46.1",
+          "pending": false
+        },
+        "digest_ok": true,
+        "total_ok": true,
+        "marker_ok": true
+      }
+    }
+  },
+  "ledger": {
+    "base": 0,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_76a8b22bab12bbfa51c2",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          },
+          "b": {
+            "point_id": "pnt_0cb618c6ef62bc49a6cd",
+            "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+          }
+        },
+        "total": 102909712
+      },
+      "branch-T1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "branch": "T1",
+        "txn": {
+          "id": "T1",
+          "transfers": [
+            [
+              1,
+              2,
+              500
+            ],
+            [
+              3,
+              4,
+              300
+            ]
+          ]
+        },
+        "nodes": {
+          "a": {
+            "point_id": "pnt_276739d8dae25a77065c",
+            "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b"
+          },
+          "b": {
+            "point_id": "pnt_717a17b4f5b73a9797f5",
+            "digest": "f386569824731c2e585f8e959174947a8373363e780f9c18883f8b66afbe755b"
+          }
+        },
+        "total": 102909712
+      },
+      "branch-T2": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "branch": "T2",
+        "txn": {
+          "id": "T2",
+          "transfers": [
+            [
+              5,
+              6,
+              700
+            ],
+            [
+              7,
+              8,
+              200
+            ]
+          ]
+        },
+        "nodes": {
+          "a": {
+            "point_id": "pnt_4c302e640480ad23c144",
+            "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b"
+          },
+          "b": {
+            "point_id": "pnt_f436b74d2dad9a1d6b0f",
+            "digest": "e85ac890ccf80103e5901d180182affce7e3bb17a2f1b3111671f548d2b8902b"
+          }
+        },
+        "total": 102909712
+      }
+    }
+  },
+  "ok": true,
+  "problems": [],
+  "teardown": {
+    "machines": 3,
+    "ports": 0,
+    "points": 6,
+    "networks": 3,
+    "disks": 0,
+    "errors": []
+  },
+  "inventory_after": {
+    "machines": 0,
+    "points": 0,
+    "networks": 0,
+    "disks": 0
+  },
+  "elapsed_ms": 42387.48
+}

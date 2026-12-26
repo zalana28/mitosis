@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+
+# video: generated media stays local; the HyperFrames sources are committed
+video/assets/
+video/renders/
+video/.hyperframes/
+video/node_modules/
+video/package-lock.json

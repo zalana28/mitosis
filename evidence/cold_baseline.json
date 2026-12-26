@@ -1,0 +1,56 @@
+{
+  "kind": "cold_baseline",
+  "run_id": "361fe2ab",
+  "workers": 4,
+  "item": 0,
+  "wall_ms": 29751.27,
+  "records": [
+    {
+      "worker": 0,
+      "disk_copy_ms": 25.7,
+      "create_running_ms": 11837.61,
+      "ready_ms": 29285.31,
+      "post_go_ms": 17329.0,
+      "hostname": "mitosis-cold-0",
+      "warm_seconds": 13.987,
+      "run_ms": 14.82,
+      "value": "fe3e3786dc183c29723e06a387ea62ae"
+    },
+    {
+      "worker": 1,
+      "disk_copy_ms": 21.21,
+      "create_running_ms": 11425.13,
+      "ready_ms": 28683.01,
+      "post_go_ms": 16990.14,
+      "hostname": "mitosis-cold-1",
+      "warm_seconds": 13.547,
+      "run_ms": 33.04,
+      "value": "fe3e3786dc183c29723e06a387ea62ae"
+    },
+    {
+      "worker": 2,
+      "disk_copy_ms": 28.02,
+      "create_running_ms": 11600.08,
+      "ready_ms": 28749.23,
+      "post_go_ms": 16580.09,
+      "hostname": "mitosis-cold-2",
+      "warm_seconds": 13.51,
+      "run_ms": 18.27,
+      "value": "fe3e3786dc183c29723e06a387ea62ae"
+    },
+    {
+      "worker": 3,
+      "disk_copy_ms": 26.15,
+      "create_running_ms": 12290.72,
+      "ready_ms": 28950.15,
+      "post_go_ms": 16583.52,
+      "hostname": "mitosis-cold-3",
+      "warm_seconds": 13.523,
+      "run_ms": 18.04,
+      "value": "fe3e3786dc183c29723e06a387ea62ae"
+    }
+  ],
+  "median_ready_ms": 28950.15,
+  "errors": [],
+  "generated_unix": 1798072454.9848058
+}

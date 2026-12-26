@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="MITOSIS — fork one warm Python machine on Virtax Points into parallel realities. No pickle. No reload. No cold start." />
+    <title>MITOSIS · git and speculative futures for running machines</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="MITOSIS home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b9ff66" />
+              <stop offset="0.55" stop-color="#5ad1ff" />
+              <stop offset="1" stop-color="#9b7bff" />
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="20.5" fill="none" stroke="url(#brandGrad)" stroke-width="2" opacity=".55" />
+          <circle cx="15.5" cy="24" r="8.5" fill="none" stroke="url(#brandGrad)" stroke-width="2.6" />
+          <circle cx="32.5" cy="24" r="8.5" fill="none" stroke="url(#brandGrad)" stroke-width="2.6" />
+          <circle cx="15.5" cy="24" r="2.6" fill="#b9ff66" />
+          <circle cx="32.5" cy="24" r="2.6" fill="#5ad1ff" />
+        </svg>
+        <span class="brand-text">
+          <strong>MITOSIS</strong>
+          <small>branch · merge · predict</small>
+        </span>
+      </a>
+      <div class="top-pills">
+        <span class="pill" id="pillVirtax">VIRTAX POINTS</span>
+        <span class="pill pill-phase" id="phasePill"><i class="dot"></i><span id="phaseText">connecting…</span></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> VERSION CONTROL AND SPECULATIVE FUTURES FOR RUNNING MACHINES</div>
+          <h1>Fork a running machine.<br /><span class="grad">Merge its futures. Answer before the question.</span></h1>
+          <p class="lede">
+            A Virtax <b>Point</b> is a commit of a whole running computer. MITOSIS branches it into clones that resume
+            the same process — <b>no pickle, no reload, no cold start</b> — merges two futures of a live database with a
+            true three-way merge, publishes the result through crash-safe 2PC and a Byzantine-tolerant registry, and
+            answers requests before they arrive by living in the predicted future.
+          </p>
+          <div class="hero-facts">
+            <div><span>fork</span> warm clone ready in 1.9 s vs 29 s cold</div>
+            <div><span>merge</span> two futures, value by value, conflicts explicit</div>
+            <div><span>precog</span> served in 8.7 ms vs 982 ms executed</div>
+          </div>
+        </div>
+        <form class="control-card" id="runForm" autocomplete="off">
+          <div class="control-head">
+            <div>
+              <span class="eyebrow">RUN A LIVE FORK MAP</span>
+              <h2>Fork &amp; compute</h2>
+            </div>
+            <span class="badge" id="oracleBadge">oracle —</span>
+          </div>
+          <div class="field">
+            <label>Workers <span class="hint">clones from one Point</span></label>
+            <div class="seg" id="workersSeg" role="group" aria-label="workers"></div>
+          </div>
+          <div class="field">
+            <label>Items <span class="hint">map tasks, split across clones</span></label>
+            <div class="seg" id="itemsSeg" role="group" aria-label="items"></div>
+          </div>
+          <label class="switch-row" for="chaosToggle">
+            <input type="checkbox" id="chaosToggle" />
+            <span class="switch-ui" aria-hidden="true"></span>
+            <span class="switch-text"><b>Inject one clone loss</b><small>kill replica 0 after boot · re-fork it from the same Point</small></span>
+          </label>
+          <button class="btn-primary" id="runBtn" type="submit">
+            <span class="btn-label">Fork &amp; map</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+          <p class="control-note" id="controlNote">Each click captures a fresh Point and allocates real Virtax machines.</p>
+        </form>
+      </section>
+
+      <div class="banner error" id="errorBanner" hidden></div>
+
+      <section class="stats-grid" id="warmStats" aria-label="warm machine"></section>
+
+      <section class="run-view">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">LIVE TOPOLOGY</span>
+            <h2 id="sceneTitle">One warm source → forked realities</h2>
+          </div>
+          <div class="section-meta" id="sceneMeta"></div>
+        </div>
+        <div class="fork-scene" id="forkScene">
+          <svg class="wires" id="wires" aria-hidden="true"></svg>
+          <div class="source-card" id="sourceCard">
+            <div class="skeleton">loading warm source…</div>
+          </div>
+          <div class="workers" id="workers"></div>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="panel lineage-panel">
+        <div class="panel-head lineage-head">
+          <div>
+            <span class="eyebrow">LINEAGE</span>
+            <h3>Fork a descendant — keep the universe alive</h3>
+          </div>
+          <span class="lineage-hint" id="lineageHint">Every replica can birth a child universe from its descendant Point.</span>
+        </div>
+        <div id="lineageBody" class="lineage-body"></div>
+      </section>
+
+      <section class="panel fusion-panel" id="fusion">
+        <div class="panel-head lineage-head">
+          <div>
+            <span class="eyebrow">FUSION EVIDENCE · RECORDED LIVE RUNS</span>
+            <h3>Twenty-two proofs — fork, merge, crash recovery, Byzantine registry, speculative futures, a service that guards and heals itself, evolution</h3>
+          </div>
+          <span class="lineage-hint" id="fusionHint">Twenty-one versions of engines and proofs, each verified offline against oracles.</span>
+        </div>
+        <div class="fusion-tabs" id="fusionTabs" role="tablist"></div>
+        <div id="fusionBody" class="fusion-body"></div>
+      </section>
+
+      <section class="grid2">
+        <div class="panel proof-panel">
+          <div class="panel-head">
+            <span class="eyebrow">PROOF OF INHERITANCE</span>
+            <h3>Not a cold restart</h3>
+          </div>
+          <div id="proofBody" class="proof-body"></div>
+        </div>
+        <div class="panel baseline-panel">
+          <div class="panel-head">
+            <span class="eyebrow">COLD vs WARM</span>
+            <h3>What a Point buys you</h3>
+          </div>
+          <div id="baselineBody" class="baseline-body"></div>
+        </div>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="panel-head">
+          <span class="eyebrow">EVIDENCE LOG</span>
+          <h3>Runs</h3>
+        </div>
+        <div id="historyBody" class="history-body"></div>
+      </section>
+
+      <section class="how">
+        <div class="how-step"><b>01</b><h4>Warm once</h4><p>One machine builds the 128 MiB dataset in RAM and deletes a tiny key file. The dataset never touches disk.</p></div>
+        <div class="how-step"><b>02</b><h4>Capture a Point</h4><p><code>machine.capture</code> freezes memory, CPU and disk for an instant. Nothing is copied; a Point is ready in one RPC.</p></div>
+        <div class="how-step"><b>03</b><h4>Fork N clones</h4><p>Each clone starts from the Point with the same warm process and memory marker, on its own network address.</p></div>
+        <div class="how-step"><b>04</b><h4>Map, verify, leave a Point</h4><p>Clones get slices of the item list, compute from inherited RAM, answer over HTTP, then each leaves its live state as a descendant Point before the clone is destroyed.</p></div>
+      </section>
+    </main>
+
+    <footer>
+      <span>MITOSIS <b>·</b> built from scratch on the Virtax Python SDK</span>
+      <span class="foot-meta" id="footMeta"></span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "head": 2,
+  "versions": {
+    "0": {
+      "version": 0,
+      "parents": [],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_e0b16dedd9a3b94c005e",
+          "digest": "6a1a9f6242f76ed3dac0fe9f00b7ba9f427be10a4b3f2ea763146bcb8efe42af"
+        }
+      },
+      "total": 102909712,
+      "protocol": "whatif-evolution"
+    },
+    "1": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_cab09aa70ad72d8089e5",
+          "digest": "c3a0adaecf5b4453cd4d3a70e8278eecaaa1d711b8602652f266d86f3af3ad06"
+        }
+      },
+      "total": 102909712,
+      "protocol": "whatif-evolution",
+      "generation": 1,
+      "selected_plan": "P3",
+      "candidates": [
+        "P3",
+        "P2",
+        "P1",
+        "P4"
+      ]
+    },
+    "2": {
+      "version": 2,
+      "parents": [
+        1
+      ],
+      "node": {
+        "sqlite": {
+          "point_id": "pnt_23779206943d1812cb50",
+          "digest": "0cf5714c07e89cb4a4eea8a8cb197ccc59b815c3ee5ac23372e520a63a01043f"
+        }
+      },
+      "total": 102909712,
+      "protocol": "whatif-evolution",
+      "generation": 2,
+      "selected_plan": "Q3",
+      "candidates": [
+        "Q3",
+        "Q2",
+        "Q1",
+        "Q4"
+      ]
+    }
+  }
+}

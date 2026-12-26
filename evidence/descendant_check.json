@@ -1,0 +1,25 @@
+{
+  "kind": "descendant_check",
+  "point_id": "pnt_aace1b83aef1c3751a64",
+  "point_name": "mitosis-demo-245a0baa-w3-descendant",
+  "machine_id": "mch_f130188b4afae958e914",
+  "address": "10.64.0.3",
+  "health": {
+    "ok": true,
+    "service": "mitosis-agent",
+    "pid": 1,
+    "hostname": "mitosis-desc-check",
+    "warm_seconds": 6.854,
+    "uptime_seconds": 69.113,
+    "now": 1798073084.708,
+    "boot_nonce": "99c1f0e9ab4064b8",
+    "memory_marker": "69fda591b531dfe6",
+    "data_bytes": 134217728,
+    "data_sha256": "b84c11a760f70ab2867c3ddd976881839a361c8a2825811a46cf72348febaaef",
+    "gen_ms": 6766.0,
+    "boot_epoch": 1798072801.349,
+    "warm_key_on_disk": false
+  },
+  "marker_ok": true,
+  "note": "A descendant Point from a finished clone was forked again; /health answered from inherited memory."
+}

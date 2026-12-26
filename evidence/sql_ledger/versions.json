@@ -1,0 +1,60 @@
+{
+  "head": 2,
+  "versions": {
+    "0": {
+      "version": 0,
+      "parents": [],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_0762b53c037cf95bbfb8",
+          "digest": "780ba073e6ef88a80af3384ad0f152687a34408d50edd0488ba8be98f4fb8af9"
+        },
+        "b": {
+          "point_id": "pnt_4c3730c3720f12a03165",
+          "digest": "780ba073e6ef88a80af3384ad0f152687a34408d50edd0488ba8be98f4fb8af9"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "bootstrap",
+      "committed_unix": 1798089401.4720047
+    },
+    "1": {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_69ae64d507b647f76692",
+          "digest": "1f938dc55dd8b0cdf8c9663e8c678ce4725ad6597a5b6f841571e6d633171a8d"
+        },
+        "b": {
+          "point_id": "pnt_fece519aa517c07436c9",
+          "digest": "b8e08904e8d2f51b03bb1be2919610951cd5e59d26a9bd410d0601fd8d245f1b"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798089416.3202775
+    },
+    "2": {
+      "version": 2,
+      "parents": [
+        1
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_969ba8f931842f3dc7d8",
+          "digest": "413c96bb2c2dff512fb0e36112f1930824eb26cbb80d563b70986ad34006f55f"
+        },
+        "b": {
+          "point_id": "pnt_67952ee3e4dad0f11248",
+          "digest": "5dae561f5c0567dd8234ca962ef00f1309585817b9d4f5e7ecfa36187929f6db"
+        }
+      },
+      "protocol": "karyogamy-2pc",
+      "committed_by": "commit",
+      "committed_unix": 1798089423.5053558
+    }
+  }
+}

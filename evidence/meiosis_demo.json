@@ -1,0 +1,481 @@
+{
+  "kind": "meiosis_demo",
+  "started_unix": 1798086779.1432984,
+  "nodes": [
+    "a",
+    "b"
+  ],
+  "txns": {
+    "tx-a": {
+      "a": [
+        5,
+        6
+      ],
+      "b": [
+        1,
+        2
+      ]
+    },
+    "tx-b": {
+      "a": [
+        6,
+        7
+      ],
+      "b": [
+        3
+      ]
+    }
+  },
+  "state": {
+    "cells_per_node": 2048,
+    "cell_bytes": 4096,
+    "cluster_bytes": 16777216,
+    "oracle_digests": {
+      "v0": {
+        "a": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912",
+        "b": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+      },
+      "v1": {
+        "a": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004",
+        "b": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866"
+      },
+      "v2": {
+        "a": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727",
+        "b": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60"
+      },
+      "v3": {
+        "a": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917",
+        "b": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73"
+      }
+    },
+    "conflict": {
+      "node": "a",
+      "cell": 6,
+      "a": "tx-a",
+      "b": "tx-b",
+      "policy": "prefer right (B)"
+    }
+  },
+  "branches": {
+    "tx-a": {
+      "version": 1,
+      "applied": {
+        "a": {
+          "changed_cells": [
+            5,
+            6
+          ],
+          "ready_ms": 2569.31,
+          "apply_ms": 1152.4,
+          "bytes_sent": 10928
+        },
+        "b": {
+          "changed_cells": [
+            1,
+            2
+          ],
+          "ready_ms": 2373.46,
+          "apply_ms": 1087.94,
+          "bytes_sent": 10928
+        }
+      },
+      "commit": {
+        "outcome": "committed",
+        "stages": {
+          "a": {
+            "point_id": "pnt_130e9842147ecf89ca2f",
+            "applied": 2,
+            "digest_after": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004",
+            "digest_ok": true,
+            "ready_ms": 1847.14,
+            "patch_ms": 71.69,
+            "capture_ms": 92.63,
+            "error": null
+          },
+          "b": {
+            "point_id": "pnt_0f0c6138afffb91b2bee",
+            "applied": 2,
+            "digest_after": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866",
+            "digest_ok": true,
+            "ready_ms": 1786.21,
+            "patch_ms": 68.4,
+            "capture_ms": 96.86,
+            "error": null
+          }
+        }
+      },
+      "points": {
+        "a": "pnt_130e9842147ecf89ca2f",
+        "b": "pnt_0f0c6138afffb91b2bee"
+      },
+      "digests": {
+        "a": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004",
+        "b": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866"
+      }
+    },
+    "tx-b": {
+      "version": 2,
+      "applied": {
+        "a": {
+          "changed_cells": [
+            6,
+            7
+          ],
+          "ready_ms": 2304.38,
+          "apply_ms": 1002.96,
+          "bytes_sent": 10928
+        },
+        "b": {
+          "changed_cells": [
+            3
+          ],
+          "ready_ms": 2257.92,
+          "apply_ms": 1069.57,
+          "bytes_sent": 5464
+        }
+      },
+      "commit": {
+        "outcome": "committed",
+        "stages": {
+          "a": {
+            "point_id": "pnt_1c9a62f70ef98d2f878b",
+            "applied": 2,
+            "digest_after": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727",
+            "digest_ok": true,
+            "ready_ms": 1845.38,
+            "patch_ms": 78.67,
+            "capture_ms": 106.2,
+            "error": null
+          },
+          "b": {
+            "point_id": "pnt_b68d513f03625fa11ec2",
+            "applied": 1,
+            "digest_after": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60",
+            "digest_ok": true,
+            "ready_ms": 1914.85,
+            "patch_ms": 73.14,
+            "capture_ms": 104.79,
+            "error": null
+          }
+        }
+      },
+      "points": {
+        "a": "pnt_1c9a62f70ef98d2f878b",
+        "b": "pnt_b68d513f03625fa11ec2"
+      },
+      "digests": {
+        "a": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727",
+        "b": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60"
+      }
+    }
+  },
+  "merge": {
+    "changed_cells": {
+      "a": [
+        5,
+        6,
+        7
+      ],
+      "b": [
+        1,
+        2,
+        3
+      ]
+    },
+    "decisions": {
+      "a": [
+        {
+          "cell": 5,
+          "choice": "left",
+          "hash": "10f5ee08e1bc63f8a0437d2b6188bb91"
+        },
+        {
+          "cell": 6,
+          "choice": "conflict-prefer-right",
+          "hash": "a90dc4f1bd52d0ba7dbadc640e9398e8"
+        },
+        {
+          "cell": 7,
+          "choice": "right",
+          "hash": "d743789c792d3cd0fa33cfd7a899f18f"
+        }
+      ],
+      "b": [
+        {
+          "cell": 1,
+          "choice": "left",
+          "hash": "0939c95287def9d0e37625ff941e25eb"
+        },
+        {
+          "cell": 2,
+          "choice": "left",
+          "hash": "9c469b7275384b611dd626a50d4ed924"
+        },
+        {
+          "cell": 3,
+          "choice": "right",
+          "hash": "9409582d01496d5fa4078596350ba124"
+        }
+      ]
+    },
+    "conflicts": [
+      {
+        "node": "a",
+        "cell": 6,
+        "a_hash": "170bbd9e2ecd302f099649f16a95abe3",
+        "b_hash": "a90dc4f1bd52d0ba7dbadc640e9398e8",
+        "base_hash": "16746050c2eb67e80f528406bb58d7ac",
+        "resolution": "prefer right (B)"
+      }
+    ],
+    "child_commit": {
+      "outcome": "committed",
+      "parents": [
+        1,
+        2
+      ],
+      "stages": {
+        "a": {
+          "point_id": "pnt_c5cca4d7f66f1257a1ad",
+          "applied": 3,
+          "digest_after": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917",
+          "digest_ok": true,
+          "ready_ms": 1830.66,
+          "patch_ms": 69.36,
+          "capture_ms": 93.05,
+          "error": null
+        },
+        "b": {
+          "point_id": "pnt_d5479b9525030f8aec86",
+          "applied": 3,
+          "digest_after": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73",
+          "digest_ok": true,
+          "ready_ms": 1855.32,
+          "patch_ms": 81.83,
+          "capture_ms": 125.95,
+          "error": null
+        }
+      },
+      "head_after": {
+        "head": 3,
+        "versions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "head_record": {
+          "version": 3,
+          "parents": [
+            1,
+            2
+          ],
+          "nodes": {
+            "a": {
+              "point_id": "pnt_c5cca4d7f66f1257a1ad",
+              "digest": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917"
+            },
+            "b": {
+              "point_id": "pnt_d5479b9525030f8aec86",
+              "digest": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73"
+            }
+          },
+          "protocol": "karyogamy-2pc",
+          "committed_by": "commit",
+          "committed_unix": 1798086824.6426756
+        }
+      }
+    },
+    "reads_wall_ms": {
+      "left": 2662.69,
+      "right": 2929.2
+    }
+  },
+  "versions": [
+    {
+      "version": 1,
+      "parents": [
+        0
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_130e9842147ecf89ca2f",
+          "digest": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004"
+        },
+        "b": {
+          "point_id": "pnt_0f0c6138afffb91b2bee",
+          "digest": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866"
+        }
+      },
+      "committed_by": "commit"
+    },
+    {
+      "version": 2,
+      "parents": [
+        0
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_1c9a62f70ef98d2f878b",
+          "digest": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727"
+        },
+        "b": {
+          "point_id": "pnt_b68d513f03625fa11ec2",
+          "digest": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60"
+        }
+      },
+      "committed_by": "commit"
+    },
+    {
+      "version": 3,
+      "parents": [
+        1,
+        2
+      ],
+      "nodes": {
+        "a": {
+          "point_id": "pnt_c5cca4d7f66f1257a1ad",
+          "digest": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917"
+        },
+        "b": {
+          "point_id": "pnt_d5479b9525030f8aec86",
+          "digest": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73"
+        }
+      },
+      "committed_by": "commit"
+    }
+  ],
+  "warm": {
+    "a": {
+      "name": "meiosis-a-warm-ac81fb",
+      "machine_id": "mch_4c13f31939c5fa5a9e4e",
+      "marker": "67465ec36da8fbd8",
+      "boot_nonce": "dcbdf3e625e823dd"
+    },
+    "b": {
+      "name": "meiosis-b-warm-cdc99f",
+      "machine_id": "mch_e0e07573e7327f9c06c7",
+      "marker": "0cf493671afe1528",
+      "boot_nonce": "ca360e89d92f2ba1"
+    }
+  },
+  "probe": {
+    "a": {
+      "digest": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    },
+    "b": {
+      "digest": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73",
+      "digest_ok": true,
+      "marker_ok": true,
+      "boot_nonce_ok": true,
+      "warm_key_on_disk": false
+    }
+  },
+  "ledger_versions": {
+    "head": 3,
+    "versions": {
+      "0": {
+        "version": 0,
+        "parents": [],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_d58dce886e8198346734",
+            "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+          },
+          "b": {
+            "point_id": "pnt_4c93cda2587d1efd7ae9",
+            "digest": "5bdae3d67b7f31f6f2fc887bc181daed187095638b9195c6e695b50500fd8912"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "bootstrap",
+        "committed_unix": 1798086795.5583518
+      },
+      "1": {
+        "version": 1,
+        "parents": [
+          0
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_130e9842147ecf89ca2f",
+            "digest": "7576cc3af9b1b623e1cb29d6ab9f72fd9b52b9b4d8341079e8af49f0a50ae004"
+          },
+          "b": {
+            "point_id": "pnt_0f0c6138afffb91b2bee",
+            "digest": "037d9c4f17cd9aba7172023b02fe38aecc42a960e4f103e0a7a933fad8529866"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798086804.8778527
+      },
+      "2": {
+        "version": 2,
+        "parents": [
+          0
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_1c9a62f70ef98d2f878b",
+            "digest": "84447eebc1ea9696d9a592bc01f4fb2bd298be6ea2676b1d6ee710079319f727"
+          },
+          "b": {
+            "point_id": "pnt_b68d513f03625fa11ec2",
+            "digest": "d87b9c81757d26d2d3bfe47778e575e26dc7e56278b6bc233d4f0238eeec3c60"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798086813.9337387
+      },
+      "3": {
+        "version": 3,
+        "parents": [
+          1,
+          2
+        ],
+        "nodes": {
+          "a": {
+            "point_id": "pnt_c5cca4d7f66f1257a1ad",
+            "digest": "5dbcaa061ee70cd38810b932ff48f860533bc62b12ee78c510449d46e6ee8917"
+          },
+          "b": {
+            "point_id": "pnt_d5479b9525030f8aec86",
+            "digest": "c665c167a6413b658dd50baea7527b178d092215534320c31840207deb345c73"
+          }
+        },
+        "protocol": "karyogamy-2pc",
+        "committed_by": "commit",
+        "committed_unix": 1798086824.6426756
+      }
+    }
+  },
+  "bytes": {
+    "cluster_state_bytes": 16777216,
+    "apply_response_b64_bytes": 38248,
+    "merge_patch_b64_bytes": 32784,
+    "total_b64_bytes": 71032,
+    "ratio": 0.00423
+  },
+  "ok": true,
+  "problems": [],
+  "elapsed_ms": 48294.7,
+  "inventory_before_teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 2
+  },
+  "teardown": {
+    "machines": 2,
+    "points": 8,
+    "networks": 2,
+    "disks": 0,
+    "errors": []
+  }
+}
